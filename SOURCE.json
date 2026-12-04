@@ -2,7 +2,7 @@
   "schema": "qrscan-publisher-site/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "8d01935b41b7df4d1e7e8744fdef6c2a40c0175a"
+    "revision": "566bb0f60b4903fe58881b166ee762469b6500cb"
   },
   "skill": {
     "archive": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/agents-v0.3.2/qrcode-barcode-scanner-skill-0.2.1.tar.gz",
@@ -21,11 +21,15 @@
     ".well-known/skills/qrcode-barcode-scanner/scripts/scan.mjs": "754fd2617387e4697b45d20a2ca0ae1a73d1db75fc16e8e8d6b4ef932df7514f",
     ".well-known/skills/qrcode-barcode-scanner/scripts/test.mjs": "0bc4c8ec7c0ccc17ebe6f28563dce571e31135a7170da3a1799ddc62a02e60f3",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "d3f264cbe6d1fc52a28ca784cd61c6d7e90d7908abea1eb249f4bb49808ce698",
-    "assets/site.css": "906633e67335c2298293c3dc9d1af5a131446a3871b3f139759b74ddcbc80c24",
-    "index.html": "381772485973988e4eede47bb5003657a39c68de63c9fd39fa0308f38dc39753",
-    "privacy/index.html": "8d96a8dfedcb07cdb8261809f0babe3c0aba065893c5b5a5c9937ab3b3e2c3a3",
-    "support/index.html": "63effe418fd87555ae0fac84c109f6ab377ee0da4cbad4cf346db8bd8809e8bf",
-    "terms/index.html": "0fdbf0f5c2bf2a3ba7b2f1346e585f77c0f887a3c6c02551490d1028f53fc263"
+    "README.md": "8180dcab7187f9ae8b056365c11dd7f054b8d68628a9310be551ae3b93ef30a6",
+    "assets/canva-guide-en.jpg": "afb5ddf9202ac213f06bb29b225dc7ec813e0b9f253e94751dd874001c53aacd",
+    "assets/canva-guide-fr.jpg": "abe6517cd6c54f69d00d4658870088a82175f001d416a96b9e90b87c05510936",
+    "assets/site.css": "268bc6c2e13a1143ef61a2698d2c382396bbe57a14a20808a23aa89327d88055",
+    "canva-qr-barcode-scanner/index.html": "a3b2db11d9ae5b5ec452fb62392a610535bc3dad84b996950434f8cc0f93769d",
+    "fr/scanner-qr-code-canva/index.html": "24b280c51efcaa0830b0c064406675cec4f83fed1c0938f876c72e2922c23c9a",
+    "index.html": "9813508ed2880265fe63315b526fa582e5774e8c41d5c445aae7e5fd4c6f0c41",
+    "privacy/index.html": "fbbd06bbc38d78238d3e7edcb60028084fb5906fa1c39235f4326256cdeca084",
+    "support/index.html": "53db6aa8dc2f86705051ce87261c38ee158f43dca0354e5203cae3611503ac64",
+    "terms/index.html": "3c6d600e3db62ecde60216d06fdce25a812e64af6f06be8b198ff4b968115328"
   }
 }
