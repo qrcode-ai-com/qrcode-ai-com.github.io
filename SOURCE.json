@@ -2,7 +2,7 @@
   "schema": "qrscan-publisher-site/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "adf809452a3a3105450be91c2ab674b8d472cbbf"
+    "revision": "80d6a7a883f5915ac2c05ae74510f19421999c81"
   },
   "skill": {
     "archive": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/agents-v0.3.2/qrcode-barcode-scanner-skill-0.2.1.tar.gz",
@@ -29,7 +29,7 @@
     "fr/scanner-qr-code-canva/index.html": "24b280c51efcaa0830b0c064406675cec4f83fed1c0938f876c72e2922c23c9a",
     "index.html": "bd8bc6a4522aa280dc715330e5fbd6c933d38caab826d5313bb47abdbbdeba57",
     "privacy/index.html": "dff6e5907d0da40bb033221bf52998471a2b9b553f0bed05366bb67e8ae46946",
-    "support/index.html": "01fbae8878933204479bc2462c1428d5026ed50eab94d3431a99d8a22946ff76",
+    "support/index.html": "9b1de168a679858e68c444da67ce6eaae064f42b876378c2b8fbc931fd705544",
     "terms/index.html": "71ec20fd35782455450c4cb23e6b572d3250a37385573ab74a5f4f7db8a27ce0"
   }
 }
