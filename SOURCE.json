@@ -2,7 +2,7 @@
   "schema": "qrscan-publisher-site/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "6b75c3a1a1325887ee306e88c85c9fc670391402"
+    "revision": "f6812ca1000dc380a13c8728758a6a16037a8286"
   },
   "skill": {
     "archive": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/agents-v0.3.2/qrcode-barcode-scanner-skill-0.2.1.tar.gz",
@@ -27,9 +27,9 @@
     "assets/site.css": "268bc6c2e13a1143ef61a2698d2c382396bbe57a14a20808a23aa89327d88055",
     "canva-qr-barcode-scanner/index.html": "a3b2db11d9ae5b5ec452fb62392a610535bc3dad84b996950434f8cc0f93769d",
     "fr/scanner-qr-code-canva/index.html": "24b280c51efcaa0830b0c064406675cec4f83fed1c0938f876c72e2922c23c9a",
-    "index.html": "810ad628c4d598d73f673ff2ed2b53acadb8722ebf916ee2ba50ef56ad5b694a",
-    "privacy/index.html": "7db04ff8e00951ec6a539b43e93623e4104bb668e257d269f22cf77fbfabe676",
-    "support/index.html": "df275e15273892630893dc724a6f011fa51461886af20f50c707f52a255ce458",
-    "terms/index.html": "8f04491d512834b9ec51edc9e53b7ecc67b0b2f0777a03770eab98cb3d5329a3"
+    "index.html": "bd8bc6a4522aa280dc715330e5fbd6c933d38caab826d5313bb47abdbbdeba57",
+    "privacy/index.html": "4697671d3cbb4406cf8e33ca45ce6e45ea48832ee9b511f585da937c658c3654",
+    "support/index.html": "ebdc9981fc291213b9efa0a8335db99bc5e888abe8076a05db818a54f7e5d9c3",
+    "terms/index.html": "bc4e7138f19fbb7ac20373ae310b75c076cf39e7f9c5629d423a4931a3bbc420"
   }
 }
