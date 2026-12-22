@@ -2,34 +2,34 @@
   "schema": "qrscan-publisher-site/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "9c880467ba37e8e412cfe37b1b14d7f9f5bf4d6a"
+    "revision": "b4f0b7c50aff232a668fff79fbefa80dc7545ab4"
   },
   "skill": {
-    "archive": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/agents-v0.4.0/qrcode-barcode-scanner-skill-0.2.6.tar.gz",
-    "sha256": "22c72dca03a035cce4624baa9510b7be9ba31a041e274a6a203b7a29bab302e7",
-    "revision": "cf39ad402323198e070a0ac341f4cc2695c2bd3c"
+    "archive": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/skill-v0.2.7/qrcode-barcode-scanner-skill-0.2.7.tar.gz",
+    "sha256": "61876b62db037e636db6ff077de166d245a4f7cdabc9810b5f0fb8914b6c93de",
+    "revision": "22823e912c7833f02f95800fdef4de4ca61714bc"
   },
   "files": {
     ".github/workflows/check.yml": "af0dbcba294643210b168fed0fdb81de6ec0db71bef7ce15efa9a149b6efe4f5",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    ".well-known/agent-skills/index.json": "9f975eb86d39dab862517eea809262f77b565e001d50b304132ab0cdb2967c4a",
-    ".well-known/agent-skills/qrcode-barcode-scanner-0.2.6.tar.gz": "22c72dca03a035cce4624baa9510b7be9ba31a041e274a6a203b7a29bab302e7",
-    ".well-known/skills/index.json": "2026bc29cc4170ddd8bdbe54c7a32419ab0ac93052229883f6eefd06ec5e5bc4",
+    ".well-known/agent-skills/index.json": "89488d68cc2e678eef4f0acc91400b60be146dfc4c3ea38cc604e595797b49e9",
+    ".well-known/agent-skills/qrcode-barcode-scanner-0.2.7.tar.gz": "61876b62db037e636db6ff077de166d245a4f7cdabc9810b5f0fb8914b6c93de",
+    ".well-known/skills/index.json": "0738242a77ecbd73935acdd598947c9ea140251e1e03e9880b8d84341d0f9135",
     ".well-known/skills/qrcode-barcode-scanner/LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    ".well-known/skills/qrcode-barcode-scanner/README.md": "f83401717351bb0dec336e88ea35ad7f0a143a5d3bc0294494dfb51357533cbf",
-    ".well-known/skills/qrcode-barcode-scanner/SKILL.md": "dd8772cec9df5da9dd7a6f1f14a3116f13aee82ec79def8159353b4ffaafdff4",
-    ".well-known/skills/qrcode-barcode-scanner/scripts/scan.mjs": "0effd91a4798b0ccb4edac4e771ec4e8642eeff27580e54c6ccad90f49554eff",
-    ".well-known/skills/qrcode-barcode-scanner/scripts/test.mjs": "1057de68645cb3a401e808c99609f38a682c1dd9bb41cc1a4b8cc6f607193924",
+    ".well-known/skills/qrcode-barcode-scanner/README.md": "5a75d1ba9247d8802760430a3cd4f943bd868000d7439f802af0eaf742ad8d1f",
+    ".well-known/skills/qrcode-barcode-scanner/SKILL.md": "c739b747b0fb9b5d44b9abdfd250da2ca4462926657a760289c40b9886aa64b7",
+    ".well-known/skills/qrcode-barcode-scanner/references/report.md": "e105af59a57e9454c4dd4004e8e72ee830b6741617c1eb16424dc8ef7196afa5",
+    ".well-known/skills/qrcode-barcode-scanner/scripts/scan.mjs": "dd4076dba2b5e43985fd4dd27b4514089dbe26480742e832d8579b8ff14e355c",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "1330c7c85b76a30a5fb49ac0a75f2eb1e8619fbfa81bd28cf033dd5652969a9b",
+    "README.md": "10ea28ac2472a2f687872da5059d789b19fb894cd02b069f87d1a3cc119b89b2",
     "assets/canva-guide-en.jpg": "afb5ddf9202ac213f06bb29b225dc7ec813e0b9f253e94751dd874001c53aacd",
     "assets/canva-guide-fr.jpg": "abe6517cd6c54f69d00d4658870088a82175f001d416a96b9e90b87c05510936",
     "assets/site.css": "6ac5edd314106d24b01965570b9c24537627a3b5d8120a2c09ca58fa3d42b813",
-    "canva-qr-barcode-scanner/index.html": "50fe17494aa9beef1fffcecca92fc059ffe610e25b3edb033253523120d57c9a",
-    "fr/scanner-qr-code-canva/index.html": "c5e39e16eabd0850056daa8625a164fa78feabda709e9e9309e07bb83dbcf190",
-    "index.html": "c32a785e376b5ee7b97997cffb948fbc34773d94c6734ec9f5062a55a27f38ce",
-    "privacy/index.html": "244459d3dfd2a1f9b39035c854f0e0c6bfb028667e3e2270f7d1541ba5656f43",
-    "support/index.html": "bbc96e583296dd3567fbea3d907fa3164fe9f2e4542736c48932f35c9a2a6197",
-    "terms/index.html": "99cad3ddf61d0c5ae9730fd30e4791b18c9319c805ff27ec43f73624d7cd1f1c"
+    "canva-qr-barcode-scanner/index.html": "e86739c1904a294bc9a6e3c95f9b7d1e48ab7d9f85a5c065fa518064ac7396d1",
+    "fr/scanner-qr-code-canva/index.html": "cbb2d0bca1b3198d2373b8be0b6589451afc54c302d349a8257530055c16e6b7",
+    "index.html": "c4c4b3284e9736ec30cb30113073db416e89104f600518ff59ca5ebcc9e95898",
+    "privacy/index.html": "1bdf2782cb6a9f1110f62d7fb79645bec7a9d0f958d7dbad49ce7dd30a10a8a2",
+    "support/index.html": "d070d5d40b94b753da72e2a58e67edb15222f0d1b11dfdf9b1557e2aee47fdb0",
+    "terms/index.html": "05addc5d764ccd6f71ad6d812005b88c4ce4f08c1ec05dc74f70af5a6499290d"
   }
 }
