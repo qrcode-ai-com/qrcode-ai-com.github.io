@@ -7,8 +7,8 @@
         "SKILL.md",
         "LICENSE",
         "README.md",
-        "scripts/scan.mjs",
-        "scripts/test.mjs"
+        "references/report.md",
+        "scripts/scan.mjs"
       ]
     }
   ]
