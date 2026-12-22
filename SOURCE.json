@@ -2,34 +2,34 @@
   "schema": "qrscan-publisher-site/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "11146b6efbef9e947b4c87c21a32b4b116f53181"
+    "revision": "e686bf16e50172e51e0b907db5f928285d7b7bde"
   },
   "skill": {
-    "archive": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/agents-v0.3.2/qrcode-barcode-scanner-skill-0.2.1.tar.gz",
-    "sha256": "e2d7aa22512c507794ab9167e43b565e2edc682f1f582f1744faf14079e01fdf",
-    "revision": "3c5e211a6fb31151b13d0801c98ab118f48dcceb"
+    "archive": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/agents-v0.4.0/qrcode-barcode-scanner-skill-0.2.6.tar.gz",
+    "sha256": "22c72dca03a035cce4624baa9510b7be9ba31a041e274a6a203b7a29bab302e7",
+    "revision": "cf39ad402323198e070a0ac341f4cc2695c2bd3c"
   },
   "files": {
     ".github/workflows/check.yml": "af0dbcba294643210b168fed0fdb81de6ec0db71bef7ce15efa9a149b6efe4f5",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    ".well-known/agent-skills/index.json": "bfcfddb6ed6b196641f2c309fdec0e6e6ba25b71169b3d94d03d7e795f445cba",
-    ".well-known/agent-skills/qrcode-barcode-scanner-0.2.1.tar.gz": "e2d7aa22512c507794ab9167e43b565e2edc682f1f582f1744faf14079e01fdf",
-    ".well-known/skills/index.json": "a02f962785530c1388066c663f6d0cd89fed4f9523a4b323bb4062f3da892141",
+    ".well-known/agent-skills/index.json": "9f975eb86d39dab862517eea809262f77b565e001d50b304132ab0cdb2967c4a",
+    ".well-known/agent-skills/qrcode-barcode-scanner-0.2.6.tar.gz": "22c72dca03a035cce4624baa9510b7be9ba31a041e274a6a203b7a29bab302e7",
+    ".well-known/skills/index.json": "2026bc29cc4170ddd8bdbe54c7a32419ab0ac93052229883f6eefd06ec5e5bc4",
     ".well-known/skills/qrcode-barcode-scanner/LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    ".well-known/skills/qrcode-barcode-scanner/README.md": "88fae4f5ba1d2305c537edcb23831d158fb741caf8647724550101e5e32185ec",
-    ".well-known/skills/qrcode-barcode-scanner/SKILL.md": "6a222f7714b06f35228f89b8e644bb0c18a8f1f9e0f4da939b4033974696a822",
-    ".well-known/skills/qrcode-barcode-scanner/scripts/scan.mjs": "754fd2617387e4697b45d20a2ca0ae1a73d1db75fc16e8e8d6b4ef932df7514f",
-    ".well-known/skills/qrcode-barcode-scanner/scripts/test.mjs": "0bc4c8ec7c0ccc17ebe6f28563dce571e31135a7170da3a1799ddc62a02e60f3",
+    ".well-known/skills/qrcode-barcode-scanner/README.md": "f83401717351bb0dec336e88ea35ad7f0a143a5d3bc0294494dfb51357533cbf",
+    ".well-known/skills/qrcode-barcode-scanner/SKILL.md": "dd8772cec9df5da9dd7a6f1f14a3116f13aee82ec79def8159353b4ffaafdff4",
+    ".well-known/skills/qrcode-barcode-scanner/scripts/scan.mjs": "0effd91a4798b0ccb4edac4e771ec4e8642eeff27580e54c6ccad90f49554eff",
+    ".well-known/skills/qrcode-barcode-scanner/scripts/test.mjs": "1057de68645cb3a401e808c99609f38a682c1dd9bb41cc1a4b8cc6f607193924",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "8180dcab7187f9ae8b056365c11dd7f054b8d68628a9310be551ae3b93ef30a6",
+    "README.md": "fc786762301b6e7b2854ae702eb59316d389f2e36f2e4340fd0868423e0091c4",
     "assets/canva-guide-en.jpg": "afb5ddf9202ac213f06bb29b225dc7ec813e0b9f253e94751dd874001c53aacd",
     "assets/canva-guide-fr.jpg": "abe6517cd6c54f69d00d4658870088a82175f001d416a96b9e90b87c05510936",
     "assets/site.css": "6ac5edd314106d24b01965570b9c24537627a3b5d8120a2c09ca58fa3d42b813",
     "canva-qr-barcode-scanner/index.html": "50fe17494aa9beef1fffcecca92fc059ffe610e25b3edb033253523120d57c9a",
     "fr/scanner-qr-code-canva/index.html": "c5e39e16eabd0850056daa8625a164fa78feabda709e9e9309e07bb83dbcf190",
-    "index.html": "0969604da60a7c665c13ee959f476b66dec5801cbb814d5ba49ee708b8231559",
+    "index.html": "c32a785e376b5ee7b97997cffb948fbc34773d94c6734ec9f5062a55a27f38ce",
     "privacy/index.html": "a10614ffede0a3509e238c35f0b6518cf16dd833e1de34067b0e29ddd48c156d",
     "support/index.html": "ab96335774c06097baa3adf653bb628b7d54075babe8836d622366ce02c57062",
-    "terms/index.html": "15a6cffcb8ef8073b5c052ee35bc3f9e10650fb9040bf969e3efd2abd89c7cde"
+    "terms/index.html": "4fede65da923721455591799d1fc5db2db2fb77075df22b117476e3626e2b66d"
   }
 }

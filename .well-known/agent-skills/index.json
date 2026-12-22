@@ -4,9 +4,9 @@
     {
       "name": "qrcode-barcode-scanner",
       "type": "archive",
-      "description": "Decode QR codes and barcodes from local images and report the scanner's original payload bytes, detections and scannability judgment. Use for supplied image files or generated QR checks.",
-      "url": "/.well-known/agent-skills/qrcode-barcode-scanner-0.2.1.tar.gz",
-      "digest": "sha256:e2d7aa22512c507794ab9167e43b565e2edc682f1f582f1744faf14079e01fdf"
+      "description": "Read QR codes and barcodes in image files on this computer, such as photos, screenshots, labels, invoices and tickets. Use when the user asks what a QR code or barcode says, wants the codes of a picture as text, or wants to check a generated or printed code before using it. Works offline, without an account.",
+      "url": "/.well-known/agent-skills/qrcode-barcode-scanner-0.2.6.tar.gz",
+      "digest": "sha256:22c72dca03a035cce4624baa9510b7be9ba31a041e274a6a203b7a29bab302e7"
     }
   ]
 }
