@@ -2,7 +2,7 @@
   "schema": "qrscan-publisher-site/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "88d42b2b084ed850f775caa94a067696e678b253"
+    "revision": "21d6eb1ddeb755514fd2cd2d2f359065f20cde9b"
   },
   "skill": {
     "archive": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/agents-v0.4.1/qrcode-barcode-scanner-skill-0.2.9.tar.gz",
@@ -20,16 +20,16 @@
     ".well-known/skills/qrcode-barcode-scanner/SKILL.md": "6b2a4048b6306a70d05c50a67bb83065d4c85284e911973d232c318a058a8078",
     ".well-known/skills/qrcode-barcode-scanner/references/report.md": "4d27c01e7b02ac0cff93f5f55645fc12933e3890ab8d82302dd4db62b3196965",
     ".well-known/skills/qrcode-barcode-scanner/scripts/scan.mjs": "ebfdff791eeea905ba7a55a3413c1993f8ae989ef141200a3374aa4b4f05bc70",
-    "404.html": "48ab6af4724005f5e0e403a4d49ead8943d6bc98a88ffea1057660b23ed52f9e",
+    "404.html": "8197612256bc202ba2eca79447bdcde3a189e71480bbc8e569780e8b7ba9d04f",
     "9e1780671ff8d6c8f8c7a1bb6d5a2ca5.txt": "b21399da968fbece41d4f5381215ccc93f504db38254666f23d281d01a41e092",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "34428f415b1788b3561945ec39baf4b3ab7caf49c3a4941c1a9100f5cdb1662c",
+    "README.md": "c6ccdd7cc476fca0d368e499a6f21d06fa1eebcb65a2c1b8b2249eec5ef3bd3b",
     "assets/adobe-express.webp": "51c680f080d4f0f3dcdc61b3554f91189476ed0c4d5b05213e38d1794eacc3e2",
     "assets/agents.webp": "149099fa8cf464ef5a62632447e2179a51a6831ccf6f8e71bc99a8c96f191315",
     "assets/apple-touch-icon.png": "e5f45550b60c983b0d5f693294118a530f269677b44129902cb8e4b3730342fb",
-    "assets/canva-guide-en.jpg": "afb5ddf9202ac213f06bb29b225dc7ec813e0b9f253e94751dd874001c53aacd",
-    "assets/canva-guide-fr.jpg": "abe6517cd6c54f69d00d4658870088a82175f001d416a96b9e90b87c05510936",
-    "assets/canva-panel.webp": "5a95174b7b2ad1a502be36bc29455a0aca18729bf321b99c0820dfee39375706",
+    "assets/canva-guide-en.jpg": "5873b65beb71b6f8fa58522b7baa329ae141d05871cf5c02c1659170d25e1c85",
+    "assets/canva-guide-fr.jpg": "5873b65beb71b6f8fa58522b7baa329ae141d05871cf5c02c1659170d25e1c85",
+    "assets/canva-panel.webp": "a07100bc9bc8f9dd930c323cd5d36bde8b2c135a6774d0cde1a1ccce45130ff8",
     "assets/card.jpg": "e5ae1f10e832333f0962115a8730d02603d6b94313dd5feebf2a739a97e2603e",
     "assets/comfyui.webp": "597062a033e3f59301404b721219428665f37aaf5bff1d128657d0eff84a07ab",
     "assets/firefox.webp": "c6c426706a4be62e9b7420fba193874af9468efb4f726cb7f274538bb1b9c3a7",
@@ -49,16 +49,16 @@
     "assets/site.css": "3ebf09021743e1d9a9f57ef11a1fa0cd8c13d67241ffc662bd0b146da724a1d8",
     "assets/vscode.webp": "b159ca50161fe0e9be39fa39e801d403bac9fb4c768059c4be923526accd03e8",
     "assets/wordpress.webp": "d6936164339650a0e9b29b65087c16a6a7e89d2a87a453cdfd28ddd52bd70861",
-    "canva-qr-barcode-scanner/index.html": "71741d8e9505223e078c52c535e92240720bea8464b00eefbb81d9701346ce21",
+    "canva-qr-barcode-scanner/index.html": "12f1a428dce4c15d61d31b19ee5244e6b8214473f73dea97b26bdeca3da10fd4",
     "favicon.ico": "19bd7ee40960ebbfe8ee9fa263b8fd9a5a4b4cec107dfd449c0872b14e53c6cb",
-    "fr/scanner-qr-code-canva/index.html": "1c41d244b4c56c2d81b1dbcdedd6dbcdd67aae5df2cfa1f4769dcfc2621bc579",
+    "fr/scanner-qr-code-canva/index.html": "5cb4e4ff0c75f87e9f7818103db4b8a2eab65659396d3a7153749cceb4064e6c",
     "google1c3adbfccfc79ecd.html": "91c4a891c0a57b7ea2fddcb842f85c11c12d8247a4e3ea7afb9aef1fd9967e33",
-    "index.html": "be0b1df6b218e981a35b2c0d8edb17639590c6b5d13e1a473e2b6453de2f832f",
-    "install/index.html": "2df36348071ff16da9c2de3942507f833a08a25905ec29c79f9b7b99cbde19ab",
+    "index.html": "f038e2967f3dd197bb3fbecd8709f50f976b420bd176724d5f887595ed187998",
+    "install/index.html": "05d4767b60886d1c3e467f6fd8dbf89f3d404c0f7b98eb9add9352cd310709e1",
     "privacy/index.html": "d4805f035f5313e3acde1abc320ee645fa5b1c2af60a1a12ce9b75ca3e89de3b",
     "robots.txt": "f97cf05b9e1cdac1f47c4f7352e700d07f0e68e974b7a4d22264e35c681bda0b",
     "sitemap.xml": "884d44f2f171b8085c1882dcf3f527256b9c411564a41274cc0ce0b88592e90a",
-    "support/index.html": "c8fb2afbae3108841633532fce41d91f543981a1c1b10486201353d0954be6f2",
+    "support/index.html": "3835cb06356aae6234b85f99a0aaccf54ffc8408cab23e14f86413f69afdb42a",
     "terms/index.html": "6e902e5f0c209027a16514c60002dfc4e8bb341aa126384f83289ba39f85c02a"
   }
 }
