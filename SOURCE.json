@@ -2,7 +2,7 @@
   "schema": "qrscan-publisher-site/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "ebd1d4437c7617d40f55fb6d5124de29ff02a5c2"
+    "revision": "512f6bd27aadf30a32eea1ec3e1f4d78ac7cc717"
   },
   "skill": {
     "archive": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/skill-v0.2.7/qrcode-barcode-scanner-skill-0.2.7.tar.gz",
@@ -29,34 +29,34 @@
     "assets/canva-guide-en.jpg": "afb5ddf9202ac213f06bb29b225dc7ec813e0b9f253e94751dd874001c53aacd",
     "assets/canva-guide-fr.jpg": "abe6517cd6c54f69d00d4658870088a82175f001d416a96b9e90b87c05510936",
     "assets/canva-panel.webp": "5a95174b7b2ad1a502be36bc29455a0aca18729bf321b99c0820dfee39375706",
-    "assets/card.jpg": "b63a4061e33581cb60288c70205eb01584b796dccd26c9f72ee7d73be9f3fbaf",
+    "assets/card.jpg": "e5ae1f10e832333f0962115a8730d02603d6b94313dd5feebf2a739a97e2603e",
     "assets/comfyui.webp": "597062a033e3f59301404b721219428665f37aaf5bff1d128657d0eff84a07ab",
     "assets/firefox.webp": "c6c426706a4be62e9b7420fba193874af9468efb4f726cb7f274538bb1b9c3a7",
     "assets/http.webp": "1eb91c8d7ec51805aa80974956d263d879f189b6197275ba9104846b34510acc",
     "assets/icon-96.png": "640cb873d85b53e508b1006d3936914a9078ecb6df05e49fa74d60dd29e50b56",
     "assets/joomla.webp": "127177fe573a4fbf8f3091005246890ea378aa5f0e06ee001616cbb3aaeaf37c",
     "assets/jupyterlab.webp": "a830afffbaeec380091873bce0f7687013caec1966d5818c21ce1a3193caf554",
+    "assets/market.webp": "47b8d7db90a6c844c10c55890a0d5951e8d24b78ae198da0a57e67df46038596",
     "assets/museum.webp": "bc01a8f3e4530d6cdda1ce349e8baa62ce3523fee0d96a7725e156f556104467",
     "assets/napari.webp": "443e290a8d760f9f1a3ec350331040d395c140a9417e2f1b5fd66fe29c531020",
     "assets/obsidian.webp": "3a82ca69e0f7d7fae30f727e68e8a494bba441327276cf3416c3d4434e703a84",
-    "assets/parcel.webp": "9d35ae55040d41bb96d7ef1259f1f491c1f6d911de1543121d7c7b37ba90a61c",
     "assets/photoshop.webp": "e6e2a713f89a6ae5cd51bc3847cfbaf3ca42b4f54a7fe5387a0622c40f8dd33b",
     "assets/scene-concert.webp": "1d4a4472d6b27ca64e3ce8d6dad281433a6947c501fa7bf0787c535b44b23341",
     "assets/scene-drink.webp": "5ab2c9c6a94fbfbea06533d27a89156b4718bf3547c856d867af1cef07f2c7c3",
     "assets/scene-market.webp": "38977e720c7cf7d3c4d5a4c80e27e8d80cb593a0d84e86551bf265585536ede7",
     "assets/scene-skincare.webp": "e4ab468b06b425c40e99c5a337ed684d679b488e5269ecdd78739739ae727ca1",
-    "assets/site.css": "a4f67b5688aa7fe11a323c06a01f00294f2dfe123cc7ae61e18093869b7c185d",
+    "assets/site.css": "3ebf09021743e1d9a9f57ef11a1fa0cd8c13d67241ffc662bd0b146da724a1d8",
     "assets/vscode.webp": "b159ca50161fe0e9be39fa39e801d403bac9fb4c768059c4be923526accd03e8",
     "assets/wordpress.webp": "d6936164339650a0e9b29b65087c16a6a7e89d2a87a453cdfd28ddd52bd70861",
     "canva-qr-barcode-scanner/index.html": "cc2eeba8bd63ad2e4adf15bedfd246eeb20896fc973c8c53b0b40b98ea0344b5",
     "favicon.ico": "19bd7ee40960ebbfe8ee9fa263b8fd9a5a4b4cec107dfd449c0872b14e53c6cb",
     "fr/scanner-qr-code-canva/index.html": "7c41ff8f6f91d0215c413597a1452ef6ea37213e6ecb75f407ade6408c97ed32",
     "google1c3adbfccfc79ecd.html": "91c4a891c0a57b7ea2fddcb842f85c11c12d8247a4e3ea7afb9aef1fd9967e33",
-    "index.html": "275c50d35ec1be6a411effdbacb58d1a34aec3ea8befb1483d63ea1274b98f28",
-    "privacy/index.html": "054270756058407ae08002b770c430c56517f16f8a91f49c27bc468909790b0a",
+    "index.html": "631bc92e273b6cad4cbc2ffe82def2ec9efa497309f0768d0128f1b6b6e75123",
+    "privacy/index.html": "eac20ef0eb81430c400b972628800bcbc626aa0d1b9419122225f1f9150ff3a8",
     "robots.txt": "f97cf05b9e1cdac1f47c4f7352e700d07f0e68e974b7a4d22264e35c681bda0b",
-    "sitemap.xml": "9bbbd289c649816deff9fa29edbc7676ea103417e0de94d2c0a181dc87a9a2fb",
-    "support/index.html": "c9bf7cd020f90621a8bd160bfe719a24d75e107ebe8840c2de9cac718d0a3b6a",
-    "terms/index.html": "6f8cc071692f03b2c198755b4d73f48ac13fa25c5cc6e07b596373b353cc716e"
+    "sitemap.xml": "251098dd787f9e8decb10c11e06aff9bf41be007102192caad99b6747718c18f",
+    "support/index.html": "885acffcae698ff8731ad2cbc31c4e590e3269d293344705f56fa180c822ee64",
+    "terms/index.html": "cc51975501af21f1eafd1921e6b57cfdeeb0eeda28bb8c02d6212ec24fd58a58"
   }
 }
