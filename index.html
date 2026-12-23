@@ -16,12 +16,12 @@
 <meta property="og:description" content="Read QR codes and barcodes from a photo, a screenshot or a label. Try the open-source scanner in your browser, or add it to your app, editor or website.">
 <meta property="og:url" content="https://qrcode-ai-com.github.io/">
 <meta property="og:image" content="https://qrcode-ai-com.github.io/assets/card.jpg">
-<meta property="og:image:alt" content="A yellow parcel seen from above on a yellow desk, closed with cobalt blue tape, its shipping label showing a blue QR code on yellow and a wide barcode, beside an open box of lemons.">
+<meta property="og:image:alt" content="A leaf green market table seen from above with limes, basil, asparagus, a lettuce and a radish around five codes: a barcode on a lime sticker, a QR code on a pesto tag, a Data Matrix on a red basil card, and a second barcode and an Aztec code on a receipt.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Open-source QR code and barcode scanner">
 <meta name="twitter:description" content="Read QR codes and barcodes from a photo, a screenshot or a label. Try the open-source scanner in your browser, or add it to your app, editor or website.">
 <meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/card.jpg">
-<meta name="twitter:image:alt" content="A yellow parcel seen from above on a yellow desk, closed with cobalt blue tape, its shipping label showing a blue QR code on yellow and a wide barcode, beside an open box of lemons.">
+<meta name="twitter:image:alt" content="A leaf green market table seen from above with limes, basil, asparagus, a lettuce and a radish around five codes: a barcode on a lime sticker, a QR code on a pesto tag, a Data Matrix on a red basil card, and a second barcode and an Aztec code on a receipt.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/#website", "url": "https://qrcode-ai-com.github.io/", "name": "QR Code & Barcode Scanner", "publisher": {"@id": "https://qrcode-ai.com/#organization"}, "description": "Read QR codes and barcodes from a photo, a screenshot or a label. Try the open-source scanner in your browser, or add it to your app, editor or website."}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/#page", "url": "https://qrcode-ai-com.github.io/", "name": "Open-source QR code and barcode scanner", "description": "Read QR codes and barcodes from a photo, a screenshot or a label. Try the open-source scanner in your browser, or add it to your app, editor or website.", "inLanguage": "en", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/#website"}, "about": {"@id": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust#code"}}, {"@type": "SoftwareSourceCode", "@id": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust#code", "name": "QR Code & Barcode Scanner", "description": "Read QR codes and barcodes from a photo, a screenshot or a label. Try the open-source scanner in your browser, or add it to your app, editor or website.", "codeRepository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust", "programmingLanguage": "Rust", "license": "https://qrcode-ai-com.github.io/terms/", "image": "https://qrcode-ai-com.github.io/assets/card.jpg", "author": {"@id": "https://qrcode-ai.com/#organization"}}]}</script>
 <link rel="stylesheet" href="/assets/site.css">
 </head>
@@ -41,7 +41,7 @@
 </nav>
 </header>
 <main id="main">
-<section class="hero lemon" aria-labelledby="title">
+<section class="hero leaf" aria-labelledby="title">
 <div>
 <h1 id="title">Scan QR codes and barcodes from an image</h1>
 <p class="lead">Give the scanner a photo, a screenshot or a label. It lists every code it finds, with
@@ -51,12 +51,15 @@ its format and its exact text. It is open source, by QR Code AI, and the engine 
 <p class="note">Free, with no account. In the browser demo, your image stays on your device.</p>
 </div>
 <figure class="sample">
-<img src="/assets/parcel.webp" width="1200" height="800" fetchpriority="high" alt="A yellow parcel seen from above on a yellow desk, closed with cobalt blue tape, its shipping label showing a blue QR code on yellow and a wide barcode, beside an open box of lemons.">
+<img src="/assets/market.webp" width="1080" height="720" fetchpriority="high" alt="A leaf green market table seen from above with limes, basil, asparagus, a lettuce and a radish around five codes: a barcode on a lime sticker, a QR code on a pesto tag, a Data Matrix on a red basil card, and a second barcode and an Aztec code on a receipt.">
 <figcaption>
-<p>Version 0.14.1 reads two codes in this picture:</p>
+<p>Version 0.14.1 reads five codes in this picture:</p>
 <dl>
-<dt>QR code</dt><dd><code>https://qrc-ai.com/76xMa</code></dd>
-<dt>Code 128</dt><dd><code>STOCK-4827</code></dd>
+<dt>QR code</dt><dd><code>https://qrcode-ai.com</code></dd>
+<dt>EAN-13</dt><dd><code>2400612002405</code></dd>
+<dt>Data Matrix</dt><dd><code>CRATE-07</code></dd>
+<dt>Code 128</dt><dd><code>48120612</code></dd>
+<dt>Aztec</dt><dd><code>PAID 14.50</code></dd>
 </dl>
 </figcaption>
 </figure>
@@ -294,8 +297,8 @@ PHP packages run the <code>qrscan</code> command that you install beside them.</
 the <a href="https://docs.rs/qrcode-barcode-scanner/latest/qrcode_barcode_scanner/">Rust API reference</a> and the
 <a href="https://qrcode-ai-com.gitbook.io/qrcode-barcode-scanner">install guide for each language</a>.</p>
 <p>Or run it online first: a <a href="https://www.kaggle.com/code/qrcodeai/qr-code-barcode-scanner-demo">Kaggle notebook</a>,
-a shorter notebook in <a href="https://colab.research.google.com/github/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/demos-v0.14.1/examples/notebooks/scan-images.ipynb">Google Colab</a>
-or on <a href="https://mybinder.org/v2/gh/qrcode-ai-com/qrcode-barcode-scanner-rust/demos-v0.14.1?urlpath=doc/tree/examples/notebooks/scan-images.ipynb">Binder</a>,
+a shorter notebook in <a href="https://colab.research.google.com/github/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/demos-v0.14.1-r2/examples/notebooks/scan-images.ipynb">Google Colab</a>
+or on <a href="https://mybinder.org/v2/gh/qrcode-ai-com/qrcode-barcode-scanner-rust/demos-v0.14.1-r2?urlpath=doc/tree/examples/notebooks/scan-images.ipynb">Binder</a>,
 or the <a href="https://huggingface.co/spaces/qrcode-ai-com/qrcode-barcode-scanner">demo on Hugging Face</a>.</p>
 </div>
 <pre tabindex="0" aria-label="Python example"><code>import qrcode_barcode_scanner as qr
@@ -360,6 +363,8 @@ and <a href="https://qrcode-ai.com/en-US/barcode-scanner">barcode scanner online
 and <a href="https://qrcode-ai.com/en-US/barcode-scanner/app">barcode scanner app</a></li>
 <li>Make a code: <a href="https://qrcode-ai.com/en-US/qr-code-generator">QR code generator</a>
 and <a href="https://qrcode-ai.com/en-US/barcode-generator">barcode generator</a></li>
+<li>Count a stockroom: <a href="https://qrcode-ai-com.github.io/templates/">free barcode inventory count sheet</a>,
+to print or to open in AFFiNE</li>
 </ul>
 </div>
 <img src="/assets/museum.webp" width="960" height="640" loading="lazy" alt="A white placard for Room 4 on a turquoise gallery wall, filled by a rounded blue QR code with the QR Code AI logo in its centre, beside a looping sculpture in coral, yellow and blue.">
