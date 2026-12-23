@@ -2,7 +2,7 @@
   "schema": "qrscan-publisher-site/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "86c74143baa2ef67e6a04e020a5452c8b28ab892"
+    "revision": "22395300c73cbbb7a336c21fd6e1cbb904b77765"
   },
   "skill": {
     "archive": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/agents-v0.4.1/qrcode-barcode-scanner-skill-0.2.9.tar.gz",
@@ -20,10 +20,10 @@
     ".well-known/skills/qrcode-barcode-scanner/SKILL.md": "6b2a4048b6306a70d05c50a67bb83065d4c85284e911973d232c318a058a8078",
     ".well-known/skills/qrcode-barcode-scanner/references/report.md": "4d27c01e7b02ac0cff93f5f55645fc12933e3890ab8d82302dd4db62b3196965",
     ".well-known/skills/qrcode-barcode-scanner/scripts/scan.mjs": "ebfdff791eeea905ba7a55a3413c1993f8ae989ef141200a3374aa4b4f05bc70",
-    "404.html": "0c7a9977481d16fb5c605408bdfb2611c34b5eb02dc0ee07e22602b619bb5ee1",
+    "404.html": "48ab6af4724005f5e0e403a4d49ead8943d6bc98a88ffea1057660b23ed52f9e",
     "9e1780671ff8d6c8f8c7a1bb6d5a2ca5.txt": "b21399da968fbece41d4f5381215ccc93f504db38254666f23d281d01a41e092",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "2e4114d040eb8da35a1403dd5292ff9a5928fb33a4cf362c6d5edaa06432dc60",
+    "README.md": "34428f415b1788b3561945ec39baf4b3ab7caf49c3a4941c1a9100f5cdb1662c",
     "assets/adobe-express.webp": "51c680f080d4f0f3dcdc61b3554f91189476ed0c4d5b05213e38d1794eacc3e2",
     "assets/agents.webp": "149099fa8cf464ef5a62632447e2179a51a6831ccf6f8e71bc99a8c96f191315",
     "assets/apple-touch-icon.png": "e5f45550b60c983b0d5f693294118a530f269677b44129902cb8e4b3730342fb",
@@ -49,15 +49,16 @@
     "assets/site.css": "3ebf09021743e1d9a9f57ef11a1fa0cd8c13d67241ffc662bd0b146da724a1d8",
     "assets/vscode.webp": "b159ca50161fe0e9be39fa39e801d403bac9fb4c768059c4be923526accd03e8",
     "assets/wordpress.webp": "d6936164339650a0e9b29b65087c16a6a7e89d2a87a453cdfd28ddd52bd70861",
-    "canva-qr-barcode-scanner/index.html": "cc2eeba8bd63ad2e4adf15bedfd246eeb20896fc973c8c53b0b40b98ea0344b5",
+    "canva-qr-barcode-scanner/index.html": "71741d8e9505223e078c52c535e92240720bea8464b00eefbb81d9701346ce21",
     "favicon.ico": "19bd7ee40960ebbfe8ee9fa263b8fd9a5a4b4cec107dfd449c0872b14e53c6cb",
-    "fr/scanner-qr-code-canva/index.html": "7c41ff8f6f91d0215c413597a1452ef6ea37213e6ecb75f407ade6408c97ed32",
+    "fr/scanner-qr-code-canva/index.html": "1c41d244b4c56c2d81b1dbcdedd6dbcdd67aae5df2cfa1f4769dcfc2621bc579",
     "google1c3adbfccfc79ecd.html": "91c4a891c0a57b7ea2fddcb842f85c11c12d8247a4e3ea7afb9aef1fd9967e33",
-    "index.html": "de2d4c5aa140a64905fbc740cd637b9da26db2c3791496d0d866eb027c1bfd24",
-    "privacy/index.html": "eac20ef0eb81430c400b972628800bcbc626aa0d1b9419122225f1f9150ff3a8",
+    "index.html": "4b6b0bc1bf57f6c84f469b88d5df7d9978b4c3747f092fe410b430c9d69f1b72",
+    "install/index.html": "24bbb700f22a600d9d7164590c62e2ebef7dcaba0e7d4abdd80fb4afd2e673f9",
+    "privacy/index.html": "d4805f035f5313e3acde1abc320ee645fa5b1c2af60a1a12ce9b75ca3e89de3b",
     "robots.txt": "f97cf05b9e1cdac1f47c4f7352e700d07f0e68e974b7a4d22264e35c681bda0b",
-    "sitemap.xml": "251098dd787f9e8decb10c11e06aff9bf41be007102192caad99b6747718c18f",
-    "support/index.html": "885acffcae698ff8731ad2cbc31c4e590e3269d293344705f56fa180c822ee64",
-    "terms/index.html": "b50dff089c0d6d106de5dcd0a4f346af0b3671ca30c3d0c397815938bc29aadd"
+    "sitemap.xml": "884d44f2f171b8085c1882dcf3f527256b9c411564a41274cc0ce0b88592e90a",
+    "support/index.html": "c8fb2afbae3108841633532fce41d91f543981a1c1b10486201353d0954be6f2",
+    "terms/index.html": "6e902e5f0c209027a16514c60002dfc4e8bb341aa126384f83289ba39f85c02a"
   }
 }
