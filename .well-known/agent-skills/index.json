@@ -5,8 +5,8 @@
       "name": "qrcode-barcode-scanner",
       "type": "archive",
       "description": "Read QR codes and barcodes in image files on this computer, such as photos, screenshots, labels, invoices and tickets. Use when the user asks what a QR code or barcode says, wants the codes of a picture as text, or wants to check a generated or printed code before using it. Works offline, without an account.",
-      "url": "/.well-known/agent-skills/qrcode-barcode-scanner-0.2.7.tar.gz",
-      "digest": "sha256:61876b62db037e636db6ff077de166d245a4f7cdabc9810b5f0fb8914b6c93de"
+      "url": "/.well-known/agent-skills/qrcode-barcode-scanner-0.2.9.tar.gz",
+      "digest": "sha256:21be6cb5932c318a4a6382c4a0d548abfa6f88aea5eaa8bb3684a52795af4bd7"
     }
   ]
 }

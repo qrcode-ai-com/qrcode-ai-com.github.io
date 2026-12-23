@@ -23,6 +23,7 @@ Pages at <https://qrcode-ai-com.github.io/>:
 | `/404.html` | The page shown for an unknown address; search engines are asked not to index it |
 | `/robots.txt`, `/sitemap.xml` | The site's pages, their translations and the browser demo, for search engines |
 | `/google1c3adbfccfc79ecd.html` | The proof of ownership Google Search Console reads. It is public by design and is not a page |
+| `/9e1780671ff8d6c8f8c7a1bb6d5a2ca5.txt` | The key of IndexNow, with which the site tells search engines that a page changed. It is public by design and is not a page |
 | `/.well-known/agent-skills/index.json` | The scanner's agent skill, in the Agent Skills discovery index 0.2.0 |
 | `/.well-known/skills/index.json` | The same skill in the older index layout, file by file |
 
@@ -40,7 +41,7 @@ To make a test image with a known value, use the [QR code generator](https://qrc
 Every file is generated from the folder `distribution/publisher` of the engine repository,
 <https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust>, by its program
 `scripts/stage-publisher-site.py`. That folder is the only source edited by hand. The skill
-archive is the skill 0.2.7 file of the engine's `skill-v0.2.7` release, byte for byte; the
+archive is the skill 0.2.9 file of the engine's `agents-v0.4.1` release, byte for byte; the
 program checks its SHA-256 and that its files equal the skill's source at the release commit.
 
 `SOURCE.json` names the engine commit and the SHA-256 of every file. The `Check` workflow fetches

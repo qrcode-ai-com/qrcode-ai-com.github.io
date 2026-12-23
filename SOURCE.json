@@ -2,27 +2,28 @@
   "schema": "qrscan-publisher-site/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "512f6bd27aadf30a32eea1ec3e1f4d78ac7cc717"
+    "revision": "86c74143baa2ef67e6a04e020a5452c8b28ab892"
   },
   "skill": {
-    "archive": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/skill-v0.2.7/qrcode-barcode-scanner-skill-0.2.7.tar.gz",
-    "sha256": "61876b62db037e636db6ff077de166d245a4f7cdabc9810b5f0fb8914b6c93de",
-    "revision": "22823e912c7833f02f95800fdef4de4ca61714bc"
+    "archive": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/agents-v0.4.1/qrcode-barcode-scanner-skill-0.2.9.tar.gz",
+    "sha256": "21be6cb5932c318a4a6382c4a0d548abfa6f88aea5eaa8bb3684a52795af4bd7",
+    "revision": "512f6bd27aadf30a32eea1ec3e1f4d78ac7cc717"
   },
   "files": {
     ".github/workflows/check.yml": "af0dbcba294643210b168fed0fdb81de6ec0db71bef7ce15efa9a149b6efe4f5",
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    ".well-known/agent-skills/index.json": "89488d68cc2e678eef4f0acc91400b60be146dfc4c3ea38cc604e595797b49e9",
-    ".well-known/agent-skills/qrcode-barcode-scanner-0.2.7.tar.gz": "61876b62db037e636db6ff077de166d245a4f7cdabc9810b5f0fb8914b6c93de",
+    ".well-known/agent-skills/index.json": "22e21b2f57aa72efd426845c73bce065940b42c989e2c25b224382c0e936b22e",
+    ".well-known/agent-skills/qrcode-barcode-scanner-0.2.9.tar.gz": "21be6cb5932c318a4a6382c4a0d548abfa6f88aea5eaa8bb3684a52795af4bd7",
     ".well-known/skills/index.json": "0738242a77ecbd73935acdd598947c9ea140251e1e03e9880b8d84341d0f9135",
     ".well-known/skills/qrcode-barcode-scanner/LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    ".well-known/skills/qrcode-barcode-scanner/README.md": "5a75d1ba9247d8802760430a3cd4f943bd868000d7439f802af0eaf742ad8d1f",
-    ".well-known/skills/qrcode-barcode-scanner/SKILL.md": "c739b747b0fb9b5d44b9abdfd250da2ca4462926657a760289c40b9886aa64b7",
-    ".well-known/skills/qrcode-barcode-scanner/references/report.md": "e105af59a57e9454c4dd4004e8e72ee830b6741617c1eb16424dc8ef7196afa5",
-    ".well-known/skills/qrcode-barcode-scanner/scripts/scan.mjs": "dd4076dba2b5e43985fd4dd27b4514089dbe26480742e832d8579b8ff14e355c",
+    ".well-known/skills/qrcode-barcode-scanner/README.md": "bf947f493aa052e1ba96529c64d24614828bbc59d0080d64545814e5fb11a0cf",
+    ".well-known/skills/qrcode-barcode-scanner/SKILL.md": "6b2a4048b6306a70d05c50a67bb83065d4c85284e911973d232c318a058a8078",
+    ".well-known/skills/qrcode-barcode-scanner/references/report.md": "4d27c01e7b02ac0cff93f5f55645fc12933e3890ab8d82302dd4db62b3196965",
+    ".well-known/skills/qrcode-barcode-scanner/scripts/scan.mjs": "ebfdff791eeea905ba7a55a3413c1993f8ae989ef141200a3374aa4b4f05bc70",
     "404.html": "0c7a9977481d16fb5c605408bdfb2611c34b5eb02dc0ee07e22602b619bb5ee1",
+    "9e1780671ff8d6c8f8c7a1bb6d5a2ca5.txt": "b21399da968fbece41d4f5381215ccc93f504db38254666f23d281d01a41e092",
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
-    "README.md": "06daec8843a2a50f246955d6381d8361203b86d19a50cdb5fc335aaefbdaa9d5",
+    "README.md": "2e4114d040eb8da35a1403dd5292ff9a5928fb33a4cf362c6d5edaa06432dc60",
     "assets/adobe-express.webp": "51c680f080d4f0f3dcdc61b3554f91189476ed0c4d5b05213e38d1794eacc3e2",
     "assets/agents.webp": "149099fa8cf464ef5a62632447e2179a51a6831ccf6f8e71bc99a8c96f191315",
     "assets/apple-touch-icon.png": "e5f45550b60c983b0d5f693294118a530f269677b44129902cb8e4b3730342fb",
@@ -52,11 +53,11 @@
     "favicon.ico": "19bd7ee40960ebbfe8ee9fa263b8fd9a5a4b4cec107dfd449c0872b14e53c6cb",
     "fr/scanner-qr-code-canva/index.html": "7c41ff8f6f91d0215c413597a1452ef6ea37213e6ecb75f407ade6408c97ed32",
     "google1c3adbfccfc79ecd.html": "91c4a891c0a57b7ea2fddcb842f85c11c12d8247a4e3ea7afb9aef1fd9967e33",
-    "index.html": "631bc92e273b6cad4cbc2ffe82def2ec9efa497309f0768d0128f1b6b6e75123",
+    "index.html": "de2d4c5aa140a64905fbc740cd637b9da26db2c3791496d0d866eb027c1bfd24",
     "privacy/index.html": "eac20ef0eb81430c400b972628800bcbc626aa0d1b9419122225f1f9150ff3a8",
     "robots.txt": "f97cf05b9e1cdac1f47c4f7352e700d07f0e68e974b7a4d22264e35c681bda0b",
     "sitemap.xml": "251098dd787f9e8decb10c11e06aff9bf41be007102192caad99b6747718c18f",
     "support/index.html": "885acffcae698ff8731ad2cbc31c4e590e3269d293344705f56fa180c822ee64",
-    "terms/index.html": "cc51975501af21f1eafd1921e6b57cfdeeb0eeda28bb8c02d6212ec24fd58a58"
+    "terms/index.html": "b50dff089c0d6d106de5dcd0a4f346af0b3671ca30c3d0c397815938bc29aadd"
   }
 }
