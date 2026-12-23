@@ -2,7 +2,7 @@
   "schema": "qrscan-publisher-site/1",
   "engine": {
     "repository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust",
-    "revision": "21d6eb1ddeb755514fd2cd2d2f359065f20cde9b"
+    "revision": "27c453a90767e288fe0e79eb103559336192fa2d"
   },
   "skill": {
     "archive": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/download/agents-v0.4.1/qrcode-barcode-scanner-skill-0.2.9.tar.gz",
@@ -25,7 +25,7 @@
     "LICENSE": "f4d433b564117e27b6aaf8f2902f2200368f57bb2d8286129c2f1774c000295a",
     "README.md": "c6ccdd7cc476fca0d368e499a6f21d06fa1eebcb65a2c1b8b2249eec5ef3bd3b",
     "assets/adobe-express.webp": "51c680f080d4f0f3dcdc61b3554f91189476ed0c4d5b05213e38d1794eacc3e2",
-    "assets/agents.webp": "149099fa8cf464ef5a62632447e2179a51a6831ccf6f8e71bc99a8c96f191315",
+    "assets/agents.webp": "8e931047453cf750675a9ef852c15440ba3cad40db2a09427c8e5893f9771d8f",
     "assets/apple-touch-icon.png": "e5f45550b60c983b0d5f693294118a530f269677b44129902cb8e4b3730342fb",
     "assets/canva-guide-en.jpg": "5873b65beb71b6f8fa58522b7baa329ae141d05871cf5c02c1659170d25e1c85",
     "assets/canva-guide-fr.jpg": "5873b65beb71b6f8fa58522b7baa329ae141d05871cf5c02c1659170d25e1c85",
@@ -53,7 +53,7 @@
     "favicon.ico": "19bd7ee40960ebbfe8ee9fa263b8fd9a5a4b4cec107dfd449c0872b14e53c6cb",
     "fr/scanner-qr-code-canva/index.html": "5cb4e4ff0c75f87e9f7818103db4b8a2eab65659396d3a7153749cceb4064e6c",
     "google1c3adbfccfc79ecd.html": "91c4a891c0a57b7ea2fddcb842f85c11c12d8247a4e3ea7afb9aef1fd9967e33",
-    "index.html": "f038e2967f3dd197bb3fbecd8709f50f976b420bd176724d5f887595ed187998",
+    "index.html": "cfabf734f494cc34f63a24e1eeb06cb83cd4e47c48e82d4e32cfa2cb2378e740",
     "install/index.html": "05d4767b60886d1c3e467f6fd8dbf89f3d404c0f7b98eb9add9352cd310709e1",
     "privacy/index.html": "d4805f035f5313e3acde1abc320ee645fa5b1c2af60a1a12ce9b75ca3e89de3b",
     "robots.txt": "f97cf05b9e1cdac1f47c4f7352e700d07f0e68e974b7a4d22264e35c681bda0b",
