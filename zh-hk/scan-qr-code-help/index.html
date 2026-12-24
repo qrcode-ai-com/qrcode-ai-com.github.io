@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>掃描圖片中的二維碼：讀不到碼時應怎麼辦 · QR Code AI</title>
+<meta name="description" content="掃描圖片中的二維碼說明：支援的圖片格式和檔案大小、一張圖片有多個條碼、掃描不到時的處理方法、各種錯誤訊息的意思，以及可以在哪裏提問或回報問題。">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/zh-hk/scan-qr-code-help/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/support/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/skandeer-qr-kode-van-foto/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/cara-scan-qr-code/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/imbas-kod-qr-daripada-gambar/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/escanejar-codi-qr-imatge/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/nacteni-qr-kodu-z-obrazku/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/scan-qr-kode-fra-billede/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/hilfe-qr-code-lesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/ayuda-escanear-qr/">
+<link rel="alternate" hreflang="es-MX" href="https://qrcode-ai-com.github.io/es-mx/escanear-codigo-qr-de-una-imagen/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/aide-lire-qr-code/">
+<link rel="alternate" hreflang="fr-CA" href="https://qrcode-ai-com.github.io/fr-ca/scanner-code-qr-image/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/skanna-qr-koda-af-mynd/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/aiuto-qr-code-scanner/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/nuskaityti-qr-koda-is-nuotraukos/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/qr-kod-beolvasas-segitseg/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/hulp-bij-qr-code-scannen/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/skanne-qr-kode-fra-bilde/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/jak-zeskanowac-kod-qr/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/ajuda-ler-qr-code/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/ler-qr-code-de-uma-imagem/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/scanare-cod-qr-din-imagine/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/nacitanie-qr-kodu-z-obrazka/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/skeniranje-qr-kode-s-slike/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/skeniranje-qr-koda-sa-slike/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/skannaa-qr-koodi-kuvasta/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/hjalp-skanna-qr-kod/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/tro-giup-quet-ma-qr/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/qr-kod-okutma-yardim/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/skanarisma-qr-code-apo-eikona/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/skanirane-na-qr-kod-ot-snimka/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/kak-skanirovat-qr-kod/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/skanuvaty-qr-kod-z-foto/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/scan-barcode-help/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/scan-barcode-help/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/scan-qr-code-help/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/padathil-qr-code-scan/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/scan-qr-code-help/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/scan-qr-code-help/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/%E4%BD%BF%E3%81%84%E6%96%B9/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/scan-qr-code-help/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/scan-qr-code-help/">
+<link rel="alternate" hreflang="zh-HK" href="https://qrcode-ai-com.github.io/zh-hk/scan-qr-code-help/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/support/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="zh_HK">
+<meta property="og:title" content="掃描圖片中的二維碼：讀不到碼時應怎麼辦">
+<meta property="og:description" content="掃描圖片中的二維碼說明：支援的圖片格式和檔案大小、一張圖片有多個條碼、掃描不到時的處理方法、各種錯誤訊息的意思，以及可以在哪裏提問或回報問題。">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/zh-hk/scan-qr-code-help/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/card-zh-hk.jpg">
+<meta property="og:image:alt" content="從上方俯瞰的灰綠色包裹，周圍放着甜柿、一罐茶葉和轉紅的葉子。標籤上有深紅色二維碼和 STOCK-4827 條碼。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="掃描圖片中的二維碼：讀不到碼時應怎麼辦">
+<meta name="twitter:description" content="掃描圖片中的二維碼說明：支援的圖片格式和檔案大小、一張圖片有多個條碼、掃描不到時的處理方法、各種錯誤訊息的意思，以及可以在哪裏提問或回報問題。">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/card-zh-hk.jpg">
+<meta name="twitter:image:alt" content="從上方俯瞰的灰綠色包裹，周圍放着甜柿、一罐茶葉和轉紅的葉子。標籤上有深紅色二維碼和 STOCK-4827 條碼。">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/zh-hk/#website", "url": "https://qrcode-ai-com.github.io/zh-hk/", "name": "二維碼及條碼掃描器", "inLanguage": "zh-HK", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/zh-hk/scan-qr-code-help/#page", "url": "https://qrcode-ai-com.github.io/zh-hk/scan-qr-code-help/", "name": "掃描圖片中的二維碼：讀不到碼時應怎麼辦", "description": "掃描圖片中的二維碼說明：支援的圖片格式和檔案大小、一張圖片有多個條碼、掃描不到時的處理方法、各種錯誤訊息的意思，以及可以在哪裏提問或回報問題。", "inLanguage": "zh-HK", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/zh-hk/#website"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "二維碼及條碼掃描器", "item": "https://qrcode-ai-com.github.io/zh-hk/"}, {"@type": "ListItem", "position": 2, "name": "掃描圖片中的二維碼：讀不到碼時應怎麼辦", "item": "https://qrcode-ai-com.github.io/zh-hk/scan-qr-code-help/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="reference">
+<a class="skip" href="#main">跳至內容</a>
+<header>
+<p class="brand"><a href="/zh-hk/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>二維碼及條碼掃描器</span></a></p>
+<nav class="site" aria-label="網站">
+<ul>
+<li><a href="/zh-hk/">主頁</a></li>
+<li><a href="/zh-hk/install-qr-code-scanner/">安裝</a></li>
+<li><a href="/zh-hk/canva-qr-code-scanner/">Canva 教學</a></li>
+<li><a href="/zh-hk/scan-qr-code-help/" aria-current="page">說明</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/zh-tw/" hreflang="zh-TW">試用</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="語言">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">語言: </span>繁體中文（香港）</summary>
+<ul>
+<li><a href="/support/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/skandeer-qr-kode-van-foto/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/cara-scan-qr-code/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/imbas-kod-qr-daripada-gambar/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/escanejar-codi-qr-imatge/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/nacteni-qr-kodu-z-obrazku/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/scan-qr-kode-fra-billede/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/hilfe-qr-code-lesen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/ayuda-escanear-qr/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/escanear-codigo-qr-de-una-imagen/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/aide-lire-qr-code/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/scanner-code-qr-image/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/skanna-qr-koda-af-mynd/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/aiuto-qr-code-scanner/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/nuskaityti-qr-koda-is-nuotraukos/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/qr-kod-beolvasas-segitseg/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/hulp-bij-qr-code-scannen/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/skanne-qr-kode-fra-bilde/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/jak-zeskanowac-kod-qr/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/ajuda-ler-qr-code/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/ler-qr-code-de-uma-imagem/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/scanare-cod-qr-din-imagine/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/nacitanie-qr-kodu-z-obrazka/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/skeniranje-qr-kode-s-slike/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/skeniranje-qr-koda-sa-slike/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/skannaa-qr-koodi-kuvasta/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/hjalp-skanna-qr-kod/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/tro-giup-quet-ma-qr/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/qr-kod-okutma-yardim/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/skanarisma-qr-code-apo-eikona/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/skanirane-na-qr-kod-ot-snimka/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/kak-skanirovat-qr-kod/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/skanuvaty-qr-kod-z-foto/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/scan-barcode-help/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/scan-barcode-help/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/scan-qr-code-help/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/padathil-qr-code-scan/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/scan-qr-code-help/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/scan-qr-code-help/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/%E4%BD%BF%E3%81%84%E6%96%B9/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/scan-qr-code-help/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/scan-qr-code-help/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/scan-qr-code-help/" hreflang="zh-HK" lang="zh-HK" aria-current="true">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<nav class="contents" aria-label="本頁內容">
+<ul>
+<li><a href="#image-files">圖片格式與大小</a></li>
+<li><a href="#several-codes">一張圖片有多個碼</a></li>
+<li><a href="#scan-tips">找不到碼</a></li>
+<li><a href="#text">讀到的文字與預期不同</a></li>
+<li><a href="#errors">錯誤訊息</a></li>
+<li><a href="#canva">在 Canva 中</a></li>
+<li><a href="#adobe-express">在 Adobe Express 中</a></li>
+<li><a href="#photoshop">在 Photoshop 中</a></li>
+<li><a href="#online">網上讀取或製作</a></li>
+<li><a href="#issues">提問或回報問題</a></li>
+<li><a href="#security">回報安全漏洞</a></li>
+</ul>
+</nav>
+<div class="text">
+<h1>掃描圖片中的二維碼：說明</h1>
+<p class="lead">要成功掃描圖片中的二維碼，碼必須清晰、完整，而且四周要留白。本頁說明讀不到碼或出現訊息時該怎麼做，以及<a href="#issues">在哪裏提問</a>。</p>
+
+<h2 id="image-files">圖片格式與大小</h2>
+<p>掃描器可讀取 PNG、JPEG、WebP 和 GIF 檔。每項工具各有上限：</p>
+<ul>
+<li><strong>瀏覽器擴充功能：</strong>每張圖片 32 MB。</li>
+<li><strong>Adobe Express：</strong>每個檔案 32 MB、每邊 10,000 像素，總計 6,400 萬像素。</li>
+<li><strong>Photoshop：</strong>每個檔案 32 MiB。超過 16,777,216 像素時，外掛程式會讀取文件或選取範圍的縮小預覽。</li>
+<li><strong>Canva：</strong>讀取裁切和套用濾鏡之前的原始檔案。</li>
+</ul>
+<p>檔案太大時，請一次匯出一張標籤。</p>
+
+<h2 id="several-codes">一張圖片有多個碼</h2>
+<p>掃描器會列出找到的每個碼，並附上格式和文字，毋須做任何設定。</p>
+<figure class="sample">
+<img src="/assets/zh-hk/report.webp" width="1080" height="675" alt="擴充功能左側顯示街市檔口的相片，右側列出找到的五個碼，並附上各自的格式和文字。" loading="lazy">
+<figcaption>
+<p>瀏覽器擴充功能從街市檔口相片讀到五個碼：QR Code、<span class="whole">EAN-13</span>、Data Matrix、Code 128 和 Aztec。</p>
+</figcaption>
+</figure>
+<p>如果只需要其中一個碼，請在掃描前把圖片裁切到該碼周圍。在 Photoshop 中，只要建立選取範圍即可。</p>
+
+<h2 id="scan-tips">找不到碼</h2>
+<ol>
+<li><strong>使用更清晰的圖片。</strong>太小、模糊或過度壓縮的碼會失去細節。請用原始檔案，不要用螢幕截圖。</li>
+<li><strong>四周留白。</strong>在碼的周圍保留明亮的空白，不要有文字或邊框。</li>
+<li><strong>選擇最仔細的模式：</strong>在擴充功能中是「精細」，在 Canva、Adobe Express 和 Photoshop 面板中是 <strong lang="en">Full</strong>。「快速」（<strong lang="en">Fast</strong>）適合清晰的圖片，「極速」（<strong lang="en">Frame</strong>）適合又大又清楚的碼。</li>
+<li><strong>測試匯出後的檔案。</strong>反光、陰影或蓋在碼上的元素都可能讓碼無法讀取。</li>
+<li><strong>與確定可用的範例比較：</strong><a href="/zh-hk/install-qr-code-scanner/#first-scan">包裹相片</a>中有兩個內容已知的碼。</li>
+</ol>
+
+<h2 id="text">讀到的文字與預期不同</h2>
+<p>比對時會區分大小寫、空格和看不見的字元：<code>STOCK-4827</code> 和 <code>stock-4827</code> 並不相同。網址會以文字顯示，請先看清楚再開啟。沒有任何面板會自動開啟連結。</p>
+
+<h2 id="errors">錯誤訊息</h2>
+<dl>
+<dt>「找不到任何碼。」</dt>
+<dd>圖片已讀取，但沒有找到碼。請依照<a href="#scan-tips">上方的貼士</a>操作。</dd>
+<dt>「掃描未完成。請嘗試精細模式。」</dt>
+<dd>這個模式的時間已用完。請選擇「精細」，或把圖片裁切到只剩有碼的部分。</dd>
+<dt>「圖片大小超過 32 MB。」</dt>
+<dd>請匯出較小的圖片，或只匯出有碼的部分。</dd>
+<dt>「請允許存取這個網站上的圖片，或儲存圖片後將其拖曳至此。」</dt>
+<dd>網站不允許擴充功能取得圖片。請先儲存圖片，再拖放到擴充功能視窗。</dd>
+<dt><code>qrscan</code> 以結束代碼 1 或 2 結束</dt>
+<dd>0：至少找到一個碼。1：圖片中沒有碼。2：檔案不存在、已損毀，或不是支援的圖片。終端機的英文訊息會說明原因。</dd>
+</dl>
+
+<h2 id="canva">在 Canva 中</h2>
+<p>如果看不到掃描按鈕，請只選取一張 PNG 或 JPEG 圖片。這個應用程式正由 Canva 審查，按鈕目前為英文。<a href="/zh-hk/canva-qr-code-scanner/">Canva 教學</a>示範每個步驟。</p>
+
+<h2 id="adobe-express">在 Adobe Express 中</h2>
+<p>這個附加元件正由 Adobe 審查。如果您已經可以使用，請開啟設計，前往附加元件，選擇 <strong lang="en">QR Code Barcode Scanner</strong>。如果有對應的語言，面板會跟着 Adobe Express 的語言顯示。</p>
+<ol>
+<li>要檢查標籤或連結時，請在「預期文字」輸入完全正確的值。</li>
+<li>選擇「掃描此頁」或「掃描前 20 頁」。從第 21 頁起，請逐頁開啟並掃描。</li>
+<li>查看每一頁下方的格式和文字。如果掃描多頁後少了某個碼，請開啟該頁單獨掃描。對於還沒開啟過的頁面，Adobe Express 可能會提供較不清晰的圖片。</li>
+</ol>
+<p>掃描器看到的設計與畫面上顯示的相同。如果碼很小或被遮住，請用「掃描影像檔」讀取原始檔案。</p>
+
+<h2 id="photoshop">在 Photoshop 中</h2>
+<p>這個外掛程式仍在開發中，需要 Photoshop 25.0 或更新版本。</p>
+<ol>
+<li>「掃描文件」會一併讀取所有可見圖層，不會變更文件。</li>
+<li>「掃描選取範圍」只讀取選取的區域。如果選取範圍是不規則形狀，會讀取包住它的矩形。</li>
+<li>將每個結果與「預期文字」比對。如果是書籍封面，請輸入不含連字號的 ISBN，因為條碼內只有 13 位數字。</li>
+</ol>
+
+<h2 id="online">網上讀取或製作</h2>
+<p>QR Code AI 網站的這些頁面都是中文，毋須安裝。</p>
+<ul>
+<li>用相機或圖片讀取：<a href="https://qrcode-ai.com/zh-HK/%E4%BA%8C%E7%B6%AD%E7%A2%BC%E6%8E%83%E6%8F%8F%E5%99%A8">二維碼掃描</a>和<a href="https://qrcode-ai.com/zh-HK/%E6%A2%9D%E7%A2%BC%E6%8E%83%E6%8F%8F%E5%99%A8">條碼掃描</a></li>
+<li>用手機讀取：<a href="https://qrcode-ai.com/zh-HK/%E4%BA%8C%E7%B6%AD%E7%A2%BC%E6%8E%83%E6%8F%8F%E5%99%A8/app">二維碼掃描應用程式</a>和<a href="https://qrcode-ai.com/zh-HK/%E6%A2%9D%E7%A2%BC%E6%8E%83%E6%8F%8F%E5%99%A8/app">條碼掃描應用程式</a></li>
+<li>製作測試用的碼：<a href="https://qrcode-ai.com/zh-HK/qr-code-generator">二維碼產生器</a>和<a href="https://qrcode-ai.com/zh-HK/%E6%A2%9D%E7%A2%BC%E7%94%A2%E7%94%9F%E5%99%A8">條碼產生器</a></li>
+<li>圖解教學：<a href="https://qrcode-ai.com/zh-HK/%E4%BA%8C%E7%B6%AD%E7%A2%BC%E6%8E%83%E6%8F%8F%E5%99%A8/integrations">二維碼整合</a>和<a href="https://qrcode-ai.com/zh-HK/%E6%A2%9D%E7%A2%BC%E6%8E%83%E6%8F%8F%E5%99%A8/integrations">條碼整合</a></li>
+</ul>
+
+<h2 id="issues">提問或回報問題</h2>
+<p>請先查看是否已有相同主題，再到 GitHub 的<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/issues" hreflang="en">掃描器問題頁面</a>（英文）建立新主題。請寫明使用的工具或套件及其版本、您的系統、預期的結果和實際發生的情況。</p>
+<p>所有主題都是公開的。請附上使用虛構資料的測試圖片，並移除螢幕截圖、檔名和掃描報告中的個人資料。</p>
+
+<h2 id="security">回報安全漏洞</h2>
+<p>請勿在公開主題中提及漏洞。請依照<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/security/policy" hreflang="en">安全政策</a>（英文），其中說明如何私下回報。</p>
+
+<p lang="en">Adobe, Adobe Express and Photoshop are either registered trademarks or trademarks of Adobe
+in the United States and/or other countries.</p>
+</div>
+</main>
+<footer>
+<p>二維碼及條碼掃描器是開放原始碼軟件。原始碼放在 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.zh-TW.md">GitHub 儲存庫</a>，本網站則由 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a> 資料夾產生。</p>
+<p>法律文件只提供英文版：<a href="/terms/" hreflang="en">授權條款</a> · <a href="/privacy/" hreflang="en">私隱</a></p>
+<p>QR Code AI：<a href="https://qrcode-ai.com/zh-HK">qrcode-ai.com</a>。本網站不使用 Cookie，不統計訪客，也不執行任何指令碼。</p>
+</footer>
+</body>
+</html>

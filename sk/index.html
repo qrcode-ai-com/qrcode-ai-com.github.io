@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Čítačka čiarových kódov a QR kódov zadarmo · QR Code AI</title>
+<meta name="description" content="Čítačka čiarových kódov a QR kódov zadarmo, s otvoreným zdrojovým kódom. Prečíta kódy z fotky, snímky obrazovky či etikety v prehliadači aj vo vašej aplikácii.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/sk/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/">
+<link rel="alternate" hreflang="es-MX" href="https://qrcode-ai-com.github.io/es-mx/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/">
+<link rel="alternate" hreflang="fr-CA" href="https://qrcode-ai-com.github.io/fr-ca/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/">
+<link rel="alternate" hreflang="zh-HK" href="https://qrcode-ai-com.github.io/zh-hk/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="sk_SK">
+<meta property="og:title" content="Čítačka čiarových kódov a QR kódov zadarmo">
+<meta property="og:description" content="Čítačka čiarových kódov a QR kódov zadarmo, s otvoreným zdrojovým kódom. Prečíta kódy z fotky, snímky obrazovky či etikety v prehliadači aj vo vašej aplikácii.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/sk/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/card-sk.jpg">
+<meta property="og:image:alt" content="Levanduľovomodrý balík pri pohľade zhora, medzi marhuľami a levanduľou. Na štítku je tmavozelený QR kód a čiarový kód STOCK-4827.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Čítačka čiarových kódov a QR kódov zadarmo">
+<meta name="twitter:description" content="Čítačka čiarových kódov a QR kódov zadarmo, s otvoreným zdrojovým kódom. Prečíta kódy z fotky, snímky obrazovky či etikety v prehliadači aj vo vašej aplikácii.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/card-sk.jpg">
+<meta name="twitter:image:alt" content="Levanduľovomodrý balík pri pohľade zhora, medzi marhuľami a levanduľou. Na štítku je tmavozelený QR kód a čiarový kód STOCK-4827.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/sk/#website", "url": "https://qrcode-ai-com.github.io/sk/", "name": "Čítačka QR kódov a čiarových kódov", "inLanguage": "sk", "publisher": {"@id": "https://qrcode-ai.com/#organization"}, "description": "Čítačka čiarových kódov a QR kódov zadarmo, s otvoreným zdrojovým kódom. Prečíta kódy z fotky, snímky obrazovky či etikety v prehliadači aj vo vašej aplikácii."}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/sk/#page", "url": "https://qrcode-ai-com.github.io/sk/", "name": "Čítačka čiarových kódov a QR kódov zadarmo", "description": "Čítačka čiarových kódov a QR kódov zadarmo, s otvoreným zdrojovým kódom. Prečíta kódy z fotky, snímky obrazovky či etikety v prehliadači aj vo vašej aplikácii.", "inLanguage": "sk", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/sk/#website"}, "about": {"@id": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust#code"}}, {"@type": "SoftwareSourceCode", "@id": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust#code", "name": "QR Code & Barcode Scanner", "description": "Čítačka čiarových kódov a QR kódov zadarmo, s otvoreným zdrojovým kódom. Prečíta kódy z fotky, snímky obrazovky či etikety v prehliadači aj vo vašej aplikácii.", "codeRepository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust", "programmingLanguage": "Rust", "license": "https://qrcode-ai-com.github.io/terms/", "image": "https://qrcode-ai-com.github.io/assets/card-sk.jpg", "author": {"@id": "https://qrcode-ai.com/#organization"}}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="home">
+<a class="skip" href="#main">Prejsť na obsah</a>
+<header>
+<p class="brand"><a href="/sk/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>Čítačka QR kódov a čiarových kódov</span></a></p>
+<nav class="site" aria-label="Web">
+<ul>
+<li><a href="/sk/" aria-current="page">Úvod</a></li>
+<li><a href="/sk/instalacia-citacky-ciarovych-kodov/">Inštalácia</a></li>
+<li><a href="/sk/nacitanie-qr-kodu-canva/">Návod pre Canvu</a></li>
+<li><a href="/sk/nacitanie-qr-kodu-z-obrazka/">Pomoc</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/sk/">Demo</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Jazyk">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Jazyk: </span>Slovenčina</summary>
+<ul>
+<li><a href="/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/" hreflang="sk" lang="sk" aria-current="true">Slovenčina</a></li>
+<li><a href="/sl/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<section class="hero leaf" aria-labelledby="title">
+<div>
+<h1 id="title">Čítačka čiarových kódov a QR kódov, zadarmo a s otvoreným kódom</h1>
+<p class="lead">Táto čítačka čiarových kódov prečíta aj QR kódy. Stačí jej fotka, snímka obrazovky alebo
+etiketa a pri každom kóde ukáže formát a presný text. Je zadarmo a funguje v prehliadači aj vo vašej
+aplikácii.</p>
+<p class="actions"><a class="action" href="/sk/instalacia-citacky-ciarovych-kodov/">Nainštalovať čítačku</a>
+<a class="action second" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/sk/">Vyskúšať demo</a></p>
+<p class="note">Bez účtu. Čítacie jadro funguje bez pripojenia na internet a obrázok, ktorý otvoríte v deme,
+zostane vo vašom zariadení.</p>
+</div>
+<figure class="sample">
+<img src="/assets/sk/market.webp" width="1080" height="720" alt="Koralový obrus na trhovisku pri pohľade zhora. Medzi paprikami, slivkami, cesnakom, kukuricou, makovicami a kuriatkami je päť kódov: čiarový kód na štítku sliviek, QR kód na tabuľke „Dnes lečo“, Data Matrix na fialovej kartičke maku a na bločku ďalší čiarový kód a kód Aztec." fetchpriority="high">
+<figcaption>
+<p>Verzia 0.14.1 prečíta na tejto fotke päť kódov:</p>
+<dl>
+<dt>QR kód</dt><dd><code>https://qrcode-ai.com/sk-SK</code></dd>
+<dt><span class="whole">EAN-13</span></dt><dd><code>2400612002405</code></dd>
+<dt>Data Matrix</dt><dd><code>DEBNA-07</code></dd>
+<dt>Code 128</dt><dd><code>48120612</code></dd>
+<dt>Aztec</dt><dd><code>EUR 15,00</code></dd>
+</dl>
+</figcaption>
+</figure>
+</section>
+
+<section aria-labelledby="formats">
+<h2 id="formats">Ktoré QR kódy a čiarové kódy prečíta?</h2>
+<p>Jedno skenovanie môže vrátiť viac kódov v rôznych formátoch. Ako dobre sa prečíta poškodený alebo naklonený
+kód, závisí od jeho formátu.</p>
+<ul class="formats">
+<li>
+<img src="/assets/sk/qr.webp" width="480" height="320" alt="Zarámovaný plagát na koncert s veľkým QR kódom na vstupenky, na tmavozelenej stene vedľa večerného dvora s pavlačou." loading="lazy">
+<h3>QR kódy</h3>
+<p>QR Code, Micro QR Code, rMQR Code</p>
+<p class="read">Na tejto fotke: QR kód, <code>https://qrcode-ai.com/sk-SK</code></p>
+</li>
+<li>
+<img src="/assets/sk/matrix.webp" width="480" height="320" alt="Fialová kartička „Mak, 2,60 € za 250 g“ s kódom Data Matrix, na koralovom obruse." loading="lazy">
+<h3>Maticové a skladané kódy</h3>
+<p>Data Matrix, Aztec, PDF417, MaxiCode</p>
+<p class="read">Na tejto fotke: Data Matrix, <code>DEBNA-07</code></p>
+</li>
+<li>
+<img src="/assets/sk/product.webp" width="480" height="320" alt="Svetlofialový štítok „Slivky, 1,80 € za kilo“ s čiarovým kódom, vedľa neho červené a žlté papriky." loading="lazy">
+<h3>Čiarové kódy výrobkov</h3>
+<p><span class="whole">EAN-13</span>, <span class="whole">EAN-8</span>, <span class="whole">UPC-A</span>, <span class="whole">UPC-E</span></p>
+<p class="read">Na tejto fotke: <span class="whole">EAN-13</span>, <code>2400612002405</code></p>
+</li>
+<li>
+<img src="/assets/sk/label.webp" width="720" height="480" alt="Levanduľovomodrý balík a jeho prepravný štítok s tmavozeleným QR kódom a širokým čiarovým kódom." loading="lazy">
+<h3>Ďalšie čiarové kódy</h3>
+<p>Code 128, Code 39, Code 93, Codabar, ITF, Telepen, GS1 DataBar, DataBar Limited, DataBar Expanded</p>
+<p class="read">Na tejto fotke: Code 128, <code>STOCK-4827</code></p>
+</li>
+</ul>
+</section>
+
+<section class="tint" aria-labelledby="integrations">
+<h2 id="integrations">Čítačka v nástrojoch, ktoré už používate</h2>
+<p>Všetky tieto verzie majú rovnaké čítacie jadro. Stránka o <a href="/privacy/" hreflang="en">ochrane
+súkromia</a> (po anglicky) opisuje, čo ktorá z nich číta, ukladá a odosiela.</p>
+
+<h3 id="browser">V prehliadači a na vašom webe</h3>
+<div class="split pair">
+<ul class="cards">
+<li class="card">
+<img src="/assets/sk/extension.webp" width="1080" height="675" alt="Okno rozšírenia vedľa plagátu na koncert: ukazuje webovú adresu prečítanú z QR kódu na plagáte a tlačidlo na skopírovanie textu." loading="lazy">
+<h4>Rozšírenie prehliadača</h4>
+<p>Kliknite na obrázok pravým tlačidlom a vyberte „Naskenovať tento obrázok“. Text každého kódu uvidíte skôr,
+ako otvoríte nejaký odkaz. Rozšírenie je k dispozícii pre Firefox. Verzie pre Chrome a Edge zatiaľ v ich
+obchodoch nie sú.</p>
+<p class="links"><a href="https://addons.mozilla.org/sk/firefox/addon/qr-code-barcode-scanner/">Pridať do
+Firefoxu</a></p>
+</li>
+</ul>
+<ul class="rows">
+<li>
+<h4>Doplnok pre WordPress</h4>
+<p>Vložte čítačku na stránku pomocou bloku alebo shortcodu. Návštevník vyberie obrázok alebo ho
+odfotí.</p>
+<p class="links"><a href="https://sk.wordpress.org/plugins/qr-code-ai-qr-barcode-scanner/">WordPress.org</a>
+<span>opis v angličtine</span></p>
+</li>
+<li>
+<h4>Modul pre Joomla</h4>
+<p>Tá istá čítačka na ktorejkoľvek pozícii modulu vo vašej šablóne Joomla.</p>
+<p class="links"><a href="https://extensions.joomla.org/extension/qr-code-barcode-scanner/">Joomla Extensions Directory</a></p>
+</li>
+</ul>
+</div>
+
+<h3 id="design">V grafickom programe, pred tlačou</h3>
+<div class="split pair">
+<ul class="cards">
+<li class="card">
+<img src="/assets/sk/parcel.webp" width="960" height="640" alt="Levanduľovomodrý balík pri pohľade zhora, medzi marhuľami a levanduľou. Na štítku je tmavozelený QR kód a čiarový kód STOCK-4827." loading="lazy">
+<h4>QR Barcode Scanner pre Canvu</h4>
+<p>Vyberte obrázok etikety vo svojom návrhu a porovnajte jeho kódy so správnou hodnotou.</p>
+<p class="links"><span class="soon">Čaká na schválenie v Canve</span>
+<a href="/sk/nacitanie-qr-kodu-canva/">Návod krok za krokom</a></p>
+</li>
+</ul>
+<ul class="rows">
+<li>
+<h4>Doplnok pre Adobe Express</h4>
+<p>Prečíta kódy na jednej strane návrhu alebo na prvých 20 stranách.</p>
+<p class="links"><span class="soon">Čaká na schválenie v Adobe</span>
+<a href="/sk/nacitanie-qr-kodu-z-obrazka/#adobe-express">Ako sa používa</a></p>
+</li>
+<li>
+<h4>Doplnok pre Photoshop</h4>
+<p>Skontroluje všetky kódy v dokumente alebo iba tie vo vybranej oblasti.</p>
+<p class="links"><span class="soon">Vo vývoji</span> <a href="/sk/nacitanie-qr-kodu-z-obrazka/#photoshop">Ako
+sa používa</a></p>
+</li>
+</ul>
+</div>
+
+<h3 id="editors">V editore kódu alebo v notebooku</h3>
+<ul class="rows">
+<li>
+<h4>Rozšírenie pre VS Code</h4>
+<p>Kliknite pravým tlačidlom na obrázok v projekte, prečítajte kódy a skopírujte text.</p>
+<p class="links"><span>Po anglicky:</span>
+<a href="https://marketplace.visualstudio.com/items?itemName=qrcode-ai-com.qrcode-barcode-scanner" hreflang="en">Visual
+Studio Marketplace</a>
+<a href="https://open-vsx.org/extension/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Open VSX</a></p>
+</li>
+<li>
+<h4>Doplnok pre Obsidian</h4>
+<p>Prečíta kódy z obrázka vo vašom trezore a vloží text do poznámky.</p>
+<p class="links"><span>Po anglicky:</span>
+<a href="https://community.obsidian.md/plugins/qrcode-barcode-scanner" hreflang="en">Obsidian
+Community</a></p>
+</li>
+<li>
+<h4>Rozšírenie pre JupyterLab</h4>
+<p>Kliknite pravým tlačidlom na obrázok v zozname súborov. Všetko prebehne na karte prehliadača.</p>
+<p class="links"><span>Po anglicky:</span>
+<a href="https://pypi.org/project/jupyterlab-qrcode-barcode-scanner/" hreflang="en">PyPI</a></p>
+</li>
+<li>
+<h4>Doplnok pre napari</h4>
+<p>Orámuje kódy vo vrstve s obrázkom a ukáže ich text.</p>
+<p class="links"><span>Po anglicky:</span>
+<a href="https://napari-hub.org/plugins/napari-qrcode-barcode-scanner.html" hreflang="en">napari hub</a></p>
+</li>
+<li>
+<h4>Uzly pre ComfyUI</h4>
+<p>Overia, či vygenerovaný obrázok stále obsahuje správny odkaz alebo číslo.</p>
+<p class="links"><span>Po anglicky:</span>
+<a href="https://registry.comfy.org/nodes/qrcode-barcode-scanner-nodes" hreflang="en">Comfy Registry</a></p>
+</li>
+</ul>
+
+<h3 id="agents">S agentom umelej inteligencie</h3>
+<div class="split">
+<ul class="cards">
+<li class="card">
+<img src="/assets/sk/agents.webp" width="720" height="450" alt="Levanduľovomodrý balík s QR kódom a čiarovým kódom, otázka na tieto kódy a dve hodnoty, ktoré vrátil nástroj scan_image." loading="lazy">
+<h4>Server MCP</h4>
+<p>Váš AI asistent prečíta kódy na obrázkoch uložených vo vašom počítači.</p>
+<p class="links"><span>Po anglicky:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner-mcp/v/0.4.1" hreflang="en">npm</a>
+<a href="https://registry.modelcontextprotocol.io/?q=qrcode-barcode-scanner" hreflang="en">MCP Registry</a>
+<a href="https://glama.ai/mcp/servers/qrcode-ai-com/qrcode-barcode-scanner-mcp" hreflang="en">Glama</a></p>
+</li>
+</ul>
+<ul class="rows">
+<li>
+<h4>Zručnosť (skill) pre programovacích agentov</h4>
+<p>Naučí agenta naskenovať obrázok skôr, ako kód použije.</p>
+<p class="links"><span>Po anglicky:</span>
+<a href="https://clawhub.ai/qrcode-ai-com/skills/qrcode-barcode-scanner" hreflang="en">ClawHub</a>
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin" hreflang="en">Doplnok pre Claude Code
+a Codex</a></p>
+</li>
+<li>
+<h4>Doplnok pre OpenClaw</h4>
+<p>Prečíta kódy z fotky, snímky obrazovky alebo bločka poslaného v konverzácii.</p>
+<p class="links"><span>Po anglicky:</span>
+<a href="https://clawhub.ai/qrcode-ai-com/plugins/qrcode-barcode-scanner" hreflang="en">OpenClaw na
+ClawHube</a></p>
+</li>
+<li>
+<h4>Doplnok pre Dify</h4>
+<p>Nástroj pre pracovné postupy a agentov Dify: dnu ide obrázok, von text kódov.</p>
+<p class="links"><span>Po anglicky:</span>
+<a href="https://marketplace.dify.ai/plugin/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Dify
+Marketplace</a></p>
+</li>
+<li>
+<h4>Balík pre Pi</h4>
+<p>Prečíta kódy z obrázka priamo v programovacom agentovi Pi.</p>
+<p class="links"><span>Po anglicky:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/pi-qrcode-barcode-scanner" hreflang="en">Pi na npm</a>
+<a href="https://pi.dev/packages/@qrcode-ai-com/pi-qrcode-barcode-scanner" hreflang="en">Galéria Pi</a></p>
+</li>
+</ul>
+</div>
+
+<h3 id="automation">V automatizácii</h3>
+<ul class="rows">
+<li>
+<h4>Služba HTTP na vlastnom serveri</h4>
+<p>Malý server: pošlete mu obrázok a vráti vám správu vo formáte JSON.</p>
+<p class="links"><span>Po anglicky:</span>
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http" hreflang="en">Obraz
+kontajnera</a></p>
+</li>
+<li>
+<h4>GitHub Action</h4>
+<p>Skenuje obrázky v repozitári a ohlási chybu, keď chýba očakávaný text.</p>
+<p class="links"><span>Po anglicky:</span>
+<a href="https://github.com/marketplace/actions/qr-code-barcode-scanner" hreflang="en">GitHub
+Marketplace</a></p>
+</li>
+<li>
+<h4>Uzol pre n8n</h4>
+<p>Prečíta kódy z obrázkov vášho postupu na vašom vlastnom serveri n8n.</p>
+<p class="links"><span>Po anglicky:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner" hreflang="en">n8n na
+npm</a></p>
+</li>
+<li>
+<h4>Uzol pre Node-RED</h4>
+<p>Prečíta súbor s obrázkom alebo jeho bajty na počítači, kde beží Node-RED.</p>
+<p class="links"><span>Po anglicky:</span>
+<a href="https://flows.nodered.org/node/@qrcode-ai-com/node-red-qrcode-barcode-scanner" hreflang="en">Node-RED
+Library</a></p>
+</li>
+<li>
+<h4>Komponent pre Activepieces</h4>
+<p>Pridá do vašich postupov krok, ktorý prečíta kódy z obrázka.</p>
+<p class="links"><span>Po anglicky:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/piece-qrcode-barcode-scanner" hreflang="en">Activepieces
+na npm</a></p>
+</li>
+<li>
+<h4>Apify Actor</h4>
+<p>Prejde zoznam adries alebo súborov s obrázkami a ku každému vráti výsledok.</p>
+<p class="links"><span>Po anglicky:</span>
+<a href="https://apify.com/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Apify Store</a></p>
+</li>
+</ul>
+
+<p class="note">Verzie pre Raycast, Zapier, Make a Replicate zatiaľ v ich katalógoch nie sú. Ich
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/integrations" hreflang="en">zdrojový
+kód</a> je verejný, opis je v angličtine.</p>
+<p class="note" lang="en">Adobe, Adobe Express and Photoshop are either registered trademarks or trademarks of Adobe
+in the United States and/or other countries.</p>
+</section>
+
+<section class="brand-ground" aria-labelledby="packages">
+<h2 id="packages">Čítačka čiarových kódov vo vašej aplikácii</h2>
+<div class="code">
+<div>
+<p>Balíky obsahujú priamo čítacie jadro, takže vaša aplikácia číta obrázky bez servera.</p>
+<p>Príklad je v Pythone. Uložte si <a href="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/sk/parcel.jpg">túto fotku balíka</a> vedľa skriptu. Na
+štítku je QR kód a čiarový kód Code 128 a príklad pre každý z nich vypíše jeden riadok.</p>
+<p>Dokumentácia pre Python je na webe <a href="https://qrcode-barcode-scanner.readthedocs.io/en/latest/" hreflang="en">Read the Docs</a> (po anglicky). Ďalšie
+dve stránky v angličtine:
+<a href="https://docs.rs/qrcode-barcode-scanner/latest/qrcode_barcode_scanner/" hreflang="en">balík pre Rust
+na docs.rs</a> a <a href="https://qrcode-ai-com.gitbook.io/qrcode-barcode-scanner" hreflang="en">prvý program
+v každom jazyku</a>.</p>
+<p>Nájdete tu aj krátky návod v slovenčine: <a href="https://qrcode-ai-com.gitbook.io/qrcode-barcode-scanner/languages/sk" hreflang="sk">ako načítať QR kód alebo čiarový kód z fotky</a>.</p>
+</div>
+<pre tabindex="0" aria-label="Príklad v Pythone"><code>import qrcode_barcode_scanner as qr
+
+with open("parcel.jpg", "rb") as image:
+    report = qr.scan(image.read())
+
+for code in report["detections"]:
+    print(code["symbology"], code["content"]["text"])
+
+<span class="output"># qr_code https://qrcode-ai.com/sk-SK
+# code128 STOCK-4827</span></code></pre>
+</div>
+<ul class="packages">
+<li><a href="https://pypi.org/project/qrcode-barcode-scanner/">Python</a><code>pip install qrcode-barcode-scanner</code></li>
+<li><a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner">Node.js</a><code>npm install @qrcode-ai-com/qrcode-barcode-scanner</code></li>
+<li><a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner-wasm">JavaScript v prehliadači</a><code>npm install @qrcode-ai-com/qrcode-barcode-scanner-wasm</code></li>
+<li><a href="https://crates.io/crates/qrcode-barcode-scanner">Rust</a><code>cargo add qrcode-barcode-scanner</code></li>
+<li><a href="https://github.com/qrcode-ai-com/homebrew-tap">Príkazový riadok v systémoch macOS a Linux</a><code>brew install qrcode-ai-com/tap/qrscan</code></li>
+<li><a href="https://community.chocolatey.org/packages/qrcode-barcode-scanner">Príkazový riadok vo Windowse</a><code>choco install qrcode-barcode-scanner</code></li>
+</ul>
+<p>Balíky pre Flutter, Swift, Kotlin, .NET, Go, PHP, Docker a Linux nájdete na
+<a href="/sk/instalacia-citacky-ciarovych-kodov/">stránke inštalácie</a>.</p>
+</section>
+
+<section aria-labelledby="questions">
+<h2 id="questions">Časté otázky</h2>
+<dl class="questions">
+<div><dt>Ako načítam QR kód z obrázka?</dt>
+<dd>Vo Firefoxe kliknite na obrázok pravým tlačidlom a vyberte „Naskenovať tento obrázok“. V termináli napíšte
+<code>qrscan photo.jpg</code>.</dd></div>
+<div><dt>Odosiela sa môj obrázok niekam?</dt>
+<dd>Čítacie jadro nič neodosiela. Niektoré verzie bežia na serveri, ktorý si sami vyberiete, napríklad Apify
+alebo vaša vlastná služba HTTP. Ich zoznam je v <a href="/privacy/#integrations" hreflang="en">opise ochrany
+súkromia</a> (po anglicky).</dd></div>
+<div><dt>Otvorí čítačka odkaz z QR kódu?</dt>
+<dd>Nie. Adresu vidíte ako text a otvorí sa, len ak ju otvoríte sami.</dd></div>
+<div><dt>Ktoré obrázky môžem skenovať?</dt>
+<dd>PNG, JPEG, WebP a GIF. Ak sa žiadny kód nenájde, pozrite si
+<a href="/sk/nacitanie-qr-kodu-z-obrazka/#scan-tips">rady na skenovanie</a>.</dd></div>
+<div><dt>Potrebujem pripojenie na internet?</dt>
+<dd>Na prečítanie kódu nie. Jadro je súčasťou balíka, ktorý si nainštalujete, a funguje aj offline.</dd></div>
+<div><dt>Môžem čítačku použiť v komerčnom produkte?</dt>
+<dd>Áno, ak zachováte texty licencií. Kód je pod licenciou MIT a niektoré časti pod licenciou Apache-2.0.
+Podrobnosti sú na <a href="/terms/" hreflang="en">stránke s licenciami</a> (po anglicky).</dd></div>
+</dl>
+</section>
+
+<section class="online turquoise" aria-labelledby="online">
+<div>
+<h2 id="online">Máte len jeden obrázok? Prečítajte ho online</h2>
+<p>QR Code AI prečíta kód kamerou alebo z obrázka bez inštalácie. Môžete si tam vytvoriť aj kódy na
+skúšku.</p>
+<ul>
+<li>Prečítať kód: <a href="https://qrcode-ai.com/sk-SK/%C4%8D%C3%ADta%C4%8Dka-qr-k%C3%B3dov">čítačka QR kódov
+online</a> alebo
+<a href="https://qrcode-ai.com/sk-SK/%C4%8D%C3%ADta%C4%8Dka-%C4%8Diarov%C3%BDch-k%C3%B3dov">čítačka čiarových
+kódov online</a></li>
+<li>V telefóne: <a href="https://qrcode-ai.com/sk-SK/%C4%8D%C3%ADta%C4%8Dka-qr-k%C3%B3dov/app">aplikácia na QR
+kódy</a> a
+<a href="https://qrcode-ai.com/sk-SK/%C4%8D%C3%ADta%C4%8Dka-%C4%8Diarov%C3%BDch-k%C3%B3dov/app">aplikácia na
+čiarové kódy</a></li>
+<li>Vytvoriť vlastný: <a href="https://qrcode-ai.com/sk-SK/vytvorte-qr-k%C3%B3d">vytvoriť QR kód</a> alebo
+<a href="https://qrcode-ai.com/sk-SK/gener%C3%A1tor-%C4%8Diarov%C3%BDch-k%C3%B3dov">vytvoriť čiarový
+kód</a></li>
+<li>Návody s obrázkami:
+<a href="https://qrcode-ai.com/sk-SK/%C4%8D%C3%ADta%C4%8Dka-qr-k%C3%B3dov/integrations">QR kódy vo vašich
+nástrojoch</a> a
+<a href="https://qrcode-ai.com/sk-SK/%C4%8D%C3%ADta%C4%8Dka-%C4%8Diarov%C3%BDch-k%C3%B3dov/integrations">čiarové
+kódy vo vašich nástrojoch</a></li>
+</ul>
+</div>
+<img src="/assets/museum.webp" width="960" height="640" alt="Biela tabuľa s veľkým modrým QR kódom na tyrkysovej stene galérie, vedľa zakrivenej sochy v červenej, žltej a modrej." loading="lazy">
+</section>
+</main>
+<footer>
+<p>Čítačka QR kódov a čiarových kódov má otvorený zdrojový kód. Nájdete ho v <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.sk.md">repozitári na GitHube</a>, tento web vzniká z priečinka <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>Právne texty sú len v angličtine: <a href="/terms/" hreflang="en">Licencie</a> · <a href="/privacy/" hreflang="en">Ochrana súkromia</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/sk-SK">qrcode-ai.com</a>. Tento web nepoužíva súbory cookie, nepočíta návštevníkov a nespúšťa skripty.</p>
+</footer>
+</body>
+</html>

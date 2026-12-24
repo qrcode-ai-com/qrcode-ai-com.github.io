@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Skanna QR-kod och streckkod, öppen källkod · QR Code AI</title>
+<meta name="description" content="Skanna QR-kod och streckkod från ett foto, en skärmbild eller en etikett. Gratis läsare med öppen källkod för webbläsaren, redigeraren och din egen app.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/sv/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/">
+<link rel="alternate" hreflang="es-MX" href="https://qrcode-ai-com.github.io/es-mx/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/">
+<link rel="alternate" hreflang="fr-CA" href="https://qrcode-ai-com.github.io/fr-ca/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/">
+<link rel="alternate" hreflang="zh-HK" href="https://qrcode-ai-com.github.io/zh-hk/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:title" content="Skanna QR-kod och streckkod, öppen källkod">
+<meta property="og:description" content="Skanna QR-kod och streckkod från ett foto, en skärmbild eller en etikett. Gratis läsare med öppen källkod för webbläsaren, redigeraren och din egen app.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/sv/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/card-sv.jpg">
+<meta property="og:image:alt" content="Ett violett paket sett uppifrån, bland plommon och honung. På etiketten finns en mörkt vinröd QR-kod och streckkoden STOCK-4827.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Skanna QR-kod och streckkod, öppen källkod">
+<meta name="twitter:description" content="Skanna QR-kod och streckkod från ett foto, en skärmbild eller en etikett. Gratis läsare med öppen källkod för webbläsaren, redigeraren och din egen app.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/card-sv.jpg">
+<meta name="twitter:image:alt" content="Ett violett paket sett uppifrån, bland plommon och honung. På etiketten finns en mörkt vinröd QR-kod och streckkoden STOCK-4827.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/sv/#website", "url": "https://qrcode-ai-com.github.io/sv/", "name": "Läsare för QR-koder och streckkoder", "inLanguage": "sv", "publisher": {"@id": "https://qrcode-ai.com/#organization"}, "description": "Skanna QR-kod och streckkod från ett foto, en skärmbild eller en etikett. Gratis läsare med öppen källkod för webbläsaren, redigeraren och din egen app."}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/sv/#page", "url": "https://qrcode-ai-com.github.io/sv/", "name": "Skanna QR-kod och streckkod, öppen källkod", "description": "Skanna QR-kod och streckkod från ett foto, en skärmbild eller en etikett. Gratis läsare med öppen källkod för webbläsaren, redigeraren och din egen app.", "inLanguage": "sv", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/sv/#website"}, "about": {"@id": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust#code"}}, {"@type": "SoftwareSourceCode", "@id": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust#code", "name": "QR Code & Barcode Scanner", "description": "Skanna QR-kod och streckkod från ett foto, en skärmbild eller en etikett. Gratis läsare med öppen källkod för webbläsaren, redigeraren och din egen app.", "codeRepository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust", "programmingLanguage": "Rust", "license": "https://qrcode-ai-com.github.io/terms/", "image": "https://qrcode-ai-com.github.io/assets/card-sv.jpg", "author": {"@id": "https://qrcode-ai.com/#organization"}}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="home">
+<a class="skip" href="#main">Gå till innehållet</a>
+<header>
+<p class="brand"><a href="/sv/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR- och streckkodsläsare</span></a></p>
+<nav class="site" aria-label="Webbplats">
+<ul>
+<li><a href="/sv/" aria-current="page">Start</a></li>
+<li><a href="/sv/installera-qr-kod-lasare/">Installera</a></li>
+<li><a href="/sv/skanna-qr-kod-canva/">Canva-guide</a></li>
+<li><a href="/sv/hjalp-skanna-qr-kod/">Hjälp</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/sv/">Demo</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Språk">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Språk: </span>Svenska</summary>
+<ul>
+<li><a href="/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/" hreflang="sv" lang="sv" aria-current="true">Svenska</a></li>
+<li><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<section class="hero leaf" aria-labelledby="title">
+<div>
+<h1 id="title">Skanna QR-kod och streckkod, gratis och med öppen källkod</h1>
+<p class="lead">Skanna QR-kod eller streckkod från ett foto, en skärmbild eller en etikett, och se varje kods
+format och exakta text. Läsaren är gratis och fungerar i webbläsaren och i din egen app.</p>
+<p class="actions"><a class="action" href="/sv/installera-qr-kod-lasare/">Installera läsaren</a>
+<a class="action second" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/sv/">Prova demon</a></p>
+<p class="note">Inget konto behövs. Läsmotorn fungerar offline och bilden du öppnar i demon stannar på din
+enhet.</p>
+</div>
+<figure class="sample">
+<img src="/assets/sv/market.webp" width="1080" height="720" alt="Ett mintgrönt marknadsbord sett uppifrån. Bland vit sparris, körsbär, kålrabbi, dill, rädisor och rågbröd finns fem koder: en streckkod på körsbärsetiketten, en QR-kod på skylten ”I dag sparris”, en Data Matrix på ett rosa dillkort samt en andra streckkod och en Aztec-kod på ett kvitto." fetchpriority="high">
+<figcaption>
+<p>Version 0.14.1 läser fem koder på det här fotot:</p>
+<dl>
+<dt>QR-kod</dt><dd><code>https://qrcode-ai.com/sv-SE</code></dd>
+<dt><span class="whole">EAN-13</span></dt><dd><code>2400612002405</code></dd>
+<dt>Data Matrix</dt><dd><code>BACK-07</code></dd>
+<dt>Code 128</dt><dd><code>48120612</code></dd>
+<dt>Aztec</dt><dd><code>BETALT 204,00</code></dd>
+</dl>
+</figcaption>
+</figure>
+</section>
+
+<section aria-labelledby="formats">
+<h2 id="formats">Vilka QR-koder och streckkoder kan läsas?</h2>
+<p>En skanning kan ge flera koder i olika format. Hur lätt det går att läsa en skadad eller sned kod beror på
+formatet.</p>
+<ul class="formats">
+<li>
+<img src="/assets/sv/qr.webp" width="480" height="320" alt="En inramad konsertaffisch på en vägg av rött tegel, bredvid en regnvåt gård med ljusslinga, med en stor QR-kod för biljetter." loading="lazy">
+<h3>QR-koder</h3>
+<p>QR Code, Micro QR Code, rMQR Code</p>
+<p class="read">På det här fotot: QR-kod, <code>https://qrcode-ai.com/sv-SE</code></p>
+</li>
+<li>
+<img src="/assets/sv/matrix.webp" width="480" height="320" alt="Ett rosa kort, ”Dill, 15 kr per knippe”, på ett mintgrönt bord, med en Data Matrix-kod." loading="lazy">
+<h3>Matriskoder och staplade koder</h3>
+<p>Data Matrix, Aztec, PDF417, MaxiCode</p>
+<p class="read">På det här fotot: Data Matrix, <code>BACK-07</code></p>
+</li>
+<li>
+<img src="/assets/sv/product.webp" width="480" height="320" alt="En ljusblå etikett, ”Körsbär, 45 kr per ask”, med en streckkod, bredvid körsbär och ett rågbröd." loading="lazy">
+<h3>Streckkoder på varor</h3>
+<p><span class="whole">EAN-13</span>, <span class="whole">EAN-8</span>, <span class="whole">UPC-A</span>, <span class="whole">UPC-E</span></p>
+<p class="read">På det här fotot: <span class="whole">EAN-13</span>, <code>2400612002405</code></p>
+</li>
+<li>
+<img src="/assets/sv/label.webp" width="720" height="480" alt="Ett violett paket och dess fraktetikett, med en mörkt vinröd QR-kod och en bred streckkod." loading="lazy">
+<h3>Andra streckkoder</h3>
+<p>Code 128, Code 39, Code 93, Codabar, ITF, Telepen, GS1 DataBar, DataBar Limited, DataBar Expanded</p>
+<p class="read">På det här fotot: Code 128, <code>STOCK-4827</code></p>
+</li>
+</ul>
+</section>
+
+<section class="tint" aria-labelledby="integrations">
+<h2 id="integrations">Lägg till läsaren i verktygen du redan använder</h2>
+<p>Alla de här verktygen använder samma läsmotor. På sidan <a href="/privacy/" hreflang="en">Integritet</a>
+(på engelska) står vad vart och ett läser, sparar och skickar.</p>
+
+<h3 id="browser">I webbläsaren och på din webbplats</h3>
+<div class="split pair">
+<ul class="cards">
+<li class="card">
+<img src="/assets/sv/extension.webp" width="1080" height="675" alt="Tilläggets fönster bredvid en konsertaffisch: det visar webbadressen från affischens QR-kod och en knapp som kopierar texten." loading="lazy">
+<h4>Webbläsartillägg</h4>
+<p>Högerklicka på en bild och välj ”Skanna den här bilden”. Du ser texten i varje kod innan du öppnar någon
+länk. Tillägget finns för Firefox. Versionerna för Chrome och Edge finns ännu inte i sina butiker.</p>
+<p class="links"><a href="https://addons.mozilla.org/sv-SE/firefox/addon/qr-code-barcode-scanner/">Lägg till i
+Firefox</a></p>
+</li>
+</ul>
+<ul class="rows">
+<li>
+<h4>WordPress-tillägg</h4>
+<p>Lägg in läsaren på en sida med ett block eller en kortkod. Besökarna väljer en bild eller tar ett foto.</p>
+<p class="links"><a href="https://sv.wordpress.org/plugins/qr-code-ai-qr-barcode-scanner/">WordPress.org</a>
+<span>beskrivning på engelska</span></p>
+</li>
+<li>
+<h4>Joomla-modul</h4>
+<p>Samma läsare, på en modulposition i din Joomla-mall.</p>
+<p class="links"><a href="https://extensions.joomla.org/extension/qr-code-barcode-scanner/">Joomla Extensions Directory</a></p>
+</li>
+</ul>
+</div>
+
+<h3 id="design">I designverktyget, före tryck</h3>
+<div class="split pair">
+<ul class="cards">
+<li class="card">
+<img src="/assets/sv/parcel.webp" width="960" height="640" alt="Ett violett paket sett uppifrån, bland plommon och honung. På etiketten finns en mörkt vinröd QR-kod och streckkoden STOCK-4827." loading="lazy">
+<h4>QR Barcode Scanner för Canva</h4>
+<p>Välj bilden av en etikett i din design och jämför koderna med det rätta värdet.</p>
+<p class="links"><span class="soon">Granskas av Canva</span> <a href="/sv/skanna-qr-kod-canva/">Guide steg för
+steg</a></p>
+</li>
+</ul>
+<ul class="rows">
+<li>
+<h4>Tillägg för Adobe Express</h4>
+<p>Läs koderna på en sida i din design, eller på de första 20 sidorna.</p>
+<p class="links"><span class="soon">Granskas av Adobe</span>
+<a href="/sv/hjalp-skanna-qr-kod/#adobe-express">Så använder du det</a></p>
+</li>
+<li>
+<h4>Photoshop-plugin</h4>
+<p>Kontrollera alla koder i ett dokument, eller bara dem i området du markerar.</p>
+<p class="links"><span class="soon">Under utveckling</span> <a href="/sv/hjalp-skanna-qr-kod/#photoshop">Så
+använder du det</a></p>
+</li>
+</ul>
+</div>
+
+<h3 id="editors">I kodredigeraren eller i en notebook</h3>
+<ul class="rows">
+<li>
+<h4>VS Code-tillägg</h4>
+<p>Högerklicka på en bild i projektet, läs koderna och kopiera texten.</p>
+<p class="links"><span>På engelska:</span>
+<a href="https://marketplace.visualstudio.com/items?itemName=qrcode-ai-com.qrcode-barcode-scanner" hreflang="en">Visual
+Studio Marketplace</a>
+<a href="https://open-vsx.org/extension/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Open VSX</a></p>
+</li>
+<li>
+<h4>Obsidian-plugin</h4>
+<p>Läser koderna i en bild i ditt valv och lägger in texten i din anteckning.</p>
+<p class="links"><span>På engelska:</span>
+<a href="https://community.obsidian.md/plugins/qrcode-barcode-scanner" hreflang="en">Obsidian
+Community</a></p>
+</li>
+<li>
+<h4>JupyterLab-tillägg</h4>
+<p>Högerklicka på en bild i fillistan. Allt sker inne i fliken.</p>
+<p class="links"><span>På engelska:</span>
+<a href="https://pypi.org/project/jupyterlab-qrcode-barcode-scanner/" hreflang="en">PyPI</a></p>
+</li>
+<li>
+<h4>napari-plugin</h4>
+<p>Ramar in varje kod på ett bildlager och visar dess text.</p>
+<p class="links"><span>På engelska:</span>
+<a href="https://napari-hub.org/plugins/napari-qrcode-barcode-scanner.html" hreflang="en">napari hub</a></p>
+</li>
+<li>
+<h4>ComfyUI-noder</h4>
+<p>Kontrollerar att en genererad bild fortfarande innehåller rätt länk eller nummer.</p>
+<p class="links"><span>På engelska:</span>
+<a href="https://registry.comfy.org/nodes/qrcode-barcode-scanner-nodes" hreflang="en">Comfy Registry</a></p>
+</li>
+</ul>
+
+<h3 id="agents">Med en AI-agent</h3>
+<div class="split">
+<ul class="cards">
+<li class="card">
+<img src="/assets/sv/agents.webp" width="720" height="450" alt="Ett violett paket med en QR-kod och en streckkod, en fråga om koderna och de två värden som verktyget scan_image svarade med." loading="lazy">
+<h4>MCP-server</h4>
+<p>Din AI-assistent läser koderna i en bild som finns på din dator.</p>
+<p class="links"><span>På engelska:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner-mcp/v/0.4.1" hreflang="en">npm</a>
+<a href="https://registry.modelcontextprotocol.io/?q=qrcode-barcode-scanner" hreflang="en">MCP Registry</a>
+<a href="https://glama.ai/mcp/servers/qrcode-ai-com/qrcode-barcode-scanner-mcp" hreflang="en">Glama</a></p>
+</li>
+</ul>
+<ul class="rows">
+<li>
+<h4>Färdighet för kodagenter</h4>
+<p>Lär en agent att skanna bilden innan den använder en kod.</p>
+<p class="links"><span>På engelska:</span>
+<a href="https://clawhub.ai/qrcode-ai-com/skills/qrcode-barcode-scanner" hreflang="en">ClawHub</a>
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin" hreflang="en">Plugin för Claude Code
+och Codex</a></p>
+</li>
+<li>
+<h4>OpenClaw-plugin</h4>
+<p>Läser koderna på ett foto, en skärmbild eller ett kvitto som kommer i en konversation.</p>
+<p class="links"><span>På engelska:</span>
+<a href="https://clawhub.ai/qrcode-ai-com/plugins/qrcode-barcode-scanner" hreflang="en">OpenClaw på
+ClawHub</a></p>
+</li>
+<li>
+<h4>Dify-plugin</h4>
+<p>Ett verktyg för dina arbetsflöden och agenter i Dify: in går en bild, ut kommer kodernas text.</p>
+<p class="links"><span>På engelska:</span>
+<a href="https://marketplace.dify.ai/plugin/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Dify
+Marketplace</a></p>
+</li>
+<li>
+<h4>Pi-paket</h4>
+<p>Läser koderna i en bild direkt från kodagenten Pi.</p>
+<p class="links"><span>På engelska:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/pi-qrcode-barcode-scanner" hreflang="en">Pi på npm</a>
+<a href="https://pi.dev/packages/@qrcode-ai-com/pi-qrcode-barcode-scanner" hreflang="en">Pi-galleriet</a></p>
+</li>
+</ul>
+</div>
+
+<h3 id="automation">I en automatisering</h3>
+<ul class="rows">
+<li>
+<h4>HTTP-tjänst på egen server</h4>
+<p>En liten server: du skickar en bild och får en JSON-rapport tillbaka.</p>
+<p class="links"><span>På engelska:</span>
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http" hreflang="en">Containeravbild</a></p>
+</li>
+<li>
+<h4>GitHub Action</h4>
+<p>Läser bilderna i ett kodarkiv och larmar om en förväntad text saknas.</p>
+<p class="links"><span>På engelska:</span>
+<a href="https://github.com/marketplace/actions/qr-code-barcode-scanner" hreflang="en">GitHub
+Marketplace</a></p>
+</li>
+<li>
+<h4>n8n-nod</h4>
+<p>Läser koderna i ett arbetsflödes bilder, på din egen n8n-server.</p>
+<p class="links"><span>På engelska:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner" hreflang="en">n8n på
+npm</a></p>
+</li>
+<li>
+<h4>Nod för Node-RED</h4>
+<p>Läser en bildfil eller dess byte på maskinen där Node-RED körs.</p>
+<p class="links"><span>På engelska:</span>
+<a href="https://flows.nodered.org/node/@qrcode-ai-com/node-red-qrcode-barcode-scanner" hreflang="en">Node-RED
+Library</a></p>
+</li>
+<li>
+<h4>Activepieces-komponent</h4>
+<p>Lägger till ett steg som läser en bild i dina flöden.</p>
+<p class="links"><span>På engelska:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/piece-qrcode-barcode-scanner" hreflang="en">Activepieces
+på npm</a></p>
+</li>
+<li>
+<h4>Apify Actor</h4>
+<p>Skannar en rad bildadresser eller bildfiler och ger ett resultat per bild.</p>
+<p class="links"><span>På engelska:</span>
+<a href="https://apify.com/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Apify Store</a></p>
+</li>
+</ul>
+
+<p class="note">Integrationerna för Raycast, Zapier, Make och Replicate finns ännu inte i sina butiker.
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/integrations" hreflang="en">Källkoden</a>
+är öppen, med instruktioner på engelska.</p>
+<p class="note" lang="en">Adobe, Adobe Express and Photoshop are either registered trademarks or trademarks of Adobe
+in the United States and/or other countries.</p>
+</section>
+
+<section class="brand-ground" aria-labelledby="packages">
+<h2 id="packages">En streckkodsläsare i din egen kod</h2>
+<div class="code">
+<div>
+<p>Paketen innehåller själva läsmotorn, så din app läser bilder utan att anropa någon server.</p>
+<p>Exemplet är skrivet i Python. Spara <a href="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/sv/parcel.jpg">det här fotot av ett paket</a> bredvid
+skriptet. På etiketten finns en QR-kod och en Code 128-streckkod, och exemplet skriver ut en rad för var och
+en.</p>
+<p>Dokumentationen för Python finns på <a href="https://qrcode-barcode-scanner.readthedocs.io/en/latest/" hreflang="en">Read the Docs</a> (på engelska). Två
+sidor till är på engelska:
+<a href="https://docs.rs/qrcode-barcode-scanner/latest/qrcode_barcode_scanner/" hreflang="en">Rust på
+docs.rs</a> och <a href="https://qrcode-ai-com.gitbook.io/qrcode-barcode-scanner" hreflang="en">ett första
+program i varje språk</a>.</p>
+<p>Det finns en kort guide på svenska: <a href="https://qrcode-ai-com.gitbook.io/qrcode-barcode-scanner/languages/sv" hreflang="sv">skanna en QR-kod eller streckkod från ett foto</a>.</p>
+</div>
+<pre tabindex="0" aria-label="Exempel i Python"><code>import qrcode_barcode_scanner as qr
+
+with open("parcel.jpg", "rb") as image:
+    report = qr.scan(image.read())
+
+for code in report["detections"]:
+    print(code["symbology"], code["content"]["text"])
+
+<span class="output"># qr_code https://qrcode-ai.com/sv-SE
+# code128 STOCK-4827</span></code></pre>
+</div>
+<ul class="packages">
+<li><a href="https://pypi.org/project/qrcode-barcode-scanner/">Python</a><code>pip install qrcode-barcode-scanner</code></li>
+<li><a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner">Node.js</a><code>npm install @qrcode-ai-com/qrcode-barcode-scanner</code></li>
+<li><a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner-wasm">JavaScript i webbläsaren</a><code>npm install @qrcode-ai-com/qrcode-barcode-scanner-wasm</code></li>
+<li><a href="https://crates.io/crates/qrcode-barcode-scanner">Rust</a><code>cargo add qrcode-barcode-scanner</code></li>
+<li><a href="https://github.com/qrcode-ai-com/homebrew-tap">Kommandoraden på macOS och Linux</a><code>brew install qrcode-ai-com/tap/qrscan</code></li>
+<li><a href="https://community.chocolatey.org/packages/qrcode-barcode-scanner">Kommandoraden på Windows</a><code>choco install qrcode-barcode-scanner</code></li>
+</ul>
+<p>Flutter, Swift, Kotlin, .NET, Go, PHP, Docker och Linux-paketen finns på
+<a href="/sv/installera-qr-kod-lasare/">installationssidan</a>.</p>
+</section>
+
+<section aria-labelledby="questions">
+<h2 id="questions">Vanliga frågor</h2>
+<dl class="questions">
+<div><dt>Hur skannar jag en QR-kod från en bild?</dt>
+<dd>Högerklicka på bilden i Firefox och välj ”Skanna den här bilden”. I en terminal skriver du <code>qrscan
+photo.jpg</code>.</dd></div>
+<div><dt>Skickas min bild någonstans?</dt>
+<dd>Läsmotorn skickar ingenting. Vissa integrationer körs på en server som du väljer, till exempel Apify eller
+din egen HTTP-tjänst. <a href="/privacy/#integrations" hreflang="en">Informationen om integritet</a> (på
+engelska) säger vilka det är.</dd></div>
+<div><dt>Öppnar läsaren länken i en QR-kod?</dt>
+<dd>Nej. Du ser adressen som text och länken öppnas bara om du själv öppnar den.</dd></div>
+<div><dt>Vilka bilder kan läsas?</dt>
+<dd>PNG, JPEG, WebP och GIF. Om en kod inte hittas kan du följa
+<a href="/sv/hjalp-skanna-qr-kod/#scan-tips">skanningstipsen</a>.</dd></div>
+<div><dt>Behövs en internetanslutning?</dt>
+<dd>Inte för att läsa en kod. Motorn finns i det installerade paketet och fungerar offline.</dd></div>
+<div><dt>Får jag använda den i en kommersiell produkt?</dt>
+<dd>Ja, så länge du behåller licenstexterna. Källkoden har MIT-licens och vissa delar Apache-2.0. Detaljerna
+finns på <a href="/terms/" hreflang="en">licenssidan</a>, på engelska.</dd></div>
+</dl>
+</section>
+
+<section class="online turquoise" aria-labelledby="online">
+<div>
+<h2 id="online">Bara en bild? Skanna den online</h2>
+<p>QR Code AI läser en kod med kameran eller från en bild, utan installation. Där kan du också skapa koder att
+testa med.</p>
+<ul>
+<li>Läsa en kod: <a href="https://qrcode-ai.com/sv-SE/qr-kodl%C3%A4sare">skanna QR-kod online</a> eller
+<a href="https://qrcode-ai.com/sv-SE/streckkodsl%C3%A4sare">skanna streckkod online</a></li>
+<li>I mobilen: <a href="https://qrcode-ai.com/sv-SE/qr-kodl%C3%A4sare/app">app för att skanna QR-kod</a> och
+<a href="https://qrcode-ai.com/sv-SE/streckkodsl%C3%A4sare/app">app för att skanna streckkod</a></li>
+<li>Göra en kod: <a href="https://qrcode-ai.com/sv-SE/skapa-qr-kod">skapa QR-kod</a> eller
+<a href="https://qrcode-ai.com/sv-SE/skapa-streckkod">skapa streckkod</a></li>
+<li>Guider med bilder: <a href="https://qrcode-ai.com/sv-SE/qr-kodl%C3%A4sare/integrations">QR-koder i dina
+verktyg</a> och <a href="https://qrcode-ai.com/sv-SE/streckkodsl%C3%A4sare/integrations">streckkoder i dina
+verktyg</a></li>
+</ul>
+</div>
+<img src="/assets/museum.webp" width="960" height="640" alt="En vit skylt med en stor blå QR-kod på en turkos gallerivägg, bredvid en böjd skulptur i rött, gult och blått." loading="lazy">
+</section>
+</main>
+<footer>
+<p>Läsare för QR-koder och streckkoder har öppen källkod. Källkoden finns i <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.sv.md">arkivet på GitHub</a> och den här webbplatsen byggs från mappen <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>De juridiska texterna finns bara på engelska: <a href="/terms/" hreflang="en">Licenser</a> · <a href="/privacy/" hreflang="en">Integritet</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/sv-SE">qrcode-ai.com</a>. Den här webbplatsen använder inga kakor, mäter inga besök och kör inga skript.</p>
+</footer>
+</body>
+</html>

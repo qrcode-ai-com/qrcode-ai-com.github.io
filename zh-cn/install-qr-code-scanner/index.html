@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>安装二维码扫描和条形码扫描工具，一条命令 · QR Code AI</title>
+<meta name="description" content="一条命令即可安装开源的二维码和条形码扫描器，支持 Homebrew、Scoop、Docker、pip、npm 和 Cargo。安装完成后，可以用一张快递包裹照片马上测试效果。">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/zh-cn/install-qr-code-scanner/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/install/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/installeer-strepieskodeleser/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/instal-scan-barcode-qr/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/pasang-barcode-scanner/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/installar-lector-codis-de-barres/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/instalace-ctecky-qr-kodu/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/installer-qr-kode-scanner/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/barcode-scanner-installieren/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/instalar-lector-codigos-barras/">
+<link rel="alternate" hreflang="es-MX" href="https://qrcode-ai-com.github.io/es-mx/instalar-lector-qr/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/installer-lecteur-qr-code/">
+<link rel="alternate" hreflang="fr-CA" href="https://qrcode-ai-com.github.io/fr-ca/installer-lecteur-code-qr/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/setja-upp-strikamerkjalesara/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/installare-lettore-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/qr-kodo-skaitytuvo-diegimas/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/qr-kod-olvaso-telepitese/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/qr-code-scanner-installeren/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/installer-strekkodeleser/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/instalacja-skanera-qr/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/instalar-leitor-codigo-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/instalar-leitor-qr-code/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/instalare-cititor-coduri-de-bare/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/instalacia-citacky-ciarovych-kodov/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/namestitev-citalca-crtnih-kod/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/instalacija-bar-kod-citaca/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/asenna-viivakoodinlukija/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/installera-qr-kod-lasare/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/cai-dat-quet-ma-qr/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/barkod-okuyucu-kurulumu/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/egkatastasi-qr-code-scanner/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/instalirane-na-barkod-chetets/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/ustanovka-skanera-qr/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/vstanovyty-qr-skaner/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/install-barcode-scanner/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/install-barcode-scanner/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/install-qr-code-scanner/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/barcode-scanner-niruvuthal/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/install-qr-code-scanner/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/install-qr-code-scanner/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/install-qr-code-scanner/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/install-qr-code-scanner/">
+<link rel="alternate" hreflang="zh-HK" href="https://qrcode-ai-com.github.io/zh-hk/install-qr-code-scanner/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/install/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="安装二维码扫描和条形码扫描工具，一条命令">
+<meta property="og:description" content="一条命令即可安装开源的二维码和条形码扫描器，支持 Homebrew、Scoop、Docker、pip、npm 和 Cargo。安装完成后，可以用一张快递包裹照片马上测试效果。">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/zh-cn/install-qr-code-scanner/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/card-zh-cn.jpg">
+<meta property="og:image:alt" content="俯拍的灰绿色包裹，四周是甜柿和一罐茶叶。标签上有深红色二维码和条形码 STOCK-4827。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="安装二维码扫描和条形码扫描工具，一条命令">
+<meta name="twitter:description" content="一条命令即可安装开源的二维码和条形码扫描器，支持 Homebrew、Scoop、Docker、pip、npm 和 Cargo。安装完成后，可以用一张快递包裹照片马上测试效果。">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/card-zh-cn.jpg">
+<meta name="twitter:image:alt" content="俯拍的灰绿色包裹，四周是甜柿和一罐茶叶。标签上有深红色二维码和条形码 STOCK-4827。">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/zh-cn/#website", "url": "https://qrcode-ai-com.github.io/zh-cn/", "name": "二维码与条形码扫描器", "inLanguage": "zh-CN", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/zh-cn/install-qr-code-scanner/#page", "url": "https://qrcode-ai-com.github.io/zh-cn/install-qr-code-scanner/", "name": "安装二维码扫描和条形码扫描工具，一条命令", "description": "一条命令即可安装开源的二维码和条形码扫描器，支持 Homebrew、Scoop、Docker、pip、npm 和 Cargo。安装完成后，可以用一张快递包裹照片马上测试效果。", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/zh-cn/#website"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "二维码与条形码扫描器", "item": "https://qrcode-ai-com.github.io/zh-cn/"}, {"@type": "ListItem", "position": 2, "name": "安装二维码扫描和条形码扫描工具，一条命令", "item": "https://qrcode-ai-com.github.io/zh-cn/install-qr-code-scanner/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="reference">
+<a class="skip" href="#main">跳到正文</a>
+<header>
+<p class="brand"><a href="/zh-cn/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>二维码条形码扫描</span></a></p>
+<nav class="site" aria-label="网站">
+<ul>
+<li><a href="/zh-cn/">首页</a></li>
+<li><a href="/zh-cn/install-qr-code-scanner/" aria-current="page">安装</a></li>
+<li><a href="/zh-cn/canva-qr-code-scanner/">Canva 教程</a></li>
+<li><a href="/zh-cn/scan-qr-code-help/">帮助</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/zh-cn/">试用</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="语言">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">语言: </span>简体中文</summary>
+<ul>
+<li><a href="/install/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/installeer-strepieskodeleser/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/instal-scan-barcode-qr/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/pasang-barcode-scanner/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/installar-lector-codis-de-barres/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/instalace-ctecky-qr-kodu/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/installer-qr-kode-scanner/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/barcode-scanner-installieren/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/instalar-lector-codigos-barras/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/instalar-lector-qr/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/installer-lecteur-qr-code/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/installer-lecteur-code-qr/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/setja-upp-strikamerkjalesara/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/installare-lettore-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/qr-kodo-skaitytuvo-diegimas/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/qr-kod-olvaso-telepitese/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/qr-code-scanner-installeren/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/installer-strekkodeleser/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/instalacja-skanera-qr/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/instalar-leitor-codigo-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/instalar-leitor-qr-code/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/instalare-cititor-coduri-de-bare/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/instalacia-citacky-ciarovych-kodov/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/namestitev-citalca-crtnih-kod/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/instalacija-bar-kod-citaca/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/asenna-viivakoodinlukija/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/installera-qr-kod-lasare/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/cai-dat-quet-ma-qr/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/barkod-okuyucu-kurulumu/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/egkatastasi-qr-code-scanner/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/instalirane-na-barkod-chetets/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/ustanovka-skanera-qr/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/vstanovyty-qr-skaner/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/install-barcode-scanner/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/install-barcode-scanner/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/install-qr-code-scanner/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/barcode-scanner-niruvuthal/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/install-qr-code-scanner/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/install-qr-code-scanner/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/install-qr-code-scanner/" hreflang="zh-CN" lang="zh-CN" aria-current="true">简体中文</a></li>
+<li><a href="/zh-tw/install-qr-code-scanner/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/install-qr-code-scanner/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<nav class="contents" aria-label="本页内容">
+<ul>
+<li><a href="#command-line">命令行：macOS、Linux 和 Windows</a></li>
+<li><a href="#containers">容器镜像</a></li>
+<li><a href="#libraries">供代码使用的库</a></li>
+<li><a href="#agents">AI 智能体</a></li>
+<li><a href="#tools">应用、编辑器和自动化</a></li>
+<li><a href="#try">先试用，再安装</a></li>
+<li><a href="#problems">安装失败时</a></li>
+</ul>
+</nav>
+<div class="text">
+<h1>安装二维码和<span class="whole">条形码扫描器</span></h1>
+<p class="lead">这款开源的二维码扫描器也能识别条形码，一条命令即可免费安装。请选择适合你的电脑、编程语言或工具的那一行。各处使用的引擎都相同，除非另有说明，图片都留在你的电脑上。如果只有一个码，又不想安装任何东西，可以打开<a href="https://qrcode-ai.com/zh-CN/er-wei-ma-sao-miao-qi">在线二维码扫描器</a>或<a href="https://qrcode-ai.com/zh-CN/tiao-xing-ma-sao-miao-qi">在线条形码扫描器</a>。</p>
+
+<h2 id="command-line">命令行：macOS、Linux 和 Windows</h2>
+<p>这些软件包会安装 <code>qrscan</code> 命令。它读取一张图片，并输出 JSON 报告，列出每个码的格式和文本。链接的页面为英文。</p>
+<ul class="packages">
+<li><a href="https://github.com/qrcode-ai-com/homebrew-tap">macOS 和 Linux 上的 Homebrew</a><code>brew install qrcode-ai-com/tap/qrscan</code></li>
+<li><a href="https://github.com/qrcode-ai-com/scoop-bucket">Windows 上的 Scoop</a><code>scoop bucket add qrcode-ai https://github.com/qrcode-ai-com/scoop-bucket</code><br><code>scoop install qrcode-ai/qrcode-barcode-scanner</code></li>
+<li><a href="https://community.chocolatey.org/packages/qrcode-barcode-scanner">Windows 上的 Chocolatey</a><code>choco install qrcode-barcode-scanner</code></li>
+<li><a href="https://github.com/qrcode-ai-com/nix-packages">Nix 和 NixOS</a><code>nix profile install github:qrcode-ai-com/nix-packages</code></li>
+<li><a href="https://aur.archlinux.org/packages/qrcode-barcode-scanner-bin">Arch Linux（AUR）</a><code>yay -S qrcode-barcode-scanner-bin</code></li>
+<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/linux-packages-v0.14.1">Debian 和 Ubuntu 软件包</a><code>sudo apt install ./qrcode-barcode-scanner_0.14.1-1_amd64.deb</code></li>
+<li><a href="https://copr.fedorainfracloud.org/coprs/thibautmelen/qrcode-barcode-scanner/">Fedora（COPR）</a><code>sudo dnf copr enable thibautmelen/qrcode-barcode-scanner</code><br><code>sudo dnf install qrcode-barcode-scanner</code></li>
+<li><a href="https://appimage.github.io/qrcode-barcode-scanner/">AppImage，适用于较新的 Linux</a>用 <code>chmod +x</code> 赋予执行权限，然后运行文件</li>
+<li><a href="https://github.com/termux-user-repository/tur/tree/master/tur/qrcode-barcode-scanner">Android 上的 Termux</a><code>pkg install tur-repo</code><br><code>pkg install qrcode-barcode-scanner</code></li>
+<li><a href="https://crates.io/crates/qrcode-barcode-scanner-cli">Cargo（从源代码编译）</a><code>cargo install qrcode-barcode-scanner-cli --locked</code></li>
+<li><a href="https://wasmer.io/qrcode-ai-com/qrcode-barcode-scanner">Wasmer（WebAssembly 模块）</a><code>wasmer run qrcode-ai-com/qrcode-barcode-scanner</code></li>
+</ul>
+<p>各系统的压缩包和校验和都在<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases" hreflang="en">版本发布页面</a>（英文）。<a href="https://repology.org/project/qrcode-barcode-scanner/versions" hreflang="en">Repology</a>（英文）显示上述部分软件源目前提供的版本。两篇中文教程介绍各项参数：<a href="https://qrcode-ai.com/zh-CN/er-wei-ma-sao-miao-qi/cli">用命令行读取二维码</a>和<a href="https://qrcode-ai.com/zh-CN/tiao-xing-ma-sao-miao-qi/cli">用命令行读取条形码</a>。</p>
+
+<h3 id="first-scan">用一张照片测试安装结果</h3>
+<p>下载的照片是一个包裹，标签上有两个码。命令末尾用 <code>jq</code> 只保留每个码的格式和文本。</p>
+<pre tabindex="0" aria-label="扫描包裹照片的命令和结果"><code>curl -fLO https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/zh-cn/parcel.jpg
+qrscan --budget-ms 0 parcel.jpg | jq -ac '.detections[] | [.symbology, .content.text]'
+
+<span class="output">["qr_code","https://qrcode-ai.com/zh-CN"]
+["code128","STOCK-4827"]</span></code></pre>
+<figure class="sample">
+<img src="/assets/zh-cn/parcel.webp" width="960" height="640" alt="俯拍的灰绿色包裹，四周是甜柿和一罐茶叶。标签上有深红色二维码和条形码 STOCK-4827。" loading="lazy">
+<figcaption>
+<p>第一条命令下载的照片。</p>
+</figcaption>
+</figure>
+
+<h2 id="containers">容器镜像</h2>
+<p>这个镜像可在 Linux AMD64 和 ARM64 上运行 <code>qrscan</code>，无需再安装其他东西。三个镜像仓库提供的镜像相同，选择你的服务器已经在用的那个即可。各页面为英文。</p>
+<ul class="packages">
+<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner">GitHub Container Registry</a><code>docker pull ghcr.io/qrcode-ai-com/qrcode-barcode-scanner:0.14.1</code></li>
+<li><a href="https://gallery.ecr.aws/w6p7l2o2/qrcode-barcode-scanner">Amazon ECR Public</a><code>docker pull public.ecr.aws/w6p7l2o2/qrcode-barcode-scanner:0.14.1</code></li>
+<li><a href="https://gitlab.com/qrcode-ai-com/qrcode-barcode-scanner/container_registry">GitLab Container Registry</a><code>docker pull registry.gitlab.com/qrcode-ai-com/qrcode-barcode-scanner:0.14.1</code></li>
+</ul>
+<p>如果需要通过 HTTP 接收图片的服务，请使用 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http" hreflang="en">HTTP 镜像</a>（英文页面）。<a href="https://qrcode-ai.com/zh-CN/er-wei-ma-sao-miao-qi/docker">中文 Docker 教程</a>介绍如何挂载文件夹并查看报告。</p>
+
+<h2 id="libraries">供代码使用的库</h2>
+<p>每个库都包含识别引擎，或在同一台电脑上调用引擎，因此你的应用无需调用服务器就能读取图片。软件包页面为英文。</p>
+<ul class="packages">
+<li><a href="https://pypi.org/project/qrcode-barcode-scanner/">Python</a><code>pip install qrcode-barcode-scanner</code></li>
+<li><a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner">Node.js</a><code>npm install @qrcode-ai-com/qrcode-barcode-scanner</code></li>
+<li><a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner-wasm">浏览器中的 JavaScript</a><code>npm install @qrcode-ai-com/qrcode-barcode-scanner-wasm</code></li>
+<li><a href="https://jsr.io/@qrcode-ai-com/qrcode-barcode-scanner">Deno（JSR）</a><code>deno add jsr:@qrcode-ai-com/qrcode-barcode-scanner</code></li>
+<li><a href="https://crates.io/crates/qrcode-barcode-scanner">Rust</a><code>cargo add qrcode-barcode-scanner</code></li>
+<li><a href="https://pub.dev/packages/qr_barcode_scanner">Flutter</a><code>flutter pub add qr_barcode_scanner</code></li>
+<li><a href="https://swiftpackageindex.com/qrcode-ai-com/qrcode-barcode-scanner-swift">适用于 iOS 和 macOS 的 Swift</a><code>https://github.com/qrcode-ai-com/qrcode-barcode-scanner-swift</code></li>
+<li><a href="https://jitpack.io/#qrcode-ai-com/qrcode-barcode-scanner">适用于 Android 的 Kotlin（JitPack）</a><code>com.github.qrcode-ai-com:qrcode-barcode-scanner:0.14.1</code></li>
+<li><a href="https://www.nuget.org/packages/QRCodeAI.QRCodeBarcodeScanner">C# 和 .NET</a><code>dotnet add package QRCodeAI.QRCodeBarcodeScanner</code></li>
+<li><a href="https://pkg.go.dev/github.com/qrcode-ai-com/qrcode-barcode-scanner-go">Go</a><code>go get github.com/qrcode-ai-com/qrcode-barcode-scanner-go@latest</code></li>
+<li><a href="https://packagist.org/packages/qrcode-ai-com/qrcode-barcode-scanner">PHP</a><code>composer require qrcode-ai-com/qrcode-barcode-scanner</code></li>
+</ul>
+<p>Go 和 PHP 软件包会调用 <code>qrscan</code> 命令，请先安装该命令。网页可以从 <a href="https://www.jsdelivr.com/package/npm/@qrcode-ai-com/qrcode-barcode-scanner-wasm" hreflang="en">jsDelivr</a> 或 <a href="https://app.unpkg.com/@qrcode-ai-com/qrcode-barcode-scanner-wasm@0.14.1" hreflang="en">UNPKG</a>（英文）加载浏览器软件包，不需要构建步骤。</p>
+
+<h2 id="agents">AI 智能体</h2>
+<p>有了 MCP 服务器或技能，AI 助手就能读取电脑上图片中的码。链接的页面为英文。</p>
+<ul class="packages">
+<li><a href="https://registry.modelcontextprotocol.io/?q=qrcode-barcode-scanner">MCP 服务器</a><code>npx -y @qrcode-ai-com/qrcode-barcode-scanner-mcp</code></li>
+<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin">适用于各种编程智能体的技能</a><code>npx skills add qrcode-ai-com/qrcode-barcode-scanner-plugin --skill qrcode-barcode-scanner</code></li>
+<li><a href="https://tessl.io/registry/qrcode-ai-com/qrcode-barcode-scanner">技能（Tessl）</a><code>tessl install qrcode-ai-com/qrcode-barcode-scanner</code></li>
+<li><a href="https://geminicli.com/extensions/?name=qrcode-ai-comqrcode-barcode-scanner-plugin">Gemini CLI 扩展</a><code>gemini extensions install https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin</code></li>
+</ul>
+
+<h2 id="tools">应用、编辑器和自动化</h2>
+<p>这些版本从各工具自己的商店安装。<a href="/zh-cn/#integrations">首页</a>介绍了每个版本，也注明了哪些仍在审核中。</p>
+<ul>
+<li>浏览器：<a href="https://addons.mozilla.org/zh-CN/firefox/addon/qr-code-barcode-scanner/">Firefox 扩展程序</a></li>
+<li>网站：<a href="https://cn.wordpress.org/plugins/qr-code-ai-qr-barcode-scanner/">WordPress 插件</a>（说明为英文）和 <a href="https://extensions.joomla.org/extension/qr-code-barcode-scanner/">Joomla 模块</a></li>
+<li>编辑器或笔记本（英文）：<a href="https://marketplace.visualstudio.com/items?itemName=qrcode-ai-com.qrcode-barcode-scanner" hreflang="en">VS Code</a>、<a href="https://open-vsx.org/extension/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Open VSX</a>、<a href="https://community.obsidian.md/plugins/qrcode-barcode-scanner" hreflang="en">Obsidian</a>、<a href="https://pypi.org/project/jupyterlab-qrcode-barcode-scanner/" hreflang="en">JupyterLab</a>、<a href="https://napari-hub.org/plugins/napari-qrcode-barcode-scanner.html" hreflang="en">napari</a></li>
+<li>自动化（英文）：<a href="https://github.com/marketplace/actions/qr-code-barcode-scanner" hreflang="en">GitHub Action</a>、<a href="https://www.npmjs.com/package/@qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner" hreflang="en">n8n</a>、<a href="https://flows.nodered.org/node/@qrcode-ai-com/node-red-qrcode-barcode-scanner" hreflang="en">Node-RED</a>、<a href="https://apify.com/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Apify</a>、<a href="https://marketplace.dify.ai/plugin/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Dify</a></li>
+<li>AI 生成的图片（英文）：<a href="https://registry.comfy.org/nodes/qrcode-barcode-scanner-nodes" hreflang="en">ComfyUI 节点</a></li>
+</ul>
+
+<h2 id="try">先试用，再安装</h2>
+<ul>
+<li>在浏览器中：<a href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/zh-cn/">识别引擎试用页</a>，以及在 <a href="https://stackblitz.com/github/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/demos-v0.14.1-r2/examples/web-vite" hreflang="en">StackBlitz</a> 中打开的试用页源代码（英文）</li>
+<li>在笔记本中：<a href="https://colab.research.google.com/github/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/examples/notebooks/scan-images.ipynb" hreflang="en">Google Colab</a>、<a href="https://www.kaggle.com/code/qrcodeai/qr-code-barcode-scanner-demo" hreflang="en">Kaggle</a> 或 <a href="https://mybinder.org/v2/gh/qrcode-ai-com/qrcode-barcode-scanner-rust/demos-v0.14.1-r2?urlpath=doc/tree/examples/notebooks/scan-images.ipynb" hreflang="en">Binder</a>（英文）</li>
+<li>在现成的页面上：<a href="https://huggingface.co/spaces/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Hugging Face</a> 或 <a href="https://qrcode-barcode-scanner.streamlit.app" hreflang="en">Streamlit</a>（英文）</li>
+</ul>
+<p>需要测试用的码时，可以<a href="https://qrcode-ai.com/zh-CN/%E4%BA%8C%E7%BB%B4%E7%A0%81%E7%94%9F%E6%88%90%E5%99%A8">制作二维码</a>或<a href="https://qrcode-ai.com/zh-CN/tiao-xing-ma-sheng-cheng-qi">制作条形码</a>，保留你输入的文本，再与扫描结果比较。如果码已经印好，可以使用 iPhone 和 Android 上的免费应用：<a href="https://qrcode-ai.com/zh-CN/er-wei-ma-sao-miao-qi/app">二维码应用</a>和<a href="https://qrcode-ai.com/zh-CN/tiao-xing-ma-sao-miao-qi/app">条形码应用</a>。其他教程介绍如何在你的工具中使用扫描器，分为<a href="https://qrcode-ai.com/zh-CN/er-wei-ma-sao-miao-qi/integrations">二维码</a>和<a href="https://qrcode-ai.com/zh-CN/tiao-xing-ma-sao-miao-qi/integrations">条形码</a>两类。</p>
+
+<h2 id="problems">安装失败时</h2>
+<ul>
+<li><strong>找不到命令：</strong>打开新的终端，让系统重新读取 PATH。</li>
+<li><strong>macOS 阻止下载的压缩包：</strong>先与版本发布页面核对 <span class="whole">SHA-256</span>，再在压缩包所在的文件夹中运行 <code>xattr -d com.apple.quarantine qrscan</code>。使用 Homebrew 时不需要这一步。</li>
+<li><strong>Termux 找不到软件包：</strong>请先运行 <code>pkg install tur-repo</code>。</li>
+<li><strong>Go 或 PHP 找不到 <code>qrscan</code>：</strong>请安装任意一个<a href="#command-line">命令行软件包</a>。</li>
+<li><strong>找不到任何码：</strong>先试试上面的包裹照片，再阅读<a href="/zh-cn/scan-qr-code-help/#scan-tips">扫描技巧</a>。</li>
+</ul>
+<p>其他情况，欢迎<a href="/zh-cn/scan-qr-code-help/#issues">提问或报告问题</a>。</p>
+</div>
+</main>
+<footer>
+<p>二维码与条形码扫描器是开源软件。源代码在 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.zh-CN.md">GitHub 仓库</a>，本网站由 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a> 文件夹生成。</p>
+<p>法律文本仅有英文版：<a href="/terms/" hreflang="en">许可证</a> · <a href="/privacy/" hreflang="en">隐私</a></p>
+<p>QR Code AI：<a href="https://qrcode-ai.com/zh-CN">qrcode-ai.com</a>。本网站不使用 Cookie，不统计访客，也不运行任何脚本。</p>
+</footer>
+</body>
+</html>

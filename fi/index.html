@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Viivakoodinlukija ja QR-koodinlukija ilmaiseksi · QR Code AI</title>
+<meta name="description" content="Ilmainen viivakoodinlukija ja QR-koodinlukija avoimella lähdekoodilla. Lukee koodit valokuvasta, kuvakaappauksesta tai etiketistä selaimessa ja sovelluksessasi.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/fi/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/">
+<link rel="alternate" hreflang="es-MX" href="https://qrcode-ai-com.github.io/es-mx/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/">
+<link rel="alternate" hreflang="fr-CA" href="https://qrcode-ai-com.github.io/fr-ca/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/">
+<link rel="alternate" hreflang="zh-HK" href="https://qrcode-ai-com.github.io/zh-hk/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="fi_FI">
+<meta property="og:title" content="Viivakoodinlukija ja QR-koodinlukija ilmaiseksi">
+<meta property="og:description" content="Ilmainen viivakoodinlukija ja QR-koodinlukija avoimella lähdekoodilla. Lukee koodit valokuvasta, kuvakaappauksesta tai etiketistä selaimessa ja sovelluksessasi.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/fi/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/card-fi.jpg">
+<meta property="og:image:alt" content="Sammalenvihreä paketti ylhäältä kuvattuna mustikoiden, puolukoiden ja näkkileivän keskellä. Etiketissä on tummansininen QR-koodi ja viivakoodi STOCK-4827.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Viivakoodinlukija ja QR-koodinlukija ilmaiseksi">
+<meta name="twitter:description" content="Ilmainen viivakoodinlukija ja QR-koodinlukija avoimella lähdekoodilla. Lukee koodit valokuvasta, kuvakaappauksesta tai etiketistä selaimessa ja sovelluksessasi.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/card-fi.jpg">
+<meta name="twitter:image:alt" content="Sammalenvihreä paketti ylhäältä kuvattuna mustikoiden, puolukoiden ja näkkileivän keskellä. Etiketissä on tummansininen QR-koodi ja viivakoodi STOCK-4827.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/fi/#website", "url": "https://qrcode-ai-com.github.io/fi/", "name": "QR- ja viivakoodinlukija", "inLanguage": "fi", "publisher": {"@id": "https://qrcode-ai.com/#organization"}, "description": "Ilmainen viivakoodinlukija ja QR-koodinlukija avoimella lähdekoodilla. Lukee koodit valokuvasta, kuvakaappauksesta tai etiketistä selaimessa ja sovelluksessasi."}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/fi/#page", "url": "https://qrcode-ai-com.github.io/fi/", "name": "Viivakoodinlukija ja QR-koodinlukija ilmaiseksi", "description": "Ilmainen viivakoodinlukija ja QR-koodinlukija avoimella lähdekoodilla. Lukee koodit valokuvasta, kuvakaappauksesta tai etiketistä selaimessa ja sovelluksessasi.", "inLanguage": "fi", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/fi/#website"}, "about": {"@id": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust#code"}}, {"@type": "SoftwareSourceCode", "@id": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust#code", "name": "QR Code & Barcode Scanner", "description": "Ilmainen viivakoodinlukija ja QR-koodinlukija avoimella lähdekoodilla. Lukee koodit valokuvasta, kuvakaappauksesta tai etiketistä selaimessa ja sovelluksessasi.", "codeRepository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust", "programmingLanguage": "Rust", "license": "https://qrcode-ai-com.github.io/terms/", "image": "https://qrcode-ai-com.github.io/assets/card-fi.jpg", "author": {"@id": "https://qrcode-ai.com/#organization"}}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="home">
+<a class="skip" href="#main">Siirry sisältöön</a>
+<header>
+<p class="brand"><a href="/fi/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR- ja viivakoodinlukija</span></a></p>
+<nav class="site" aria-label="Sivusto">
+<ul>
+<li><a href="/fi/" aria-current="page">Etusivu</a></li>
+<li><a href="/fi/asenna-viivakoodinlukija/">Asennus</a></li>
+<li><a href="/fi/skannaa-qr-koodi-canva/">Canva-opas</a></li>
+<li><a href="/fi/skannaa-qr-koodi-kuvasta/">Ohjeet</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/fi/">Demo</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Kieli">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Kieli: </span>Suomi</summary>
+<ul>
+<li><a href="/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/" hreflang="fi" lang="fi" aria-current="true">Suomi</a></li>
+<li><a href="/sv/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<section class="hero leaf" aria-labelledby="title">
+<div>
+<h1 id="title">Viivakoodinlukija ja <span class="whole">QR-koodinlukija</span>, ilmainen ja avoin</h1>
+<p class="lead">Tämä viivakoodinlukija lukee myös QR-koodit valokuvasta, kuvakaappauksesta tai etiketistä ja
+näyttää jokaisen koodin muodon ja täsmällisen tekstin. Se on ilmainen ja toimii selaimessa ja omassa
+sovelluksessasi.</p>
+<p class="actions"><a class="action" href="/fi/asenna-viivakoodinlukija/">Asenna lukija</a>
+<a class="action second" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/fi/">Kokeile demoa</a></p>
+<p class="note">Et tarvitse tiliä. Lukumoottori toimii ilman verkkoyhteyttä, ja demossa avaamasi kuva pysyy
+laitteellasi.</p>
+</div>
+<figure class="sample">
+<img src="/assets/fi/market.webp" width="1080" height="720" alt="Taivaansininen toripöytä ylhäältä kuvattuna. Uusien perunoiden, tillin, herneiden, retiisien, mansikoiden ja ruisleivän joukossa on viisi koodia: viivakoodi mansikoiden lapussa, QR-koodi kyltissä ”Tänään lohikeitto”, Data Matrix vadelmanpunaisessa tillikortissa sekä toinen viivakoodi ja Aztec-koodi kuitissa." fetchpriority="high">
+<figcaption>
+<p>Versio 0.14.1 lukee tästä kuvasta viisi koodia:</p>
+<dl>
+<dt>QR-koodi</dt><dd><code>https://qrcode-ai.com/fi-FI</code></dd>
+<dt><span class="whole">EAN-13</span></dt><dd><code>2400612002405</code></dd>
+<dt>Data Matrix</dt><dd><code>LAATIKKO-07</code></dd>
+<dt>Code 128</dt><dd><code>48120612</code></dd>
+<dt>Aztec</dt><dd><code>EUR 24,00</code></dd>
+</dl>
+</figcaption>
+</figure>
+</section>
+
+<section aria-labelledby="formats">
+<h2 id="formats">Mitä <span class="whole">QR-koodeja</span> ja viivakoodeja se lukee?</h2>
+<p>Yhdestä skannauksesta voi tulla monta erityyppistä koodia. Koodin tyyppi ratkaisee, kuinka hyvin
+vaurioitunut tai vino koodi luetaan.</p>
+<ul class="formats">
+<li>
+<img src="/assets/fi/qr.webp" width="480" height="320" alt="Kehystetty konserttijuliste punaisella lautaseinällä, julisteessa suuri QR-koodi lippuja varten, vieressä laituri ja tyyni vesi illalla." loading="lazy">
+<h3>QR-koodit</h3>
+<p>QR Code, Micro QR Code, rMQR Code</p>
+<p class="read">Tässä kuvassa: QR-koodi, <code>https://qrcode-ai.com/fi-FI</code></p>
+</li>
+<li>
+<img src="/assets/fi/matrix.webp" width="480" height="320" alt="Vadelmanpunainen kortti ”Tilli, 1,80 € nippu”, jossa on Data Matrix -koodi, taivaansinisellä pöydällä." loading="lazy">
+<h3>Matriisikoodit ja pinotut koodit</h3>
+<p>Data Matrix, Aztec, PDF417, MaxiCode</p>
+<p class="read">Tässä kuvassa: Data Matrix, <code>LAATIKKO-07</code></p>
+</li>
+<li>
+<img src="/assets/fi/product.webp" width="480" height="320" alt="Vaaleanpunainen lappu ”Mansikat, 6,90 € rasia”, jossa on viivakoodi, taivaansinisellä pöydällä mansikkarasian yläpuolella." loading="lazy">
+<h3>Tuotteiden viivakoodit</h3>
+<p><span class="whole">EAN-13</span>, <span class="whole">EAN-8</span>, <span class="whole">UPC-A</span>, <span class="whole">UPC-E</span></p>
+<p class="read">Tässä kuvassa: <span class="whole">EAN-13</span>, <code>2400612002405</code></p>
+</li>
+<li>
+<img src="/assets/fi/label.webp" width="720" height="480" alt="Sammalenvihreä paketti ja sen osoitelappu, jossa on tummansininen QR-koodi ja leveä viivakoodi." loading="lazy">
+<h3>Muut viivakoodit</h3>
+<p>Code 128, Code 39, Code 93, Codabar, ITF, Telepen, GS1 DataBar, DataBar Limited, DataBar Expanded</p>
+<p class="read">Tässä kuvassa: Code 128, <code>STOCK-4827</code></p>
+</li>
+</ul>
+</section>
+
+<section class="tint" aria-labelledby="integrations">
+<h2 id="integrations">Lukija ohjelmissa, joita jo käytät</h2>
+<p>Kaikissa alla olevissa versioissa on sama lukumoottori.
+<a href="/privacy/" hreflang="en">Tietosuojasivu</a> (englanniksi) kertoo, mitä kukin niistä lukee, tallentaa
+ja lähettää.</p>
+
+<h3 id="browser">Selaimessa ja verkkosivustollasi</h3>
+<div class="split pair">
+<ul class="cards">
+<li class="card">
+<img src="/assets/fi/extension.webp" width="1080" height="675" alt="Laajennuksen ikkuna konserttijulisteen vieressä: siinä näkyy julisteen QR-koodista luettu verkko-osoite ja painike, joka kopioi tekstin." loading="lazy">
+<h4>Selainlaajennus</h4>
+<p>Napsauta kuvaa hiiren oikealla painikkeella ja valitse ”Skannaa tämä kuva”. Näet jokaisen koodin tekstin
+ennen kuin avaat linkkiä. Laajennus on saatavilla Firefoxiin. Chrome- ja Edge-versiot eivät ole vielä niiden
+kaupoissa.</p>
+<p class="links"><a href="https://addons.mozilla.org/fi/firefox/addon/qr-code-barcode-scanner/">Lisää
+Firefoxiin</a></p>
+</li>
+</ul>
+<ul class="rows">
+<li>
+<h4>WordPress-lisäosa</h4>
+<p>Lisää lukija sivulle lohkolla tai lyhytkoodilla. Kävijä valitsee kuvan tai ottaa uuden.</p>
+<p class="links"><a href="https://fi.wordpress.org/plugins/qr-code-ai-qr-barcode-scanner/">WordPress.org</a>
+<span>kuvaus englanniksi</span></p>
+</li>
+<li>
+<h4>Joomla-moduuli</h4>
+<p>Sama lukija missä tahansa Joomla-sivupohjasi moduulipaikassa.</p>
+<p class="links"><a href="https://extensions.joomla.org/extension/qr-code-barcode-scanner/">Joomla Extensions Directory</a></p>
+</li>
+</ul>
+</div>
+
+<h3 id="design">Suunnitteluohjelmassa ennen painamista</h3>
+<div class="split pair">
+<ul class="cards">
+<li class="card">
+<img src="/assets/fi/parcel.webp" width="960" height="640" alt="Sammalenvihreä paketti ylhäältä kuvattuna mustikoiden, puolukoiden ja näkkileivän keskellä. Etiketissä on tummansininen QR-koodi ja viivakoodi STOCK-4827." loading="lazy">
+<h4>QR Barcode Scanner Canvaan</h4>
+<p>Valitse etiketin kuva työstäsi ja vertaa sen koodeja oikeaan arvoon.</p>
+<p class="links"><span class="soon">Canvan tarkistettavana</span> <a href="/fi/skannaa-qr-koodi-canva/">Opas
+vaihe vaiheelta</a></p>
+</li>
+</ul>
+<ul class="rows">
+<li>
+<h4>Adobe Express -lisäosa</h4>
+<p>Lukee koodit työn yhdeltä sivulta tai 20 ensimmäiseltä sivulta.</p>
+<p class="links"><span class="soon">Adoben tarkistettavana</span>
+<a href="/fi/skannaa-qr-koodi-kuvasta/#adobe-express">Käyttöohje</a></p>
+</li>
+<li>
+<h4>Photoshop-liitännäinen</h4>
+<p>Tarkistaa kaikki asiakirjan koodit tai vain valitsemasi alueen koodit.</p>
+<p class="links"><span class="soon">Kehitteillä</span>
+<a href="/fi/skannaa-qr-koodi-kuvasta/#photoshop">Käyttöohje</a></p>
+</li>
+</ul>
+</div>
+
+<h3 id="editors">Koodieditorissa tai muistikirjassa</h3>
+<ul class="rows">
+<li>
+<h4>VS Code -laajennus</h4>
+<p>Napsauta projektin kuvaa hiiren oikealla painikkeella, lue koodit ja kopioi teksti.</p>
+<p class="links"><span>Englanniksi:</span>
+<a href="https://marketplace.visualstudio.com/items?itemName=qrcode-ai-com.qrcode-barcode-scanner" hreflang="en">Visual
+Studio Marketplace</a>
+<a href="https://open-vsx.org/extension/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Open VSX</a></p>
+</li>
+<li>
+<h4>Obsidian-liitännäinen</h4>
+<p>Lukee koodit holvisi kuvasta ja lisää tekstin muistiinpanoon.</p>
+<p class="links"><span>Englanniksi:</span>
+<a href="https://community.obsidian.md/plugins/qrcode-barcode-scanner" hreflang="en">Obsidian
+Community</a></p>
+</li>
+<li>
+<h4>JupyterLab-laajennus</h4>
+<p>Napsauta kuvaa tiedostoluettelossa hiiren oikealla painikkeella. Kaikki tapahtuu selaimen välilehdellä.</p>
+<p class="links"><span>Englanniksi:</span>
+<a href="https://pypi.org/project/jupyterlab-qrcode-barcode-scanner/" hreflang="en">PyPI</a></p>
+</li>
+<li>
+<h4>napari-liitännäinen</h4>
+<p>Kehystää kuvatason koodit ja näyttää niiden tekstin.</p>
+<p class="links"><span>Englanniksi:</span>
+<a href="https://napari-hub.org/plugins/napari-qrcode-barcode-scanner.html" hreflang="en">napari hub</a></p>
+</li>
+<li>
+<h4>ComfyUI-solmut</h4>
+<p>Tarkistavat, että luodussa kuvassa on edelleen oikea linkki tai numero.</p>
+<p class="links"><span>Englanniksi:</span>
+<a href="https://registry.comfy.org/nodes/qrcode-barcode-scanner-nodes" hreflang="en">Comfy Registry</a></p>
+</li>
+</ul>
+
+<h3 id="agents">Tekoälyagentin kanssa</h3>
+<div class="split">
+<ul class="cards">
+<li class="card">
+<img src="/assets/fi/agents.webp" width="720" height="450" alt="Sammalenvihreä paketti, jossa on QR-koodi ja viivakoodi, kysymys koodeista ja kaksi arvoa, jotka scan_image-työkalu palautti." loading="lazy">
+<h4>MCP-palvelin</h4>
+<p>Tekoälyavustajasi lukee koodit tietokoneellasi olevista kuvista.</p>
+<p class="links"><span>Englanniksi:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner-mcp/v/0.4.1" hreflang="en">npm</a>
+<a href="https://registry.modelcontextprotocol.io/?q=qrcode-barcode-scanner" hreflang="en">MCP Registry</a>
+<a href="https://glama.ai/mcp/servers/qrcode-ai-com/qrcode-barcode-scanner-mcp" hreflang="en">Glama</a></p>
+</li>
+</ul>
+<ul class="rows">
+<li>
+<h4>Taito (skill) koodausagenteille</h4>
+<p>Opettaa agentin skannaamaan kuvan ennen kuin se käyttää koodia.</p>
+<p class="links"><span>Englanniksi:</span>
+<a href="https://clawhub.ai/qrcode-ai-com/skills/qrcode-barcode-scanner" hreflang="en">ClawHub</a>
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin" hreflang="en">Liitännäinen Claude
+Codeen ja Codexiin</a></p>
+</li>
+<li>
+<h4>OpenClaw-liitännäinen</h4>
+<p>Lukee koodit keskusteluun lähetetystä valokuvasta, kuvakaappauksesta tai kuitista.</p>
+<p class="links"><span>Englanniksi:</span>
+<a href="https://clawhub.ai/qrcode-ai-com/plugins/qrcode-barcode-scanner" hreflang="en">OpenClaw
+ClawHubissa</a></p>
+</li>
+<li>
+<h4>Dify-liitännäinen</h4>
+<p>Työkalu Difyn työnkulkuihin ja agenteille: kuva sisään, koodien teksti ulos.</p>
+<p class="links"><span>Englanniksi:</span>
+<a href="https://marketplace.dify.ai/plugin/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Dify
+Marketplace</a></p>
+</li>
+<li>
+<h4>Pi-paketti</h4>
+<p>Lukee kuvan koodit suoraan koodausagentti Pistä.</p>
+<p class="links"><span>Englanniksi:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/pi-qrcode-barcode-scanner" hreflang="en">Pi npm:ssä</a>
+<a href="https://pi.dev/packages/@qrcode-ai-com/pi-qrcode-barcode-scanner" hreflang="en">Pi-galleria</a></p>
+</li>
+</ul>
+</div>
+
+<h3 id="automation">Automaatiossa</h3>
+<ul class="rows">
+<li>
+<h4>HTTP-palvelu omalla palvelimellasi</h4>
+<p>Pieni palvelin: lähetät sille kuvan ja saat JSON-raportin.</p>
+<p class="links"><span>Englanniksi:</span>
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http" hreflang="en">Konttikuva</a></p>
+</li>
+<li>
+<h4>GitHub Action</h4>
+<p>Skannaa koodivaraston kuvat ja ilmoittaa virheestä, jos odotettu teksti puuttuu.</p>
+<p class="links"><span>Englanniksi:</span>
+<a href="https://github.com/marketplace/actions/qr-code-barcode-scanner" hreflang="en">GitHub
+Marketplace</a></p>
+</li>
+<li>
+<h4>n8n-solmu</h4>
+<p>Lukee koodit työnkulkusi kuvista omalla n8n-palvelimellasi.</p>
+<p class="links"><span>Englanniksi:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner" hreflang="en">n8n
+npm:ssä</a></p>
+</li>
+<li>
+<h4>Node-RED-solmu</h4>
+<p>Lukee kuvatiedoston tai sen tavut koneella, jolla Node-RED toimii.</p>
+<p class="links"><span>Englanniksi:</span>
+<a href="https://flows.nodered.org/node/@qrcode-ai-com/node-red-qrcode-barcode-scanner" hreflang="en">Node-RED
+Library</a></p>
+</li>
+<li>
+<h4>Activepieces-osa</h4>
+<p>Lisää työnkulkuihisi vaiheen, joka lukee koodit kuvasta.</p>
+<p class="links"><span>Englanniksi:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/piece-qrcode-barcode-scanner" hreflang="en">Activepieces
+npm:ssä</a></p>
+</li>
+<li>
+<h4>Apify Actor</h4>
+<p>Käy läpi luettelon kuvien osoitteista tai kuvatiedostoista ja antaa jokaisesta oman tuloksen.</p>
+<p class="links"><span>Englanniksi:</span>
+<a href="https://apify.com/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Apify Store</a></p>
+</li>
+</ul>
+
+<p class="note">Raycast-, Zapier-, Make- ja Replicate-versiot eivät ole vielä niiden luetteloissa. Niiden
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/integrations" hreflang="en">lähdekoodi</a>
+on julkinen, ja kuvaus on englanniksi.</p>
+<p class="note" lang="en">Adobe, Adobe Express and Photoshop are either registered trademarks or trademarks of Adobe
+in the United States and/or other countries.</p>
+</section>
+
+<section class="brand-ground" aria-labelledby="packages">
+<h2 id="packages">Viivakoodinlukija omaan sovellukseesi</h2>
+<div class="code">
+<div>
+<p>Paketeissa on itse lukumoottori, joten sovelluksesi lukee kuvia ilman palvelinta.</p>
+<p>Esimerkki on Pythonia. Tallenna <a href="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/fi/parcel.jpg">tämä kuva paketista</a> skriptin viereen.
+Etiketissä on QR-koodi ja Code 128 -viivakoodi, ja esimerkki tulostaa kummastakin yhden rivin.</p>
+<p>Python-dokumentaatio on osoitteessa <a href="https://qrcode-barcode-scanner.readthedocs.io/en/latest/" hreflang="en">Read the Docs</a> (englanniksi). Kaksi
+muuta englanninkielistä sivua:
+<a href="https://docs.rs/qrcode-barcode-scanner/latest/qrcode_barcode_scanner/" hreflang="en">Rust-paketti
+docs.rs:ssä</a> ja <a href="https://qrcode-ai-com.gitbook.io/qrcode-barcode-scanner" hreflang="en">ensimmäinen
+ohjelma jokaisella kielellä</a>.</p>
+<p>Tarjolla on myös lyhyt opas suomeksi: <a href="https://qrcode-ai-com.gitbook.io/qrcode-barcode-scanner/languages/fi" hreflang="fi">QR-koodin tai viivakoodin lukeminen kuvasta</a>.</p>
+</div>
+<pre tabindex="0" aria-label="Python-esimerkki"><code>import qrcode_barcode_scanner as qr
+
+with open("parcel.jpg", "rb") as image:
+    report = qr.scan(image.read())
+
+for code in report["detections"]:
+    print(code["symbology"], code["content"]["text"])
+
+<span class="output"># qr_code https://qrcode-ai.com/fi-FI
+# code128 STOCK-4827</span></code></pre>
+</div>
+<ul class="packages">
+<li><a href="https://pypi.org/project/qrcode-barcode-scanner/">Python</a><code>pip install qrcode-barcode-scanner</code></li>
+<li><a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner">Node.js</a><code>npm install @qrcode-ai-com/qrcode-barcode-scanner</code></li>
+<li><a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner-wasm">JavaScript selaimessa</a><code>npm install @qrcode-ai-com/qrcode-barcode-scanner-wasm</code></li>
+<li><a href="https://crates.io/crates/qrcode-barcode-scanner">Rust</a><code>cargo add qrcode-barcode-scanner</code></li>
+<li><a href="https://github.com/qrcode-ai-com/homebrew-tap">Komentorivi macOS:ssä ja Linuxissa</a><code>brew install qrcode-ai-com/tap/qrscan</code></li>
+<li><a href="https://community.chocolatey.org/packages/qrcode-barcode-scanner">Komentorivi Windowsissa</a><code>choco install qrcode-barcode-scanner</code></li>
+</ul>
+<p>Flutter-, Swift-, Kotlin-, .NET-, Go-, PHP-, Docker- ja Linux-paketit ovat
+<a href="/fi/asenna-viivakoodinlukija/">asennussivulla</a>.</p>
+</section>
+
+<section aria-labelledby="questions">
+<h2 id="questions">Usein kysyttyä</h2>
+<dl class="questions">
+<div><dt>Miten skannaan QR-koodin kuvasta?</dt>
+<dd>Napsauta kuvaa Firefoxissa hiiren oikealla painikkeella ja valitse ”Skannaa tämä kuva”. Kirjoita
+päätteeseen <code>qrscan photo.jpg</code>.</dd></div>
+<div><dt>Lähetetäänkö kuvani jonnekin?</dt>
+<dd>Lukumoottori ei lähetä mitään. Jotkin versiot toimivat palvelimella, jonka valitset itse, kuten Apify tai
+oma HTTP-palvelusi. Ne on lueteltu <a href="/privacy/#integrations" hreflang="en">tietosuojakuvauksessa</a>
+(englanniksi).</dd></div>
+<div><dt>Avaako lukija QR-koodin linkin?</dt>
+<dd>Ei. Näet osoitteen tekstinä, ja se avautuu vain, jos avaat sen itse.</dd></div>
+<div><dt>Mitä kuvia voin skannata?</dt>
+<dd>PNG, JPEG, WebP ja GIF. Jos koodia ei löydy, katso
+<a href="/fi/skannaa-qr-koodi-kuvasta/#scan-tips">skannausvinkit</a>.</dd></div>
+<div><dt>Tarvitsenko verkkoyhteyden?</dt>
+<dd>Et koodin lukemiseen. Moottori on asentamassasi paketissa, ja se toimii ilman verkkoa.</dd></div>
+<div><dt>Voinko käyttää lukijaa kaupallisessa tuotteessa?</dt>
+<dd>Voit, kunhan säilytät lisenssitekstit. Koodi on MIT-lisenssillä, ja osa siitä on Apache-2.0-lisenssillä.
+Lisätietoja on <a href="/terms/" hreflang="en">lisenssisivulla</a> (englanniksi).</dd></div>
+</dl>
+</section>
+
+<section class="online turquoise" aria-labelledby="online">
+<div>
+<h2 id="online">Onko sinulla vain yksi kuva? Lue se verkossa</h2>
+<p>QR Code AI lukee koodin kameralla tai kuvasta ilman asennusta. Voit myös luoda siellä koodeja
+kokeiluun.</p>
+<ul>
+<li>Lue koodi: <a href="https://qrcode-ai.com/fi-FI/qr-koodinlukija">lue QR-koodi verkossa</a> tai
+<a href="https://qrcode-ai.com/fi-FI/viivakoodinlukija">lue viivakoodi verkossa</a></li>
+<li>Puhelimella: <a href="https://qrcode-ai.com/fi-FI/qr-koodinlukija/app">sovellus QR-koodeille</a> ja
+<a href="https://qrcode-ai.com/fi-FI/viivakoodinlukija/app">sovellus viivakoodeille</a></li>
+<li>Tee oma: <a href="https://qrcode-ai.com/fi-FI/qr-koodi-generaattori">QR-koodigeneraattori</a> tai
+<a href="https://qrcode-ai.com/fi-FI/viivakoodigeneraattori">viivakoodigeneraattori</a></li>
+<li>Kuvalliset oppaat: <a href="https://qrcode-ai.com/fi-FI/qr-koodinlukija/integrations">QR-koodit
+ohjelmissasi</a> ja <a href="https://qrcode-ai.com/fi-FI/viivakoodinlukija/integrations">viivakoodit
+ohjelmissasi</a></li>
+</ul>
+</div>
+<img src="/assets/museum.webp" width="960" height="640" alt="Valkoinen kyltti, jossa on suuri sininen QR-koodi, turkoosilla gallerian seinällä kaarevan punaisen, keltaisen ja sinisen veistoksen vieressä." loading="lazy">
+</section>
+</main>
+<footer>
+<p>QR- ja viivakoodinlukija on avointa lähdekoodia. Koodi on <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.fi.md">GitHub-varastossa</a>, ja tämä sivusto rakennetaan kansiosta <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>Oikeudelliset tekstit ovat vain englanniksi: <a href="/terms/" hreflang="en">Lisenssit</a> · <a href="/privacy/" hreflang="en">Tietosuoja</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/fi-FI">qrcode-ai.com</a>. Tämä sivusto ei käytä evästeitä, ei laske kävijöitä eikä suorita skriptejä.</p>
+</footer>
+</body>
+</html>
