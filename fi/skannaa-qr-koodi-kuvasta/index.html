@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Skannaa QR-koodi kuvasta: ohjeet ja ratkaisut · QR Code AI</title>
+<meta name="description" content="Näin skannaat QR-koodin kuvasta: tiedostomuodot ja koot, monta koodia samassa kuvassa, koodit joita ei voi lukea, virheilmoitukset ja paikka kysymyksille.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/fi/skannaa-qr-koodi-kuvasta/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/support/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/skandeer-qr-kode-van-foto/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/cara-scan-qr-code/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/imbas-kod-qr-daripada-gambar/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/escanejar-codi-qr-imatge/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/nacteni-qr-kodu-z-obrazku/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/scan-qr-kode-fra-billede/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/hilfe-qr-code-lesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/ayuda-escanear-qr/">
+<link rel="alternate" hreflang="es-MX" href="https://qrcode-ai-com.github.io/es-mx/escanear-codigo-qr-de-una-imagen/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/aide-lire-qr-code/">
+<link rel="alternate" hreflang="fr-CA" href="https://qrcode-ai-com.github.io/fr-ca/scanner-code-qr-image/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/skanna-qr-koda-af-mynd/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/aiuto-qr-code-scanner/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/nuskaityti-qr-koda-is-nuotraukos/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/qr-kod-beolvasas-segitseg/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/hulp-bij-qr-code-scannen/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/skanne-qr-kode-fra-bilde/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/jak-zeskanowac-kod-qr/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/ajuda-ler-qr-code/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/ler-qr-code-de-uma-imagem/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/scanare-cod-qr-din-imagine/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/nacitanie-qr-kodu-z-obrazka/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/skeniranje-qr-kode-s-slike/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/skeniranje-qr-koda-sa-slike/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/skannaa-qr-koodi-kuvasta/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/hjalp-skanna-qr-kod/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/tro-giup-quet-ma-qr/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/qr-kod-okutma-yardim/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/skanarisma-qr-code-apo-eikona/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/skanirane-na-qr-kod-ot-snimka/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/kak-skanirovat-qr-kod/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/skanuvaty-qr-kod-z-foto/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/scan-barcode-help/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/scan-barcode-help/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/scan-qr-code-help/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/padathil-qr-code-scan/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/scan-qr-code-help/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/scan-qr-code-help/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/%E4%BD%BF%E3%81%84%E6%96%B9/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/scan-qr-code-help/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/scan-qr-code-help/">
+<link rel="alternate" hreflang="zh-HK" href="https://qrcode-ai-com.github.io/zh-hk/scan-qr-code-help/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/support/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="fi_FI">
+<meta property="og:title" content="Skannaa QR-koodi kuvasta: ohjeet ja ratkaisut">
+<meta property="og:description" content="Näin skannaat QR-koodin kuvasta: tiedostomuodot ja koot, monta koodia samassa kuvassa, koodit joita ei voi lukea, virheilmoitukset ja paikka kysymyksille.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/fi/skannaa-qr-koodi-kuvasta/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/card-fi.jpg">
+<meta property="og:image:alt" content="Sammalenvihreä paketti ylhäältä kuvattuna mustikoiden, puolukoiden ja näkkileivän keskellä. Etiketissä on tummansininen QR-koodi ja viivakoodi STOCK-4827.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Skannaa QR-koodi kuvasta: ohjeet ja ratkaisut">
+<meta name="twitter:description" content="Näin skannaat QR-koodin kuvasta: tiedostomuodot ja koot, monta koodia samassa kuvassa, koodit joita ei voi lukea, virheilmoitukset ja paikka kysymyksille.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/card-fi.jpg">
+<meta name="twitter:image:alt" content="Sammalenvihreä paketti ylhäältä kuvattuna mustikoiden, puolukoiden ja näkkileivän keskellä. Etiketissä on tummansininen QR-koodi ja viivakoodi STOCK-4827.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/fi/#website", "url": "https://qrcode-ai-com.github.io/fi/", "name": "QR- ja viivakoodinlukija", "inLanguage": "fi", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/fi/skannaa-qr-koodi-kuvasta/#page", "url": "https://qrcode-ai-com.github.io/fi/skannaa-qr-koodi-kuvasta/", "name": "Skannaa QR-koodi kuvasta: ohjeet ja ratkaisut", "description": "Näin skannaat QR-koodin kuvasta: tiedostomuodot ja koot, monta koodia samassa kuvassa, koodit joita ei voi lukea, virheilmoitukset ja paikka kysymyksille.", "inLanguage": "fi", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/fi/#website"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QR- ja viivakoodinlukija", "item": "https://qrcode-ai-com.github.io/fi/"}, {"@type": "ListItem", "position": 2, "name": "Skannaa QR-koodi kuvasta: ohjeet ja ratkaisut", "item": "https://qrcode-ai-com.github.io/fi/skannaa-qr-koodi-kuvasta/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="reference">
+<a class="skip" href="#main">Siirry sisältöön</a>
+<header>
+<p class="brand"><a href="/fi/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR- ja viivakoodinlukija</span></a></p>
+<nav class="site" aria-label="Sivusto">
+<ul>
+<li><a href="/fi/">Etusivu</a></li>
+<li><a href="/fi/asenna-viivakoodinlukija/">Asennus</a></li>
+<li><a href="/fi/skannaa-qr-koodi-canva/">Canva-opas</a></li>
+<li><a href="/fi/skannaa-qr-koodi-kuvasta/" aria-current="page">Ohjeet</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/fi/">Demo</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Kieli">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Kieli: </span>Suomi</summary>
+<ul>
+<li><a href="/support/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/skandeer-qr-kode-van-foto/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/cara-scan-qr-code/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/imbas-kod-qr-daripada-gambar/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/escanejar-codi-qr-imatge/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/nacteni-qr-kodu-z-obrazku/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/scan-qr-kode-fra-billede/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/hilfe-qr-code-lesen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/ayuda-escanear-qr/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/escanear-codigo-qr-de-una-imagen/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/aide-lire-qr-code/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/scanner-code-qr-image/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/skanna-qr-koda-af-mynd/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/aiuto-qr-code-scanner/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/nuskaityti-qr-koda-is-nuotraukos/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/qr-kod-beolvasas-segitseg/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/hulp-bij-qr-code-scannen/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/skanne-qr-kode-fra-bilde/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/jak-zeskanowac-kod-qr/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/ajuda-ler-qr-code/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/ler-qr-code-de-uma-imagem/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/scanare-cod-qr-din-imagine/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/nacitanie-qr-kodu-z-obrazka/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/skeniranje-qr-kode-s-slike/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/skeniranje-qr-koda-sa-slike/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/skannaa-qr-koodi-kuvasta/" hreflang="fi" lang="fi" aria-current="true">Suomi</a></li>
+<li><a href="/sv/hjalp-skanna-qr-kod/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/tro-giup-quet-ma-qr/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/qr-kod-okutma-yardim/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/skanarisma-qr-code-apo-eikona/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/skanirane-na-qr-kod-ot-snimka/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/kak-skanirovat-qr-kod/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/skanuvaty-qr-kod-z-foto/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/scan-barcode-help/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/scan-barcode-help/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/scan-qr-code-help/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/padathil-qr-code-scan/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/scan-qr-code-help/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/scan-qr-code-help/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/%E4%BD%BF%E3%81%84%E6%96%B9/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/scan-qr-code-help/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/scan-qr-code-help/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/scan-qr-code-help/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<nav class="contents" aria-label="Tällä sivulla">
+<ul>
+<li><a href="#image-files">Kuvien muodot ja koot</a></li>
+<li><a href="#several-codes">Monta koodia samassa kuvassa</a></li>
+<li><a href="#scan-tips">Koodia ei löytynyt</a></li>
+<li><a href="#text">Teksti ei ole se, jota odotit</a></li>
+<li><a href="#errors">Virheilmoitukset</a></li>
+<li><a href="#canva">Canvassa</a></li>
+<li><a href="#adobe-express">Adobe Expressissä</a></li>
+<li><a href="#photoshop">Photoshopissa</a></li>
+<li><a href="#online">Lue tai luo koodi verkossa</a></li>
+<li><a href="#issues">Kysy tai ilmoita ongelmasta</a></li>
+<li><a href="#security">Ilmoita tietoturvaongelmasta</a></li>
+</ul>
+</nav>
+<div class="text">
+<h1>Skannaa <span class="whole">QR-koodi</span> kuvasta: ohjeet</h1>
+<p class="lead">Voit skannata QR-koodin kuvasta, kun koodi on terävä ja kokonainen ja sen ympärillä on tyhjä
+reunus. Täältä näet, mitä tehdä, kun koodia ei voi lukea tai näkyviin tulee ilmoitus, ja missä voit
+<a href="#issues">kysyä lisää</a>.</p>
+
+<h2 id="image-files">Kuvien muodot ja koot</h2>
+<p>Lukija hyväksyy PNG-, JPEG-, WebP- ja GIF-tiedostot. Jokaisella ohjelmalla on omat rajansa:</p>
+<ul>
+<li><strong>Selainlaajennus:</strong> 32 Mt kuvaa kohti.</li>
+<li><strong>Adobe Express:</strong> 32 Mt tiedostoa kohti, enintään 10 000 kuvapistettä leveys- ja
+korkeussuunnassa ja yhteensä 64 megapikseliä.</li>
+<li><strong>Photoshop:</strong> 32 MiB tiedostoa kohti. Kun kuvapisteitä on yli 16 777 216, liitännäinen lukee
+asiakirjan tai valinnan pienennetyn esikatselun.</li>
+<li><strong>Canva:</strong> sovellus lukee alkuperäisen tiedoston, ennen rajausta ja suodattimia.</li>
+</ul>
+<p>Jos tiedosto on liian suuri, vie etiketit yksi kerrallaan.</p>
+
+<h2 id="several-codes">Monta koodia samassa kuvassa</h2>
+<p>Lukija näyttää kaikki löytämänsä koodit ja jokaisen muodon ja tekstin. Mitään ei tarvitse säätää.</p>
+<figure class="sample">
+<img src="/assets/fi/report.webp" width="1080" height="675" alt="Laajennus näyttää vasemmalla kuvan toripöydästä ja oikealla viisi löydettyä koodia, jokaisesta muodon ja tekstin." loading="lazy">
+<figcaption>
+<p>Selainlaajennus luki toripöydän kuvasta viisi koodia: QR-koodin, <span class="whole">EAN-13</span>-koodin,
+Data Matrixin, Code 128:n ja Aztec-koodin.</p>
+</figcaption>
+</figure>
+<p>Tarvitsetko vain yhden koodin? Rajaa kuva ennen skannausta. Photoshopissa riittää valinta.</p>
+
+<h2 id="scan-tips">Koodia ei löytynyt</h2>
+<ol>
+<li><strong>Käytä terävämpää kuvaa.</strong> Liian pienestä, epätarkasta tai vahvasti pakatusta koodista
+katoaa yksityiskohtia. Alkuperäinen tiedosto on parempi kuin kuvakaappaus.</li>
+<li><strong>Jätä reunus.</strong> Pidä koodin ympärillä vaalea, tyhjä alue ilman tekstiä tai kehystä.</li>
+<li><strong>Valitse perusteellisin tila:</strong> laajennuksessa ”Perusteellinen”, Canvan, Adobe Expressin ja
+Photoshopin paneeleissa <strong lang="en">Full</strong>. ”Nopea” (<strong lang="en">Fast</strong>) sopii
+teräville kuville, ”Nopein” (<strong lang="en">Frame</strong>) suurille ja selvästi näkyville koodeille.</li>
+<li><strong>Kokeile vietyä tiedostoa.</strong> Heijastus, varjo tai koodin päällä oleva osa voi tehdä siitä
+lukukelvottoman.</li>
+<li><strong>Vertaa toimivaan esimerkkiin:</strong> <a href="/fi/asenna-viivakoodinlukija/#first-scan">paketin
+kuvassa</a> on kaksi tunnettua koodia.</li>
+</ol>
+
+<h2 id="text">Teksti ei ole se, jota odotit</h2>
+<p>Vertailussa otetaan huomioon isot ja pienet kirjaimet, välilyönnit ja näkymättömät merkit:
+<code>STOCK-4827</code> ei ole sama kuin <code>stock-4827</code>. Verkko-osoite näytetään tekstinä, joten lue
+se ennen kuin avaat sen. Mikään paneeli ei avaa linkkiä itsestään.</p>
+
+<h2 id="errors">Virheilmoitukset</h2>
+<dl>
+<dt>”Koodia ei löytynyt.”</dt>
+<dd>Kuva avautui, mutta siitä ei tunnistettu koodia. Katso <a href="#scan-tips">vinkit yllä</a>.</dd>
+<dt>”Skannaus jäi kesken. Kokeile perusteellista tilaa.”</dt>
+<dd>Tälle tilalle varattu aika loppui. Valitse ”Perusteellinen” tai rajaa kuva koodin ympäriltä.</dd>
+<dt>”Kuva on yli 32 Mt.”</dt>
+<dd>Vie pienempi kuva tai vain se osa, jossa koodi on.</dd>
+<dt>”Salli tämän sivuston kuvien käyttö tai tallenna kuva ja vedä se tähän.”</dt>
+<dd>Sivusto ei anna laajennuksen hakea kuvaa. Tallenna kuva ja vedä se laajennuksen ikkunaan.</dd>
+<dt><code>qrscan</code> päättyy koodiin 1 tai 2</dt>
+<dd>0: ainakin yksi koodi löytyi. 1: kuvassa ei ole koodia. 2: tiedosto puuttuu, on vioittunut tai ei ole
+tuettu kuva. Päätteen englanninkielinen viesti kertoo syyn.</dd>
+</dl>
+
+<h2 id="canva">Canvassa</h2>
+<p>Etkö näe skannauspainiketta? Valitse yksi ainoa PNG- tai JPEG-kuva. Sovellus on vielä Canvan
+tarkistettavana, ja sen painikkeet ovat toistaiseksi englanniksi.
+<a href="/fi/skannaa-qr-koodi-canva/">Canva-opas</a> näyttää jokaisen vaiheen.</p>
+
+<h2 id="adobe-express">Adobe Expressissä</h2>
+<p>Lisäosa on vielä Adoben tarkistettavana. Jos sinulla on jo käyttöoikeus, avaa työ, siirry lisäosiin ja
+valitse <strong lang="en">QR Code Barcode Scanner</strong>. Paneeli käyttää Adobe Expressin kieltä, jos se on
+saatavilla.</p>
+<ol>
+<li>Kun haluat tarkistaa etiketin tai linkin, kirjoita täsmällinen arvo kohtaan ”Odotettu teksti”.</li>
+<li>Valitse ”Skannaa tämä sivu” tai ”Skannaa ensimmäiset 20 sivua”. Sivusta 21 alkaen avaa ja skannaa sivut
+yksi kerrallaan.</li>
+<li>Lue muoto ja teksti jokaisen sivun alta. Jos jokin koodi puuttuu usean sivun skannauksen jälkeen, avaa
+kyseinen sivu ja skannaa se erikseen: Adobe Express antaa joskus epätarkemman kuvan sivusta, jota ei ole vielä
+avattu.</li>
+</ol>
+<p>Lukija lukee sen, mikä näkyy näytöllä. Jos koodi on hyvin pieni tai osittain peitossa, valitse ”Skannaa
+kuvatiedosto” ja käytä alkuperäistä tiedostoa.</p>
+
+<h2 id="photoshop">Photoshopissa</h2>
+<p>Liitännäinen on kehitteillä ja vaatii Photoshop 25.0:n tai uudemman.</p>
+<ol>
+<li>”Skannaa dokumentti” lukee kaikki näkyvät tasot yhdessä eikä muuta asiakirjaa.</li>
+<li>”Skannaa valinta” lukee vain sen, mitä olet valinnut. Vapaamuotoisesta valinnasta luetaan sitä ympäröivä
+suorakulmio.</li>
+<li>Vertaa tuloksia kohtaan ”Odotettu teksti”. Kirjoita kirjan kannen ISBN ilman yhdysmerkkejä: viivakoodissa
+on vain 13 numeroa.</li>
+</ol>
+
+<h2 id="online">Lue tai luo koodi verkossa</h2>
+<p>Nämä QR Code AI:n sivut ovat suomeksi, eikä niitä varten tarvitse asentaa mitään.</p>
+<ul>
+<li>Lue kameralla tai kuvasta: <a href="https://qrcode-ai.com/fi-FI/qr-koodinlukija">QR-koodinlukija</a> ja
+<a href="https://qrcode-ai.com/fi-FI/viivakoodinlukija">viivakoodinlukija</a></li>
+<li>Lue puhelimella: <a href="https://qrcode-ai.com/fi-FI/qr-koodinlukija/app">QR-koodinlukijan sovellus</a>
+ja <a href="https://qrcode-ai.com/fi-FI/viivakoodinlukija/app">viivakoodinlukijan sovellus</a></li>
+<li>Tee koodi kokeiluun: <a href="https://qrcode-ai.com/fi-FI/qr-koodi-generaattori">tee QR-koodi</a> ja
+<a href="https://qrcode-ai.com/fi-FI/viivakoodigeneraattori">tee viivakoodi</a></li>
+<li>Kuvalliset oppaat: <a href="https://qrcode-ai.com/fi-FI/qr-koodinlukija/integrations">QR-koodien
+integraatiot</a> ja <a href="https://qrcode-ai.com/fi-FI/viivakoodinlukija/integrations">viivakoodien
+integraatiot</a></li>
+</ul>
+
+<h2 id="issues">Kysy tai ilmoita ongelmasta</h2>
+<p>Katso, onko aiheesta jo puhuttu, ja avaa sitten uusi ilmoitus lukijan
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/issues" hreflang="en">ilmoituslistalla</a>
+GitHubissa (englanniksi). Kerro ohjelma tai paketti, sen versio ja käyttöjärjestelmäsi, mitä odotit ja mitä
+tapahtui.</p>
+<p>Ilmoitukset ovat julkisia. Liitä mukaan testikuva, jossa on keksittyjä tietoja, ja poista henkilötiedot
+kuvakaappauksista, tiedostonimistä ja raporteista.</p>
+
+<h2 id="security">Ilmoita tietoturvaongelmasta</h2>
+<p>Älä tee siitä julkista ilmoitusta. Noudata
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/security/policy" hreflang="en">tietoturvakäytäntöä</a>
+(englanniksi), jossa neuvotaan, miten lähetät ilmoituksen yksityisesti.</p>
+
+<p lang="en">Adobe, Adobe Express and Photoshop are either registered trademarks or trademarks of Adobe
+in the United States and/or other countries.</p>
+</div>
+</main>
+<footer>
+<p>QR- ja viivakoodinlukija on avointa lähdekoodia. Koodi on <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.fi.md">GitHub-varastossa</a>, ja tämä sivusto rakennetaan kansiosta <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>Oikeudelliset tekstit ovat vain englanniksi: <a href="/terms/" hreflang="en">Lisenssit</a> · <a href="/privacy/" hreflang="en">Tietosuoja</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/fi-FI">qrcode-ai.com</a>. Tämä sivusto ei käytä evästeitä, ei laske kävijöitä eikä suorita skriptejä.</p>
+</footer>
+</body>
+</html>

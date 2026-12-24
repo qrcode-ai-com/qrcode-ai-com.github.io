@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>QR코드 스캐너 설치 방법 (바코드 스캐너 포함) · QR Code AI</title>
+<meta name="description" content="오픈소스 QR코드 스캐너와 바코드 스캐너를 명령어 한 줄로 설치하세요. Homebrew, Scoop, Docker, pip, npm, Cargo를 지원하며, 상자 사진으로 바로 확인합니다.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/ko/install-qr-code-scanner/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/install/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/installeer-strepieskodeleser/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/instal-scan-barcode-qr/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/pasang-barcode-scanner/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/installar-lector-codis-de-barres/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/instalace-ctecky-qr-kodu/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/installer-qr-kode-scanner/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/barcode-scanner-installieren/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/instalar-lector-codigos-barras/">
+<link rel="alternate" hreflang="es-MX" href="https://qrcode-ai-com.github.io/es-mx/instalar-lector-qr/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/installer-lecteur-qr-code/">
+<link rel="alternate" hreflang="fr-CA" href="https://qrcode-ai-com.github.io/fr-ca/installer-lecteur-code-qr/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/setja-upp-strikamerkjalesara/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/installare-lettore-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/qr-kodo-skaitytuvo-diegimas/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/qr-kod-olvaso-telepitese/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/qr-code-scanner-installeren/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/installer-strekkodeleser/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/instalacja-skanera-qr/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/instalar-leitor-codigo-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/instalar-leitor-qr-code/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/instalare-cititor-coduri-de-bare/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/instalacia-citacky-ciarovych-kodov/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/namestitev-citalca-crtnih-kod/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/instalacija-bar-kod-citaca/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/asenna-viivakoodinlukija/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/installera-qr-kod-lasare/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/cai-dat-quet-ma-qr/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/barkod-okuyucu-kurulumu/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/egkatastasi-qr-code-scanner/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/instalirane-na-barkod-chetets/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/ustanovka-skanera-qr/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/vstanovyty-qr-skaner/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/install-barcode-scanner/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/install-barcode-scanner/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/install-qr-code-scanner/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/barcode-scanner-niruvuthal/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/install-qr-code-scanner/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/install-qr-code-scanner/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/install-qr-code-scanner/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/install-qr-code-scanner/">
+<link rel="alternate" hreflang="zh-HK" href="https://qrcode-ai-com.github.io/zh-hk/install-qr-code-scanner/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/install/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="QR코드 스캐너 설치 방법 (바코드 스캐너 포함)">
+<meta property="og:description" content="오픈소스 QR코드 스캐너와 바코드 스캐너를 명령어 한 줄로 설치하세요. Homebrew, Scoop, Docker, pip, npm, Cargo를 지원하며, 상자 사진으로 바로 확인합니다.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/ko/install-qr-code-scanner/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/card-ko.jpg">
+<meta property="og:image:alt" content="위에서 본 연둣빛 택배 상자. 주위에 단감과 찻잎 통이 있고, 라벨에 짙은 갈색 QR코드와 STOCK-4827 바코드가 있다.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="QR코드 스캐너 설치 방법 (바코드 스캐너 포함)">
+<meta name="twitter:description" content="오픈소스 QR코드 스캐너와 바코드 스캐너를 명령어 한 줄로 설치하세요. Homebrew, Scoop, Docker, pip, npm, Cargo를 지원하며, 상자 사진으로 바로 확인합니다.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/card-ko.jpg">
+<meta name="twitter:image:alt" content="위에서 본 연둣빛 택배 상자. 주위에 단감과 찻잎 통이 있고, 라벨에 짙은 갈색 QR코드와 STOCK-4827 바코드가 있다.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/ko/#website", "url": "https://qrcode-ai-com.github.io/ko/", "name": "QR코드 및 바코드 스캐너", "inLanguage": "ko", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/ko/install-qr-code-scanner/#page", "url": "https://qrcode-ai-com.github.io/ko/install-qr-code-scanner/", "name": "QR코드 스캐너 설치 방법 (바코드 스캐너 포함)", "description": "오픈소스 QR코드 스캐너와 바코드 스캐너를 명령어 한 줄로 설치하세요. Homebrew, Scoop, Docker, pip, npm, Cargo를 지원하며, 상자 사진으로 바로 확인합니다.", "inLanguage": "ko", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/ko/#website"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QR코드 및 바코드 스캐너", "item": "https://qrcode-ai-com.github.io/ko/"}, {"@type": "ListItem", "position": 2, "name": "QR코드 스캐너 설치 방법 (바코드 스캐너 포함)", "item": "https://qrcode-ai-com.github.io/ko/install-qr-code-scanner/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="reference">
+<a class="skip" href="#main">본문으로 이동</a>
+<header>
+<p class="brand"><a href="/ko/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR코드·바코드 스캐너</span></a></p>
+<nav class="site" aria-label="사이트">
+<ul>
+<li><a href="/ko/">홈</a></li>
+<li><a href="/ko/install-qr-code-scanner/" aria-current="page">설치</a></li>
+<li><a href="/ko/canva-qr-code-scanner/">Canva 안내</a></li>
+<li><a href="/ko/scan-qr-code-help/">도움말</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/ko/">데모</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="언어">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">언어: </span>한국어</summary>
+<ul>
+<li><a href="/install/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/installeer-strepieskodeleser/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/instal-scan-barcode-qr/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/pasang-barcode-scanner/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/installar-lector-codis-de-barres/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/instalace-ctecky-qr-kodu/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/installer-qr-kode-scanner/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/barcode-scanner-installieren/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/instalar-lector-codigos-barras/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/instalar-lector-qr/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/installer-lecteur-qr-code/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/installer-lecteur-code-qr/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/setja-upp-strikamerkjalesara/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/installare-lettore-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/qr-kodo-skaitytuvo-diegimas/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/qr-kod-olvaso-telepitese/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/qr-code-scanner-installeren/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/installer-strekkodeleser/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/instalacja-skanera-qr/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/instalar-leitor-codigo-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/instalar-leitor-qr-code/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/instalare-cititor-coduri-de-bare/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/instalacia-citacky-ciarovych-kodov/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/namestitev-citalca-crtnih-kod/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/instalacija-bar-kod-citaca/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/asenna-viivakoodinlukija/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/installera-qr-kod-lasare/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/cai-dat-quet-ma-qr/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/barkod-okuyucu-kurulumu/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/egkatastasi-qr-code-scanner/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/instalirane-na-barkod-chetets/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/ustanovka-skanera-qr/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/vstanovyty-qr-skaner/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/install-barcode-scanner/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/install-barcode-scanner/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/install-qr-code-scanner/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/barcode-scanner-niruvuthal/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/install-qr-code-scanner/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/install-qr-code-scanner/" hreflang="ko" lang="ko" aria-current="true">한국어</a></li>
+<li><a href="/ja/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/install-qr-code-scanner/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/install-qr-code-scanner/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/install-qr-code-scanner/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<nav class="contents" aria-label="이 페이지의 내용">
+<ul>
+<li><a href="#command-line">명령줄: macOS, Linux, Windows</a></li>
+<li><a href="#containers">컨테이너 이미지</a></li>
+<li><a href="#libraries">코드에 넣는 라이브러리</a></li>
+<li><a href="#agents">AI 에이전트</a></li>
+<li><a href="#tools">앱, 편집기, 자동화</a></li>
+<li><a href="#try">설치 전에 써 보기</a></li>
+<li><a href="#problems">설치가 되지 않을 때</a></li>
+</ul>
+</nav>
+<div class="text">
+<h1>QR코드 스캐너와 바코드 스캐너 설치</h1>
+<p class="lead">이 오픈소스 QR코드 스캐너는 바코드도 읽으며, 명령어 한 줄로 무료로 설치할 수 있습니다. 사용하는 컴퓨터, 프로그래밍 언어, 도구에 맞는 줄을 고르세요. 엔진은
+어디서나 같고, 따로 적힌 경우가 아니면 이미지는 내 컴퓨터에 남습니다. 설치 없이 코드 하나만 읽으려면
+<a href="https://qrcode-ai.com/ko-KR/qr%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%90%EB%84%88">온라인 QR코드 스캐너</a>나
+<a href="https://qrcode-ai.com/ko-KR/%EB%B0%94%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%90%EB%84%88">온라인 바코드 스캐너</a>를
+여세요.</p>
+
+<h2 id="command-line">명령줄: macOS, Linux, Windows</h2>
+<p>아래 패키지는 <code>qrscan</code> 명령을 설치합니다. 이미지 하나를 읽고 코드마다 형식과 텍스트를 담은 JSON 보고서를 출력합니다. 연결된 페이지는 영어입니다.</p>
+<ul class="packages">
+<li><a href="https://github.com/qrcode-ai-com/homebrew-tap">Homebrew (macOS, Linux)</a><code>brew install qrcode-ai-com/tap/qrscan</code></li>
+<li><a href="https://github.com/qrcode-ai-com/scoop-bucket">Scoop (Windows)</a><code>scoop bucket add qrcode-ai https://github.com/qrcode-ai-com/scoop-bucket</code><br><code>scoop install qrcode-ai/qrcode-barcode-scanner</code></li>
+<li><a href="https://community.chocolatey.org/packages/qrcode-barcode-scanner">Chocolatey (Windows)</a><code>choco install qrcode-barcode-scanner</code></li>
+<li><a href="https://github.com/qrcode-ai-com/nix-packages">Nix와 NixOS</a><code>nix profile install github:qrcode-ai-com/nix-packages</code></li>
+<li><a href="https://aur.archlinux.org/packages/qrcode-barcode-scanner-bin">Arch Linux (AUR)</a><code>yay -S qrcode-barcode-scanner-bin</code></li>
+<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/linux-packages-v0.14.1">Debian·Ubuntu 패키지</a><code>sudo apt install ./qrcode-barcode-scanner_0.14.1-1_amd64.deb</code></li>
+<li><a href="https://copr.fedorainfracloud.org/coprs/thibautmelen/qrcode-barcode-scanner/">Fedora (COPR)</a><code>sudo dnf copr enable thibautmelen/qrcode-barcode-scanner</code><br><code>sudo dnf install qrcode-barcode-scanner</code></li>
+<li><a href="https://appimage.github.io/qrcode-barcode-scanner/">AppImage (최신 Linux 전체)</a><code>chmod +x</code>로 실행 권한을 준 다음 실행하세요</li>
+<li><a href="https://github.com/termux-user-repository/tur/tree/master/tur/qrcode-barcode-scanner">Termux (Android)</a><code>pkg install tur-repo</code><br><code>pkg install qrcode-barcode-scanner</code></li>
+<li><a href="https://crates.io/crates/qrcode-barcode-scanner-cli">Cargo (소스에서 빌드)</a><code>cargo install qrcode-barcode-scanner-cli --locked</code></li>
+<li><a href="https://wasmer.io/qrcode-ai-com/qrcode-barcode-scanner">Wasmer (WebAssembly 모듈)</a><code>wasmer run qrcode-ai-com/qrcode-barcode-scanner</code></li>
+</ul>
+<p>운영체제별 압축 파일과 체크섬은
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases" hreflang="en">릴리스 페이지</a>(영어)에
+있습니다. <a href="https://repology.org/project/qrcode-barcode-scanner/versions" hreflang="en">Repology</a>(영어)에서는
+위 저장소 가운데 일부가 지금 제공하는 버전을 볼 수 있습니다. 옵션은 한국어 안내 두 편에서 설명합니다:
+<a href="https://qrcode-ai.com/ko-KR/qr%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%90%EB%84%88/cli">명령줄로 QR코드 읽기</a>와
+<a href="https://qrcode-ai.com/ko-KR/%EB%B0%94%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%90%EB%84%88/cli">명령줄로 바코드
+읽기</a>.</p>
+
+<h3 id="first-scan">사진 한 장으로 설치 확인하기</h3>
+<p>내려받는 사진에는 라벨에 코드가 두 개 있는 택배 상자가 있습니다. 명령 끝의 <code>jq</code>는 코드마다 형식과 텍스트만 남깁니다.</p>
+<pre tabindex="0" aria-label="택배 상자 사진을 스캔하는 명령과 그 결과"><code>curl -fLO https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/ko/parcel.jpg
+qrscan --budget-ms 0 parcel.jpg | jq -ac '.detections[] | [.symbology, .content.text]'
+
+<span class="output">["qr_code","https://qrcode-ai.com/ko-KR"]
+["code128","STOCK-4827"]</span></code></pre>
+<figure class="sample">
+<img src="/assets/ko/parcel.webp" width="960" height="640" alt="위에서 본 연둣빛 택배 상자. 주위에 단감과 찻잎 통이 있고, 라벨에 짙은 갈색 QR코드와 STOCK-4827 바코드가 있다." loading="lazy">
+<figcaption>
+<p>첫 번째 명령이 내려받는 사진입니다.</p>
+</figcaption>
+</figure>
+
+<h2 id="containers">컨테이너 이미지</h2>
+<p>다른 것을 설치하지 않아도 Linux AMD64와 ARM64에서 <code>qrscan</code>을 실행합니다. 세 레지스트리 모두 같은 이미지를 제공하니, 서버에서 이미 쓰고 있는 곳을
+고르세요. 각 페이지는 영어입니다.</p>
+<ul class="packages">
+<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner">GitHub Container Registry</a><code>docker pull ghcr.io/qrcode-ai-com/qrcode-barcode-scanner:0.14.1</code></li>
+<li><a href="https://gallery.ecr.aws/w6p7l2o2/qrcode-barcode-scanner">Amazon ECR Public</a><code>docker pull public.ecr.aws/w6p7l2o2/qrcode-barcode-scanner:0.14.1</code></li>
+<li><a href="https://gitlab.com/qrcode-ai-com/qrcode-barcode-scanner/container_registry">GitLab Container Registry</a><code>docker pull registry.gitlab.com/qrcode-ai-com/qrcode-barcode-scanner:0.14.1</code></li>
+</ul>
+<p>HTTP로 이미지를 받는 서비스가 필요하면
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http" hreflang="en">HTTP
+이미지</a>(영어 페이지)를 사용하세요.
+<a href="https://qrcode-ai.com/ko-KR/qr%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%90%EB%84%88/docker">한국어 Docker
+안내</a>에서 폴더를 연결하고 보고서를 읽는 방법을 볼 수 있습니다.</p>
+
+<h2 id="libraries">코드에 넣는 라이브러리</h2>
+<p>라이브러리마다 엔진이 들어 있거나, 같은 컴퓨터에 있는 엔진을 호출합니다. 앱은 서버를 호출하지 않고 이미지를 읽습니다. 패키지 페이지는 영어입니다.</p>
+<ul class="packages">
+<li><a href="https://pypi.org/project/qrcode-barcode-scanner/">Python</a><code>pip install qrcode-barcode-scanner</code></li>
+<li><a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner">Node.js</a><code>npm install @qrcode-ai-com/qrcode-barcode-scanner</code></li>
+<li><a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner-wasm">브라우저용 JavaScript</a><code>npm install @qrcode-ai-com/qrcode-barcode-scanner-wasm</code></li>
+<li><a href="https://jsr.io/@qrcode-ai-com/qrcode-barcode-scanner">Deno (JSR)</a><code>deno add jsr:@qrcode-ai-com/qrcode-barcode-scanner</code></li>
+<li><a href="https://crates.io/crates/qrcode-barcode-scanner">Rust</a><code>cargo add qrcode-barcode-scanner</code></li>
+<li><a href="https://pub.dev/packages/qr_barcode_scanner">Flutter</a><code>flutter pub add qr_barcode_scanner</code></li>
+<li><a href="https://swiftpackageindex.com/qrcode-ai-com/qrcode-barcode-scanner-swift">iOS·macOS용 Swift</a><code>https://github.com/qrcode-ai-com/qrcode-barcode-scanner-swift</code></li>
+<li><a href="https://jitpack.io/#qrcode-ai-com/qrcode-barcode-scanner">Android용 Kotlin (JitPack)</a><code>com.github.qrcode-ai-com:qrcode-barcode-scanner:0.14.1</code></li>
+<li><a href="https://www.nuget.org/packages/QRCodeAI.QRCodeBarcodeScanner">C#과 .NET</a><code>dotnet add package QRCodeAI.QRCodeBarcodeScanner</code></li>
+<li><a href="https://pkg.go.dev/github.com/qrcode-ai-com/qrcode-barcode-scanner-go">Go</a><code>go get github.com/qrcode-ai-com/qrcode-barcode-scanner-go@latest</code></li>
+<li><a href="https://packagist.org/packages/qrcode-ai-com/qrcode-barcode-scanner">PHP</a><code>composer require qrcode-ai-com/qrcode-barcode-scanner</code></li>
+</ul>
+<p>Go와 PHP 패키지는 <code>qrscan</code> 명령을 호출하므로 이 명령을 먼저 설치하세요. 웹 페이지에서는 빌드 단계 없이
+<a href="https://www.jsdelivr.com/package/npm/@qrcode-ai-com/qrcode-barcode-scanner-wasm" hreflang="en">jsDelivr</a>나
+<a href="https://app.unpkg.com/@qrcode-ai-com/qrcode-barcode-scanner-wasm@0.14.1" hreflang="en">UNPKG</a>에서
+브라우저용 패키지를 불러올 수 있습니다(영어).</p>
+
+<h2 id="agents">AI 에이전트</h2>
+<p>MCP 서버나 스킬이 있으면 AI 어시스턴트가 내 컴퓨터에 저장된 이미지의 코드를 읽습니다. 연결된 페이지는 영어입니다.</p>
+<ul class="packages">
+<li><a href="https://registry.modelcontextprotocol.io/?q=qrcode-barcode-scanner">MCP 서버</a><code>npx -y @qrcode-ai-com/qrcode-barcode-scanner-mcp</code></li>
+<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin">모든 코딩 에이전트용 스킬</a><code>npx skills add qrcode-ai-com/qrcode-barcode-scanner-plugin --skill qrcode-barcode-scanner</code></li>
+<li><a href="https://tessl.io/registry/qrcode-ai-com/qrcode-barcode-scanner">스킬 (Tessl)</a><code>tessl install qrcode-ai-com/qrcode-barcode-scanner</code></li>
+<li><a href="https://geminicli.com/extensions/?name=qrcode-ai-comqrcode-barcode-scanner-plugin">Gemini CLI 확장</a><code>gemini extensions install https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin</code></li>
+</ul>
+
+<h2 id="tools">앱, 편집기, 자동화</h2>
+<p>아래 버전은 각 도구의 스토어에서 설치합니다. <a href="/ko/#integrations">홈 페이지</a>에서 하나씩 소개하고, 아직 심사 중인 것도 알려 줍니다.</p>
+<ul>
+<li>브라우저: <a href="https://addons.mozilla.org/ko/firefox/addon/qr-code-barcode-scanner/">Firefox 확장
+프로그램</a></li>
+<li>웹사이트: <a href="https://ko.wordpress.org/plugins/qr-code-ai-qr-barcode-scanner/">WordPress 플러그인</a>(설명은
+영어)과 <a href="https://extensions.joomla.org/extension/qr-code-barcode-scanner/">Joomla 모듈</a></li>
+<li>편집기와 노트북(영어):
+<a href="https://marketplace.visualstudio.com/items?itemName=qrcode-ai-com.qrcode-barcode-scanner" hreflang="en">VS
+Code</a>, <a href="https://open-vsx.org/extension/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Open
+VSX</a>, <a href="https://community.obsidian.md/plugins/qrcode-barcode-scanner" hreflang="en">Obsidian</a>,
+<a href="https://pypi.org/project/jupyterlab-qrcode-barcode-scanner/" hreflang="en">JupyterLab</a>,
+<a href="https://napari-hub.org/plugins/napari-qrcode-barcode-scanner.html" hreflang="en">napari</a></li>
+<li>자동화(영어): <a href="https://github.com/marketplace/actions/qr-code-barcode-scanner" hreflang="en">GitHub
+Action</a>,
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner" hreflang="en">n8n</a>,
+<a href="https://flows.nodered.org/node/@qrcode-ai-com/node-red-qrcode-barcode-scanner" hreflang="en">Node-RED</a>,
+<a href="https://apify.com/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Apify</a>,
+<a href="https://marketplace.dify.ai/plugin/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Dify</a></li>
+<li>AI 생성 이미지(영어):
+<a href="https://registry.comfy.org/nodes/qrcode-barcode-scanner-nodes" hreflang="en">ComfyUI 노드</a></li>
+</ul>
+
+<h2 id="try">설치 전에 써 보기</h2>
+<ul>
+<li>브라우저에서: <a href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/ko/">판독 엔진 데모</a>와
+<a href="https://stackblitz.com/github/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/demos-v0.14.1-r2/examples/web-vite" hreflang="en">StackBlitz</a>에서
+열어 보는 데모 소스 코드(영어)</li>
+<li>노트북에서:
+<a href="https://colab.research.google.com/github/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/examples/notebooks/scan-images.ipynb" hreflang="en">Google
+Colab</a>,
+<a href="https://www.kaggle.com/code/qrcodeai/qr-code-barcode-scanner-demo" hreflang="en">Kaggle</a>,
+<a href="https://mybinder.org/v2/gh/qrcode-ai-com/qrcode-barcode-scanner-rust/demos-v0.14.1-r2?urlpath=doc/tree/examples/notebooks/scan-images.ipynb" hreflang="en">Binder</a>(영어)</li>
+<li>공개된 페이지에서:
+<a href="https://huggingface.co/spaces/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Hugging Face</a>,
+<a href="https://qrcode-barcode-scanner.streamlit.app" hreflang="en">Streamlit</a>(영어)</li>
+</ul>
+<p>시험용 코드가 필요하면 <a href="https://qrcode-ai.com/ko-KR/QR%EC%BD%94%EB%93%9C-%EB%A7%8C%EB%93%A4%EA%B8%B0">QR코드를
+만들거나</a> <a href="https://qrcode-ai.com/ko-KR/%EB%B0%94%EC%BD%94%EB%93%9C-%EC%83%9D%EC%84%B1%EA%B8%B0">바코드를
+만들고</a>, 입력한 텍스트를 남겨 두었다가 스캔 결과와 비교하세요. 이미 인쇄된 코드는 iPhone과 Android에서 쓰는 무료 앱으로 읽을 수 있습니다:
+<a href="https://qrcode-ai.com/ko-KR/qr%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%90%EB%84%88/app">QR코드 앱</a>과
+<a href="https://qrcode-ai.com/ko-KR/%EB%B0%94%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%90%EB%84%88/app">바코드 앱</a>.
+쓰고 있는 도구에서 스캐너를 사용하는 방법은
+<a href="https://qrcode-ai.com/ko-KR/qr%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%90%EB%84%88/integrations">QR코드 연동
+안내</a>와
+<a href="https://qrcode-ai.com/ko-KR/%EB%B0%94%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%90%EB%84%88/integrations">바코드
+연동 안내</a>에 있습니다.</p>
+
+<h2 id="problems">설치가 되지 않을 때</h2>
+<ul>
+<li><strong>명령을 찾을 수 없음:</strong> 새 터미널을 열어 PATH를 다시 읽게 하세요.</li>
+<li><strong>macOS가 내려받은 파일을 차단함:</strong> <span class="whole">SHA-256</span> 값을 릴리스 페이지와 비교한 뒤, 파일이 있는 폴더에서
+<code>xattr -d com.apple.quarantine qrscan</code>을 실행하세요. Homebrew를 쓰면 이 단계가 필요 없습니다.</li>
+<li><strong>Termux가 패키지를 찾지 못함:</strong> <code>pkg install tur-repo</code>를 먼저 실행하세요.</li>
+<li><strong>Go나 PHP가 <code>qrscan</code>을 찾지 못함:</strong> <a href="#command-line">명령줄 패키지</a> 가운데 하나를
+설치하세요.</li>
+<li><strong>코드를 하나도 찾지 못함:</strong> 위의 택배 상자 사진으로 시험해 보고 <a href="/ko/scan-qr-code-help/#scan-tips">스캔 요령</a>을
+읽어 보세요.</li>
+</ul>
+<p>그 밖의 문제는 <a href="/ko/scan-qr-code-help/#issues">질문하거나 신고해 주세요</a>.</p>
+</div>
+</main>
+<footer>
+<p>QR코드 및 바코드 스캐너는 오픈소스입니다. 소스 코드는 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.ko.md">GitHub 저장소</a>에 있으며, 이 사이트는 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a> 폴더에서 만들어집니다.</p>
+<p>법률 문서는 영어로만 제공됩니다: <a href="/terms/" hreflang="en">라이선스</a> · <a href="/privacy/" hreflang="en">개인정보 보호</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/ko-KR">qrcode-ai.com</a>. 이 사이트는 쿠키와 방문자 통계를 사용하지 않으며, 스크립트도 실행하지 않습니다.</p>
+</footer>
+</body>
+</html>

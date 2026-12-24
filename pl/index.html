@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Skaner QR i kodów kreskowych, open source · QR Code AI</title>
+<meta name="description" content="Darmowy skaner QR i kodów kreskowych, który odczytuje zdjęcia, zrzuty ekranu i etykiety. Działa w przeglądarce, w edytorze i w Twojej własnej aplikacji.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/pl/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/">
+<link rel="alternate" hreflang="es-MX" href="https://qrcode-ai-com.github.io/es-mx/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/">
+<link rel="alternate" hreflang="fr-CA" href="https://qrcode-ai-com.github.io/fr-ca/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/">
+<link rel="alternate" hreflang="zh-HK" href="https://qrcode-ai-com.github.io/zh-hk/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Skaner QR i kodów kreskowych, open source">
+<meta property="og:description" content="Darmowy skaner QR i kodów kreskowych, który odczytuje zdjęcia, zrzuty ekranu i etykiety. Działa w przeglądarce, w edytorze i w Twojej własnej aplikacji.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/pl/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/card-pl.jpg">
+<meta property="og:image:alt" content="Fioletowa paczka widziana z góry, wśród śliwek i miodu. Na etykiecie jest ciemnozielony kod QR i kod kreskowy STOCK-4827.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Skaner QR i kodów kreskowych, open source">
+<meta name="twitter:description" content="Darmowy skaner QR i kodów kreskowych, który odczytuje zdjęcia, zrzuty ekranu i etykiety. Działa w przeglądarce, w edytorze i w Twojej własnej aplikacji.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/card-pl.jpg">
+<meta name="twitter:image:alt" content="Fioletowa paczka widziana z góry, wśród śliwek i miodu. Na etykiecie jest ciemnozielony kod QR i kod kreskowy STOCK-4827.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/pl/#website", "url": "https://qrcode-ai-com.github.io/pl/", "name": "Skaner kodów QR i kodów kreskowych", "inLanguage": "pl", "publisher": {"@id": "https://qrcode-ai.com/#organization"}, "description": "Darmowy skaner QR i kodów kreskowych, który odczytuje zdjęcia, zrzuty ekranu i etykiety. Działa w przeglądarce, w edytorze i w Twojej własnej aplikacji."}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/pl/#page", "url": "https://qrcode-ai-com.github.io/pl/", "name": "Skaner QR i kodów kreskowych, open source", "description": "Darmowy skaner QR i kodów kreskowych, który odczytuje zdjęcia, zrzuty ekranu i etykiety. Działa w przeglądarce, w edytorze i w Twojej własnej aplikacji.", "inLanguage": "pl", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/pl/#website"}, "about": {"@id": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust#code"}}, {"@type": "SoftwareSourceCode", "@id": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust#code", "name": "QR Code & Barcode Scanner", "description": "Darmowy skaner QR i kodów kreskowych, który odczytuje zdjęcia, zrzuty ekranu i etykiety. Działa w przeglądarce, w edytorze i w Twojej własnej aplikacji.", "codeRepository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust", "programmingLanguage": "Rust", "license": "https://qrcode-ai-com.github.io/terms/", "image": "https://qrcode-ai-com.github.io/assets/card-pl.jpg", "author": {"@id": "https://qrcode-ai.com/#organization"}}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="home">
+<a class="skip" href="#main">Przejdź do treści</a>
+<header>
+<p class="brand"><a href="/pl/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>Skaner QR i kodów kreskowych</span></a></p>
+<nav class="site" aria-label="Strona">
+<ul>
+<li><a href="/pl/" aria-current="page">Start</a></li>
+<li><a href="/pl/instalacja-skanera-qr/">Instalacja</a></li>
+<li><a href="/pl/skanowanie-kodu-qr-canva/">Poradnik Canva</a></li>
+<li><a href="/pl/jak-zeskanowac-kod-qr/">Pomoc</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/pl/">Demo</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Język">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Język: </span>Polski</summary>
+<ul>
+<li><a href="/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/" hreflang="pl" lang="pl" aria-current="true">Polski</a></li>
+<li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<section class="hero leaf" aria-labelledby="title">
+<div>
+<h1 id="title">Darmowy skaner QR i kodów kreskowych, open source</h1>
+<p class="lead">Ten skaner QR odczytuje też kody kreskowe. Wystarczy zdjęcie, zrzut ekranu albo etykieta, a
+zobaczysz format i dokładny tekst każdego kodu. Jest darmowy i działa zarówno w przeglądarce, jak i w Twojej
+aplikacji.</p>
+<p class="actions"><a class="action" href="/pl/instalacja-skanera-qr/">Zainstaluj skaner</a>
+<a class="action second" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/pl/">Wypróbuj demo</a></p>
+<p class="note">Bez konta. Silnik działa offline, a obraz otwarty w demo zostaje na Twoim urządzeniu.</p>
+</div>
+<figure class="sample">
+<img src="/assets/pl/market.webp" width="1080" height="720" alt="Miętowy stół na targu widziany z góry. Wśród białych szparagów, czereśni, kalarabki, koperku, rzodkiewek i chleba żytniego jest pięć kodów: kod kreskowy na etykiecie czereśni, kod QR na karteczce „Dziś szparagi”, Data Matrix na zielonej karcie koperku oraz drugi kod kreskowy i kod Aztec na paragonie." fetchpriority="high">
+<figcaption>
+<p>Wersja 0.14.1 odczytuje z tego zdjęcia pięć kodów:</p>
+<dl>
+<dt>Kod QR</dt><dd><code>https://qrcode-ai.com/pl-PL</code></dd>
+<dt><span class="whole">EAN-13</span></dt><dd><code>2400612002405</code></dd>
+<dt>Data Matrix</dt><dd><code>SKRZYNKA-07</code></dd>
+<dt>Code 128</dt><dd><code>48120612</code></dd>
+<dt>Aztec</dt><dd><code>ZAPLACONO 49,00</code></dd>
+</dl>
+</figcaption>
+</figure>
+</section>
+
+<section aria-labelledby="formats">
+<h2 id="formats">Jakie kody QR i kody kreskowe odczytuje</h2>
+<p>Jedno skanowanie może dać kilka kodów w różnych formatach. To, czy uszkodzony lub przekrzywiony kod da się
+odczytać, zależy też od jego formatu.</p>
+<ul class="formats">
+<li>
+<img src="/assets/pl/qr.webp" width="480" height="320" alt="Oprawiony plakat koncertu na ścianie z czerwonej cegły, obok mokrego od deszczu dziedzińca z girlandą żarówek, z dużym kodem QR do zakupu biletów." loading="lazy">
+<h3>Kody QR</h3>
+<p>QR Code, Micro QR Code, rMQR Code</p>
+<p class="read">Na tym zdjęciu: Kod QR, <code>https://qrcode-ai.com/pl-PL</code></p>
+</li>
+<li>
+<img src="/assets/pl/matrix.webp" width="480" height="320" alt="Zielona karta „Koperek, 2,50 zł za pęczek” na miętowym stole, z kodem Data Matrix." loading="lazy">
+<h3>Kody matrycowe i piętrowe</h3>
+<p>Data Matrix, Aztec, PDF417, MaxiCode</p>
+<p class="read">Na tym zdjęciu: Data Matrix, <code>SKRZYNKA-07</code></p>
+</li>
+<li>
+<img src="/assets/pl/product.webp" width="480" height="320" alt="Różowa etykieta „Czereśnie, 12,00 zł za koszyczek” z kodem kreskowym, obok czereśnie i chleb żytni." loading="lazy">
+<h3>Kody kreskowe produktów</h3>
+<p><span class="whole">EAN-13</span>, <span class="whole">EAN-8</span>, <span class="whole">UPC-A</span>, <span class="whole">UPC-E</span></p>
+<p class="read">Na tym zdjęciu: <span class="whole">EAN-13</span>, <code>2400612002405</code></p>
+</li>
+<li>
+<img src="/assets/pl/label.webp" width="720" height="480" alt="Fioletowa paczka i jej etykieta wysyłkowa z ciemnozielonym kodem QR i szerokim kodem kreskowym." loading="lazy">
+<h3>Inne kody kreskowe</h3>
+<p>Code 128, Code 39, Code 93, Codabar, ITF, Telepen, GS1 DataBar, DataBar Limited, DataBar Expanded</p>
+<p class="read">Na tym zdjęciu: Code 128, <code>STOCK-4827</code></p>
+</li>
+</ul>
+</section>
+
+<section class="tint" aria-labelledby="integrations">
+<h2 id="integrations">Dodaj skaner do swoich narzędzi</h2>
+<p>Wszystkie te narzędzia korzystają z tego samego silnika. Strona
+<a href="/privacy/" hreflang="en">Prywatność</a> (po angielsku) mówi, co każde z nich odczytuje, przechowuje i
+wysyła.</p>
+
+<h3 id="browser">W przeglądarce i na Twojej stronie</h3>
+<div class="split pair">
+<ul class="cards">
+<li class="card">
+<img src="/assets/pl/extension.webp" width="1080" height="675" alt="Okno rozszerzenia obok plakatu koncertu: widać adres odczytany z kodu QR i przycisk do kopiowania tekstu." loading="lazy">
+<h4>Rozszerzenie do przeglądarki</h4>
+<p>Kliknij obraz prawym przyciskiem myszy i wybierz „Zeskanuj ten obraz”. Tekst każdego kodu zobaczysz, zanim
+otworzysz jakikolwiek link. Rozszerzenie jest już dostępne dla Firefoksa. Wersji dla Chrome i Edge nie ma
+jeszcze w sklepach.</p>
+<p class="links"><a href="https://addons.mozilla.org/pl/firefox/addon/qr-code-barcode-scanner/">Dodaj do
+Firefoksa</a></p>
+</li>
+</ul>
+<ul class="rows">
+<li>
+<h4>Wtyczka WordPress</h4>
+<p>Dodaj skaner do strony za pomocą bloku lub krótkiego kodu. Odwiedzający wybierają obraz albo robią
+zdjęcie.</p>
+<p class="links"><a href="https://pl.wordpress.org/plugins/qr-code-ai-qr-barcode-scanner/">WordPress.org</a>
+<span>opis po angielsku</span></p>
+</li>
+<li>
+<h4>Moduł Joomla</h4>
+<p>Ten sam skaner w wybranej pozycji Twojego szablonu Joomla.</p>
+<p class="links"><a href="https://extensions.joomla.org/extension/qr-code-barcode-scanner/">Joomla Extensions Directory</a></p>
+</li>
+</ul>
+</div>
+
+<h3 id="design">W programie graficznym, przed drukiem</h3>
+<div class="split pair">
+<ul class="cards">
+<li class="card">
+<img src="/assets/pl/parcel.webp" width="960" height="640" alt="Fioletowa paczka widziana z góry, wśród śliwek i miodu. Na etykiecie jest ciemnozielony kod QR i kod kreskowy STOCK-4827." loading="lazy">
+<h4>QR Barcode Scanner dla Canvy</h4>
+<p>Zaznacz obraz etykiety w projekcie i porównaj jego kody z właściwą wartością.</p>
+<p class="links"><span class="soon">Canva sprawdza aplikację</span>
+<a href="/pl/skanowanie-kodu-qr-canva/">Przewodnik krok po kroku</a></p>
+</li>
+</ul>
+<ul class="rows">
+<li>
+<h4>Dodatek do Adobe Express</h4>
+<p>Odczytaj kody z jednej strony projektu albo z jego pierwszych 20 stron.</p>
+<p class="links"><span class="soon">Adobe sprawdza dodatek</span>
+<a href="/pl/jak-zeskanowac-kod-qr/#adobe-express">Instrukcja</a></p>
+</li>
+<li>
+<h4>Wtyczka do Photoshopa</h4>
+<p>Sprawdź kody w całym dokumencie albo tylko w zaznaczonym obszarze.</p>
+<p class="links"><span class="soon">W przygotowaniu</span>
+<a href="/pl/jak-zeskanowac-kod-qr/#photoshop">Instrukcja</a></p>
+</li>
+</ul>
+</div>
+
+<h3 id="editors">W edytorze kodu lub notatniku</h3>
+<ul class="rows">
+<li>
+<h4>Rozszerzenie VS Code</h4>
+<p>Kliknij obraz w projekcie prawym przyciskiem myszy, odczytaj kody i skopiuj tekst.</p>
+<p class="links"><span>Po angielsku:</span>
+<a href="https://marketplace.visualstudio.com/items?itemName=qrcode-ai-com.qrcode-barcode-scanner" hreflang="en">Visual
+Studio Marketplace</a>
+<a href="https://open-vsx.org/extension/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Open VSX</a></p>
+</li>
+<li>
+<h4>Wtyczka Obsidian</h4>
+<p>Odczytuje kody z obrazu w Twoim skarbcu i wstawia ich tekst do notatki.</p>
+<p class="links"><span>Po angielsku:</span>
+<a href="https://community.obsidian.md/plugins/qrcode-barcode-scanner" hreflang="en">Obsidian
+Community</a></p>
+</li>
+<li>
+<h4>Rozszerzenie JupyterLab</h4>
+<p>Kliknij obraz na liście plików prawym przyciskiem myszy. Wszystko dzieje się w karcie przeglądarki.</p>
+<p class="links"><span>Po angielsku:</span>
+<a href="https://pypi.org/project/jupyterlab-qrcode-barcode-scanner/" hreflang="en">PyPI</a></p>
+</li>
+<li>
+<h4>Wtyczka napari</h4>
+<p>Obrysowuje każdy kod na warstwie obrazu i pokazuje jego tekst.</p>
+<p class="links"><span>Po angielsku:</span>
+<a href="https://napari-hub.org/plugins/napari-qrcode-barcode-scanner.html" hreflang="en">napari hub</a></p>
+</li>
+<li>
+<h4>Węzły ComfyUI</h4>
+<p>Sprawdzają, czy wygenerowany obraz nadal zawiera właściwy link lub numer.</p>
+<p class="links"><span>Po angielsku:</span>
+<a href="https://registry.comfy.org/nodes/qrcode-barcode-scanner-nodes" hreflang="en">Comfy Registry</a></p>
+</li>
+</ul>
+
+<h3 id="agents">Z agentem AI</h3>
+<div class="split">
+<ul class="cards">
+<li class="card">
+<img src="/assets/pl/agents.webp" width="720" height="450" alt="Fioletowa paczka z kodem QR i kodem kreskowym, pytanie o te kody oraz dwie wartości zwrócone przez narzędzie scan_image." loading="lazy">
+<h4>Serwer MCP</h4>
+<p>Twój asystent AI odczytuje kody z obrazu zapisanego na Twoim komputerze.</p>
+<p class="links"><span>Po angielsku:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner-mcp/v/0.4.1" hreflang="en">npm</a>
+<a href="https://registry.modelcontextprotocol.io/?q=qrcode-barcode-scanner" hreflang="en">MCP Registry</a>
+<a href="https://glama.ai/mcp/servers/qrcode-ai-com/qrcode-barcode-scanner-mcp" hreflang="en">Glama</a></p>
+</li>
+</ul>
+<ul class="rows">
+<li>
+<h4>Skill dla agentów programistycznych</h4>
+<p>Uczy agenta, żeby zeskanował obraz, zanim użyje kodu.</p>
+<p class="links"><span>Po angielsku:</span>
+<a href="https://clawhub.ai/qrcode-ai-com/skills/qrcode-barcode-scanner" hreflang="en">ClawHub</a>
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin" hreflang="en">Wtyczka do Claude Code
+i Codex</a></p>
+</li>
+<li>
+<h4>Wtyczka OpenClaw</h4>
+<p>Odczytuje kody ze zdjęcia, zrzutu ekranu lub paragonu przesłanego w rozmowie.</p>
+<p class="links"><span>Po angielsku:</span>
+<a href="https://clawhub.ai/qrcode-ai-com/plugins/qrcode-barcode-scanner" hreflang="en">OpenClaw w
+ClawHub</a></p>
+</li>
+<li>
+<h4>Wtyczka Dify</h4>
+<p>Narzędzie dla Twoich przepływów i agentów Dify: na wejściu obraz, na wyjściu tekst kodów.</p>
+<p class="links"><span>Po angielsku:</span>
+<a href="https://marketplace.dify.ai/plugin/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Dify
+Marketplace</a></p>
+</li>
+<li>
+<h4>Pakiet Pi</h4>
+<p>Odczytuje kody z obrazu w agencie programistycznym Pi.</p>
+<p class="links"><span>Po angielsku:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/pi-qrcode-barcode-scanner" hreflang="en">Pi w npm</a>
+<a href="https://pi.dev/packages/@qrcode-ai-com/pi-qrcode-barcode-scanner" hreflang="en">Galeria Pi</a></p>
+</li>
+</ul>
+</div>
+
+<h3 id="automation">W automatyzacji</h3>
+<ul class="rows">
+<li>
+<h4>Usługa HTTP na własnym serwerze</h4>
+<p>Mały serwer: wysyłasz obraz, a on odpowiada raportem JSON.</p>
+<p class="links"><span>Po angielsku:</span>
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http" hreflang="en">Obraz
+kontenera</a></p>
+</li>
+<li>
+<h4>GitHub Action</h4>
+<p>Odczytuje obrazy z repozytorium i kończy się błędem, gdy brakuje oczekiwanego tekstu.</p>
+<p class="links"><span>Po angielsku:</span>
+<a href="https://github.com/marketplace/actions/qr-code-barcode-scanner" hreflang="en">GitHub
+Marketplace</a></p>
+</li>
+<li>
+<h4>Węzeł n8n</h4>
+<p>Odczytuje kody z obrazów w przepływie, na Twoim własnym serwerze n8n.</p>
+<p class="links"><span>Po angielsku:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner" hreflang="en">n8n w
+npm</a></p>
+</li>
+<li>
+<h4>Węzeł Node-RED</h4>
+<p>Odczytuje plik obrazu lub jego bajty na komputerze, na którym działa Node-RED.</p>
+<p class="links"><span>Po angielsku:</span>
+<a href="https://flows.nodered.org/node/@qrcode-ai-com/node-red-qrcode-barcode-scanner" hreflang="en">Node-RED
+Library</a></p>
+</li>
+<li>
+<h4>Element Activepieces</h4>
+<p>Dodaje do Twoich przepływów krok odczytu obrazu.</p>
+<p class="links"><span>Po angielsku:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/piece-qrcode-barcode-scanner" hreflang="en">Activepieces
+w npm</a></p>
+</li>
+<li>
+<h4>Actor Apify</h4>
+<p>Skanuje listę adresów lub plików graficznych i zwraca osobny wynik dla każdego obrazu.</p>
+<p class="links"><span>Po angielsku:</span>
+<a href="https://apify.com/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Apify Store</a></p>
+</li>
+</ul>
+
+<p class="note">Integracji z Raycast, Zapier, Make i Replicate nie ma jeszcze w sklepach. Ich
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/integrations" hreflang="en">kod
+źródłowy</a> jest publiczny, z opisem po angielsku.</p>
+<p class="note" lang="en">Adobe, Adobe Express and Photoshop are either registered trademarks or trademarks of Adobe
+in the United States and/or other countries.</p>
+</section>
+
+<section class="brand-ground" aria-labelledby="packages">
+<h2 id="packages">Czytnik kodów kreskowych w Twoim kodzie</h2>
+<div class="code">
+<div>
+<p>Pakiety zawierają sam silnik, więc Twoja aplikacja odczytuje obrazy bez łączenia się z siecią.</p>
+<p>Przykład jest w Pythonie. Zapisz obok skryptu to <a href="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/pl/parcel.jpg">zdjęcie paczki</a>. Na
+etykiecie jest kod QR i kod kreskowy Code 128, a przykład wypisuje po jednym wierszu dla każdego z nich.</p>
+<p>Dokumentacja dla Pythona jest w serwisie <a href="https://qrcode-barcode-scanner.readthedocs.io/en/latest/" hreflang="en">Read the Docs</a> (po angielsku).
+Dwie kolejne strony też są po angielsku:
+<a href="https://docs.rs/qrcode-barcode-scanner/latest/qrcode_barcode_scanner/" hreflang="en">Rust na
+docs.rs</a> i <a href="https://qrcode-ai-com.gitbook.io/qrcode-barcode-scanner" hreflang="en">pierwszy program
+w każdym języku</a>.</p>
+<p>Jest też krótki przewodnik po polsku: <a href="https://qrcode-ai-com.gitbook.io/qrcode-barcode-scanner/languages/pl" hreflang="pl">jak zeskanować kod QR lub kod kreskowy ze zdjęcia</a>.</p>
+</div>
+<pre tabindex="0" aria-label="Przykład w Pythonie"><code>import qrcode_barcode_scanner as qr
+
+with open("parcel.jpg", "rb") as image:
+    report = qr.scan(image.read())
+
+for code in report["detections"]:
+    print(code["symbology"], code["content"]["text"])
+
+<span class="output"># qr_code https://qrcode-ai.com/pl-PL
+# code128 STOCK-4827</span></code></pre>
+</div>
+<ul class="packages">
+<li><a href="https://pypi.org/project/qrcode-barcode-scanner/">Python</a><code>pip install qrcode-barcode-scanner</code></li>
+<li><a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner">Node.js</a><code>npm install @qrcode-ai-com/qrcode-barcode-scanner</code></li>
+<li><a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner-wasm">JavaScript w przeglądarce</a><code>npm install @qrcode-ai-com/qrcode-barcode-scanner-wasm</code></li>
+<li><a href="https://crates.io/crates/qrcode-barcode-scanner">Rust</a><code>cargo add qrcode-barcode-scanner</code></li>
+<li><a href="https://github.com/qrcode-ai-com/homebrew-tap">Wiersz poleceń na macOS i Linuksie</a><code>brew install qrcode-ai-com/tap/qrscan</code></li>
+<li><a href="https://community.chocolatey.org/packages/qrcode-barcode-scanner">Wiersz poleceń w Windows</a><code>choco install qrcode-barcode-scanner</code></li>
+</ul>
+<p>Flutter, Swift, Kotlin, .NET, Go, PHP, Docker i pakiety dla Linuksa znajdziesz na
+<a href="/pl/instalacja-skanera-qr/">stronie instalacji</a>.</p>
+</section>
+
+<section aria-labelledby="questions">
+<h2 id="questions">Częste pytania</h2>
+<dl class="questions">
+<div><dt>Jak zeskanować kod QR z obrazu?</dt>
+<dd>W Firefoksie kliknij obraz prawym przyciskiem myszy i wybierz „Zeskanuj ten obraz”. W terminalu wpisz
+<code>qrscan photo.jpg</code>.</dd></div>
+<div><dt>Czy mój obraz jest gdzieś wysyłany?</dt>
+<dd>Silnik niczego nie wysyła. Niektóre integracje działają na serwerze, który wybierasz, na przykład Apify
+albo Twoja usługa HTTP. <a href="/privacy/#integrations" hreflang="en">Informacje o prywatności</a> (po
+angielsku) mówią, które to są.</dd></div>
+<div><dt>Czy skaner otwiera link z kodu QR?</dt>
+<dd>Nie. Adres widzisz jako tekst, a link otworzy się dopiero wtedy, gdy zdecydujesz się go
+otworzyć.</dd></div>
+<div><dt>Jakie obrazy odczytuje?</dt>
+<dd>PNG, JPEG, WebP i GIF. Jeśli kod nie został znaleziony, zajrzyj do
+<a href="/pl/jak-zeskanowac-kod-qr/#scan-tips">wskazówek</a>.</dd></div>
+<div><dt>Czy potrzebne jest połączenie z internetem?</dt>
+<dd>Nie do odczytu kodu. Silnik jest w zainstalowanym pakiecie i działa offline.</dd></div>
+<div><dt>Czy mogę użyć go w produkcie komercyjnym?</dt>
+<dd>Tak, pod warunkiem zachowania informacji o licencji. Kod jest na licencji MIT, a niektóre części na
+licencji Apache-2.0. Szczegóły są na <a href="/terms/" hreflang="en">stronie licencji</a>, po
+angielsku.</dd></div>
+</dl>
+</section>
+
+<section class="online turquoise" aria-labelledby="online">
+<div>
+<h2 id="online">Masz tylko jeden obraz? Zeskanuj go online</h2>
+<p>Strona QR Code AI odczytuje kod z kamery lub z obrazu, bez instalacji. Możesz tam też przygotować kody do
+testów.</p>
+<ul>
+<li>Odczyt kodu: <a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-qr">skaner kodów QR online</a> lub
+<a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-kreskowych">skaner kodów kreskowych online</a></li>
+<li>Na telefonie: <a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-qr/app">aplikacja do kodów QR</a> i
+<a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-kreskowych/app">aplikacja do kodów kreskowych</a></li>
+<li>Tworzenie kodu: <a href="https://qrcode-ai.com/pl-PL/generator-kod%C3%B3w-qr">wygeneruj kod QR</a> lub
+<a href="https://qrcode-ai.com/pl-PL/generator-kod%C3%B3w-kreskowych">wygeneruj kod kreskowy</a></li>
+<li>Ilustrowane przewodniki: <a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-qr/integrations">kody QR w
+Twoich narzędziach</a> i <a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-kreskowych/integrations">kody
+kreskowe w Twoich narzędziach</a></li>
+</ul>
+</div>
+<img src="/assets/museum.webp" width="960" height="640" alt="Biała tabliczka z dużym niebieskim kodem QR na turkusowej ścianie galerii, obok zwiniętej rzeźby w kolorach czerwonym, żółtym i niebieskim." loading="lazy">
+</section>
+</main>
+<footer>
+<p>Skaner kodów QR i kodów kreskowych to projekt open source. Kod źródłowy znajdziesz w <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.pl.md">repozytorium na GitHubie</a>, a ta strona powstaje z folderu <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>Teksty prawne są dostępne tylko po angielsku: <a href="/terms/" hreflang="en">Licencje</a> · <a href="/privacy/" hreflang="en">Prywatność</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/pl-PL">qrcode-ai.com</a>. Ta strona nie używa plików cookie, nie mierzy ruchu i nie uruchamia żadnych skryptów.</p>
+</footer>
+</body>
+</html>

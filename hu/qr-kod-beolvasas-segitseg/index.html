@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>QR-kód beolvasása képről: segítség és hibák · QR Code AI</title>
+<meta name="description" content="Segítség a QR-kód képről való beolvasásához: fájlformátumok és méretek, több kód egy képen, olvashatatlan kódok, hibaüzenetek, és hogy hol tehet fel kérdést.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/hu/qr-kod-beolvasas-segitseg/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/support/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/skandeer-qr-kode-van-foto/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/cara-scan-qr-code/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/imbas-kod-qr-daripada-gambar/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/escanejar-codi-qr-imatge/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/nacteni-qr-kodu-z-obrazku/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/scan-qr-kode-fra-billede/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/hilfe-qr-code-lesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/ayuda-escanear-qr/">
+<link rel="alternate" hreflang="es-MX" href="https://qrcode-ai-com.github.io/es-mx/escanear-codigo-qr-de-una-imagen/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/aide-lire-qr-code/">
+<link rel="alternate" hreflang="fr-CA" href="https://qrcode-ai-com.github.io/fr-ca/scanner-code-qr-image/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/skanna-qr-koda-af-mynd/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/aiuto-qr-code-scanner/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/nuskaityti-qr-koda-is-nuotraukos/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/qr-kod-beolvasas-segitseg/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/hulp-bij-qr-code-scannen/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/skanne-qr-kode-fra-bilde/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/jak-zeskanowac-kod-qr/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/ajuda-ler-qr-code/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/ler-qr-code-de-uma-imagem/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/scanare-cod-qr-din-imagine/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/nacitanie-qr-kodu-z-obrazka/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/skeniranje-qr-kode-s-slike/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/skeniranje-qr-koda-sa-slike/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/skannaa-qr-koodi-kuvasta/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/hjalp-skanna-qr-kod/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/tro-giup-quet-ma-qr/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/qr-kod-okutma-yardim/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/skanarisma-qr-code-apo-eikona/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/skanirane-na-qr-kod-ot-snimka/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/kak-skanirovat-qr-kod/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/skanuvaty-qr-kod-z-foto/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/scan-barcode-help/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/scan-barcode-help/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/scan-qr-code-help/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/padathil-qr-code-scan/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/scan-qr-code-help/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/scan-qr-code-help/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/%E4%BD%BF%E3%81%84%E6%96%B9/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/scan-qr-code-help/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/scan-qr-code-help/">
+<link rel="alternate" hreflang="zh-HK" href="https://qrcode-ai-com.github.io/zh-hk/scan-qr-code-help/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/support/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:title" content="QR-kód beolvasása képről: segítség és hibák">
+<meta property="og:description" content="Segítség a QR-kód képről való beolvasásához: fájlformátumok és méretek, több kód egy képen, olvashatatlan kódok, hibaüzenetek, és hogy hol tehet fel kérdést.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/hu/qr-kod-beolvasas-segitseg/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/card-hu.jpg">
+<meta property="og:image:alt" content="Levendulakék csomag felülnézetből, sárgabarackok és levendula között. A címkéjén sötétbarna QR-kód és a STOCK-4827 vonalkód látható.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="QR-kód beolvasása képről: segítség és hibák">
+<meta name="twitter:description" content="Segítség a QR-kód képről való beolvasásához: fájlformátumok és méretek, több kód egy képen, olvashatatlan kódok, hibaüzenetek, és hogy hol tehet fel kérdést.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/card-hu.jpg">
+<meta name="twitter:image:alt" content="Levendulakék csomag felülnézetből, sárgabarackok és levendula között. A címkéjén sötétbarna QR-kód és a STOCK-4827 vonalkód látható.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/hu/#website", "url": "https://qrcode-ai-com.github.io/hu/", "name": "QR-kód- és vonalkódolvasó", "inLanguage": "hu", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/hu/qr-kod-beolvasas-segitseg/#page", "url": "https://qrcode-ai-com.github.io/hu/qr-kod-beolvasas-segitseg/", "name": "QR-kód beolvasása képről: segítség és hibák", "description": "Segítség a QR-kód képről való beolvasásához: fájlformátumok és méretek, több kód egy képen, olvashatatlan kódok, hibaüzenetek, és hogy hol tehet fel kérdést.", "inLanguage": "hu", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/hu/#website"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QR-kód- és vonalkódolvasó", "item": "https://qrcode-ai-com.github.io/hu/"}, {"@type": "ListItem", "position": 2, "name": "QR-kód beolvasása képről: segítség és hibák", "item": "https://qrcode-ai-com.github.io/hu/qr-kod-beolvasas-segitseg/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="reference">
+<a class="skip" href="#main">Ugrás a tartalomra</a>
+<header>
+<p class="brand"><a href="/hu/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR-kód- és vonalkódolvasó</span></a></p>
+<nav class="site" aria-label="Webhely">
+<ul>
+<li><a href="/hu/">Kezdőlap</a></li>
+<li><a href="/hu/qr-kod-olvaso-telepitese/">Telepítés</a></li>
+<li><a href="/hu/qr-kod-beolvasasa-canva/">Canva-útmutató</a></li>
+<li><a href="/hu/qr-kod-beolvasas-segitseg/" aria-current="page">Segítség</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/hu/">Demó</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Nyelv">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Nyelv: </span>Magyar</summary>
+<ul>
+<li><a href="/support/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/skandeer-qr-kode-van-foto/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/cara-scan-qr-code/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/imbas-kod-qr-daripada-gambar/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/escanejar-codi-qr-imatge/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/nacteni-qr-kodu-z-obrazku/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/scan-qr-kode-fra-billede/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/hilfe-qr-code-lesen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/ayuda-escanear-qr/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/escanear-codigo-qr-de-una-imagen/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/aide-lire-qr-code/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/scanner-code-qr-image/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/skanna-qr-koda-af-mynd/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/aiuto-qr-code-scanner/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/nuskaityti-qr-koda-is-nuotraukos/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/qr-kod-beolvasas-segitseg/" hreflang="hu" lang="hu" aria-current="true">Magyar</a></li>
+<li><a href="/nl/hulp-bij-qr-code-scannen/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/skanne-qr-kode-fra-bilde/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/jak-zeskanowac-kod-qr/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/ajuda-ler-qr-code/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/ler-qr-code-de-uma-imagem/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/scanare-cod-qr-din-imagine/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/nacitanie-qr-kodu-z-obrazka/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/skeniranje-qr-kode-s-slike/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/skeniranje-qr-koda-sa-slike/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/skannaa-qr-koodi-kuvasta/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/hjalp-skanna-qr-kod/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/tro-giup-quet-ma-qr/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/qr-kod-okutma-yardim/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/skanarisma-qr-code-apo-eikona/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/skanirane-na-qr-kod-ot-snimka/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/kak-skanirovat-qr-kod/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/skanuvaty-qr-kod-z-foto/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/scan-barcode-help/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/scan-barcode-help/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/scan-qr-code-help/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/padathil-qr-code-scan/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/scan-qr-code-help/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/scan-qr-code-help/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/%E4%BD%BF%E3%81%84%E6%96%B9/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/scan-qr-code-help/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/scan-qr-code-help/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/scan-qr-code-help/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<nav class="contents" aria-label="Ezen az oldalon">
+<ul>
+<li><a href="#image-files">Képformátumok és méretek</a></li>
+<li><a href="#several-codes">Több kód egy képen</a></li>
+<li><a href="#scan-tips">Nem található kód</a></li>
+<li><a href="#text">Nem a várt szöveget kapta</a></li>
+<li><a href="#errors">Hibaüzenetek</a></li>
+<li><a href="#canva">A Canvában</a></li>
+<li><a href="#adobe-express">Az Adobe Expressben</a></li>
+<li><a href="#photoshop">A Photoshopban</a></li>
+<li><a href="#online">Kód olvasása vagy készítése online</a></li>
+<li><a href="#issues">Kérdés feltevése vagy hiba jelentése</a></li>
+<li><a href="#security">Biztonsági hiba jelentése</a></li>
+</ul>
+</nav>
+<div class="text">
+<h1>QR-kód beolvasása képről: segítség</h1>
+<p class="lead">A QR-kód beolvasása képről akkor sikerül, ha a kód éles, teljes, és üres szegély veszi körül.
+Itt megtudja, mit tegyen, ha egy kód nem olvasható vagy üzenet jelenik meg, és hol <a href="#issues">tehet fel
+kérdést</a>.</p>
+
+<h2 id="image-files">Képformátumok és méretek</h2>
+<p>Az olvasó PNG-, JPEG-, WebP- és GIF-fájlokat kezel. Minden eszköznek megvan a maga korlátja:</p>
+<ul>
+<li><strong>Böngészőbővítmény:</strong> képenként 32 MB.</li>
+<li><strong>Adobe Express:</strong> fájlonként 32 MB, oldalanként 10 000 képpont és összesen 64
+megapixel.</li>
+<li><strong>Photoshop:</strong> fájlonként 32 MiB. 16 777 216 képpont felett a bővítmény a dokumentum vagy a
+kijelölés kicsinyített előnézetét olvassa.</li>
+<li><strong>Canva:</strong> az alkalmazás az eredeti fájlt olvassa, a vágás és a szűrők előtti
+állapotban.</li>
+</ul>
+<p>Ha a fájl túl nagy, exportálja egyenként a címkéket.</p>
+
+<h2 id="several-codes">Több kód egy képen</h2>
+<p>Az olvasó minden megtalált kódot megmutat, mindegyiket a formátumával és a szövegével. Nem kell semmit
+beállítani.</p>
+<figure class="sample">
+<img src="/assets/hu/report.webp" width="1080" height="675" alt="A bővítmény bal oldalon egy piaci asztal fotóját, jobb oldalon az öt megtalált kódot mutatja, mindegyiket a formátumával és a szövegével." loading="lazy">
+<figcaption>
+<p>A böngészőbővítmény öt kódot olvasott ki a piaci asztal fotójából: egy QR-kódot, egy
+<span class="whole">EAN-13</span>, egy Data Matrix, egy Code 128 és egy Aztec-kódot.</p>
+</figcaption>
+</figure>
+<p>Ha csak az egyik kód érdekli, beolvasás előtt vágja körül a képet. Photoshopban elég egy kijelölés.</p>
+
+<h2 id="scan-tips">Nem található kód</h2>
+<ol>
+<li><strong>Használjon élesebb képet.</strong> A túl kicsi, elmosódott vagy erősen tömörített kódból részletek
+vesznek el. Képernyőkép helyett az eredeti fájlt válassza.</li>
+<li><strong>Hagyjon szegélyt.</strong> Maradjon a kód körül világos, üres sáv, szöveg és keret nélkül.</li>
+<li><strong>Válassza a legalaposabb módot:</strong> a bővítményben ez az „Alapos”, a Canva, az Adobe Express
+és a Photoshop paneljén a <strong lang="en">Full</strong>. A „Gyors” (<strong lang="en">Fast</strong>) éles
+képekhez, a „Leggyorsabb” (<strong lang="en">Frame</strong>) nagy, tiszta kódokhoz való.</li>
+<li><strong>Próbálja ki az exportált fájlt.</strong> Egy tükröződés, árnyék vagy a kódra kerülő elem
+olvashatatlanná teheti.</li>
+<li><strong>Vesse össze egy működő mintával:</strong> a
+<a href="/hu/qr-kod-olvaso-telepitese/#first-scan">csomag fotóján</a> két ismert kód van.</li>
+</ol>
+
+<h2 id="text">Nem a várt szöveget kapta</h2>
+<p>Az összehasonlítás figyelembe veszi a kis- és nagybetűket, a szóközöket és a láthatatlan karaktereket is: a
+<code>STOCK-4827</code> nem ugyanaz, mint a <code>stock-4827</code>. A webcím szövegként jelenik meg, olvassa
+el, mielőtt megnyitja. Egyik panel sem nyit meg magától hivatkozást.</p>
+
+<h2 id="errors">Hibaüzenetek</h2>
+<dl>
+<dt>„Nem található kód.”</dt>
+<dd>A képet sikerült megnyitni, de nincs rajta felismerhető kód. Kövesse a <a href="#scan-tips">fenti
+tippeket</a>.</dd>
+<dt>„A beolvasás félbeszakadt. Próbálja ki az alapos módot.”</dt>
+<dd>Az ehhez a módhoz tartozó idő lejárt. Válassza az „Alapos” módot, vagy vágja a képet a kód köré.</dd>
+<dt>„A kép mérete meghaladja a 32 MB-ot.”</dt>
+<dd>Exportáljon kisebb képet, vagy csak a kódot tartalmazó részt.</dd>
+<dt>„Engedélyezze a hozzáférést a webhely képeihez, vagy mentse el a képet, és húzza ide.”</dt>
+<dd>A webhely nem engedi, hogy a bővítmény lekérje a képet. Mentse el, majd húzza a bővítmény ablakába.</dd>
+<dt>A <code>qrscan</code> 1-es vagy 2-es hibakóddal lép ki</dt>
+<dd>0: legalább egy kódot talált. 1: nincs kód a képen. 2: a fájl hiányzik, sérült, vagy nem támogatott kép.
+Az okot a terminálban megjelenő angol nyelvű üzenet írja le.</dd>
+</dl>
+
+<h2 id="canva">A Canvában</h2>
+<p>Ha a beolvasás gombja nem látszik, jelöljön ki egyetlen PNG- vagy JPEG-képet. Az alkalmazást a Canva még
+ellenőrzi, a gombjai egyelőre angol nyelvűek. A <a href="/hu/qr-kod-beolvasasa-canva/">Canva-útmutató</a>
+minden lépést megmutat.</p>
+
+<h2 id="adobe-express">Az Adobe Expressben</h2>
+<p>A bővítményt az Adobe még ellenőrzi. Ha már van hozzáférése, nyisson meg egy tervet, lépjen a
+bővítményekhez, és válassza a <strong lang="en">QR Code Barcode Scanner</strong> nevűt. A panel az Adobe
+Express nyelvét követi, ha az a nyelv elérhető.</p>
+<ol>
+<li>Címke vagy hivatkozás ellenőrzéséhez írja be a pontos értéket a „Várt szöveg” mezőbe.</li>
+<li>Válassza „Az oldal beolvasása” vagy „Az első 20 oldal beolvasása” gombot. A 21. oldaltól egyenként nyissa
+meg és olvassa be az oldalakat.</li>
+<li>Olvassa el az egyes oldalak alatt a formátumot és a szöveget. Ha több oldal beolvasása után hiányzik egy
+kód, nyissa meg azt az oldalt, és olvassa be külön: a még meg nem nyitott oldalról az Adobe Express néha
+kevésbé éles képet ad.</li>
+</ol>
+<p>Az olvasó azt látja, ami a képernyőn van. Nagyon kicsi vagy részben takart kódnál használja a „Kép
+kiválasztása” gombot az eredeti fájllal.</p>
+
+<h2 id="photoshop">A Photoshopban</h2>
+<p>A bővítmény fejlesztés alatt áll, és Photoshop 25.0 vagy újabb verziót igényel.</p>
+<ol>
+<li>A „Dokumentum beolvasása” egyszerre olvassa a látható rétegeket, és nem módosítja a dokumentumot.</li>
+<li>A „Kijelölés beolvasása” csak a kijelölt területet olvassa. Szabad alakú kijelölésnél a köré rajzolható
+téglalapot.</li>
+<li>Hasonlítsa össze az eredményeket a „Várt szöveg” mezővel. Könyvborítónál kötőjelek nélkül írja be az
+ISBN-t: a vonalkód csak a 13 számjegyet tartalmazza.</li>
+</ol>
+
+<h2 id="online">Kód olvasása vagy készítése online</h2>
+<p>A QR Code AI alábbi oldalai magyar nyelvűek, és nem kell hozzájuk telepíteni semmit.</p>
+<ul>
+<li>Olvasás kamerával vagy képről:
+<a href="https://qrcode-ai.com/hu-HU/qr-k%C3%B3d-olvas%C3%B3">QR-kód-olvasó</a> és
+<a href="https://qrcode-ai.com/hu-HU/vonalk%C3%B3d-olvas%C3%B3">vonalkódolvasó</a></li>
+<li>Olvasás telefonnal: <a href="https://qrcode-ai.com/hu-HU/qr-k%C3%B3d-olvas%C3%B3/app">alkalmazás
+QR-kódokhoz</a> és <a href="https://qrcode-ai.com/hu-HU/vonalk%C3%B3d-olvas%C3%B3/app">alkalmazás
+vonalkódokhoz</a></li>
+<li>Tesztkód készítése: <a href="https://qrcode-ai.com/hu-HU/qr-k%C3%B3d-gener%C3%A1tor">QR-kód-készítő</a> és
+<a href="https://qrcode-ai.com/hu-HU/vonalk%C3%B3d-gener%C3%A1tor">vonalkódkészítő</a></li>
+<li>Képes útmutatók:
+<a href="https://qrcode-ai.com/hu-HU/qr-k%C3%B3d-olvas%C3%B3/integrations">QR-kód-integrációk</a> és
+<a href="https://qrcode-ai.com/hu-HU/vonalk%C3%B3d-olvas%C3%B3/integrations">vonalkód-integrációk</a></li>
+</ul>
+
+<h2 id="issues">Kérdés feltevése vagy hiba jelentése</h2>
+<p>Nézze meg, felmerült-e már a téma, majd nyisson új bejegyzést az
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/issues" hreflang="en">olvasó
+hibakövetőjében</a> a GitHubon (angolul). Írja le az eszközt vagy a csomagot a verziójával együtt, a
+rendszerét, azt, hogy mit várt, és hogy mi történt.</p>
+<p>A bejegyzések nyilvánosak. Kitalált adatokat tartalmazó tesztképet csatoljon, és távolítsa el a személyes
+adatokat a képernyőképekből, a fájlnevekből és a jelentésekből.</p>
+
+<h2 id="security">Biztonsági hiba jelentése</h2>
+<p>Ne írjon róla nyilvános bejegyzést. Kövesse a
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/security/policy" hreflang="en">biztonsági
+szabályzatot</a> (angolul), amely leírja, hogyan küldheti el bizalmasan.</p>
+
+<p lang="en">Adobe, Adobe Express and Photoshop are either registered trademarks or trademarks of Adobe
+in the United States and/or other countries.</p>
+</div>
+</main>
+<footer>
+<p>A QR-kód- és vonalkódolvasó nyílt forráskódú. A forráskód a <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.hu.md">GitHub-tárolóban</a> található, ez a webhely pedig a <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a> mappából készül.</p>
+<p>A jogi szövegek csak angolul érhetők el: <a href="/terms/" hreflang="en">Licencek</a> · <a href="/privacy/" hreflang="en">Adatvédelem</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/hu-HU">qrcode-ai.com</a>. Ez a webhely nem használ sütiket, nem méri a látogatásokat, és nem futtat szkripteket.</p>
+</footer>
+</body>
+</html>

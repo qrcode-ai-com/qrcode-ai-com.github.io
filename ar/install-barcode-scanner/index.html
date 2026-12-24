@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>تثبيت قارئ الباركود ورمز QR بأمر واحد فقط · QR Code AI</title>
+<meta name="description" content="ثبّت قارئ الباركود ورمز QR المفتوح المصدر بأمر واحد عبر Homebrew أو Scoop أو Docker أو pip أو npm أو Cargo، ثم اختبره فورًا على صورة طرد بريدي تحمل رمزين.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/ar/install-barcode-scanner/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/install/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/installeer-strepieskodeleser/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/instal-scan-barcode-qr/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/pasang-barcode-scanner/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/installar-lector-codis-de-barres/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/instalace-ctecky-qr-kodu/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/installer-qr-kode-scanner/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/barcode-scanner-installieren/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/instalar-lector-codigos-barras/">
+<link rel="alternate" hreflang="es-MX" href="https://qrcode-ai-com.github.io/es-mx/instalar-lector-qr/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/installer-lecteur-qr-code/">
+<link rel="alternate" hreflang="fr-CA" href="https://qrcode-ai-com.github.io/fr-ca/installer-lecteur-code-qr/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/setja-upp-strikamerkjalesara/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/installare-lettore-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/qr-kodo-skaitytuvo-diegimas/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/qr-kod-olvaso-telepitese/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/qr-code-scanner-installeren/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/installer-strekkodeleser/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/instalacja-skanera-qr/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/instalar-leitor-codigo-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/instalar-leitor-qr-code/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/instalare-cititor-coduri-de-bare/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/instalacia-citacky-ciarovych-kodov/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/namestitev-citalca-crtnih-kod/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/instalacija-bar-kod-citaca/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/asenna-viivakoodinlukija/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/installera-qr-kod-lasare/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/cai-dat-quet-ma-qr/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/barkod-okuyucu-kurulumu/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/egkatastasi-qr-code-scanner/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/instalirane-na-barkod-chetets/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/ustanovka-skanera-qr/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/vstanovyty-qr-skaner/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/install-barcode-scanner/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/install-barcode-scanner/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/install-qr-code-scanner/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/barcode-scanner-niruvuthal/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/install-qr-code-scanner/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/install-qr-code-scanner/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/install-qr-code-scanner/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/install-qr-code-scanner/">
+<link rel="alternate" hreflang="zh-HK" href="https://qrcode-ai-com.github.io/zh-hk/install-qr-code-scanner/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/install/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="ar_AE">
+<meta property="og:title" content="تثبيت قارئ الباركود ورمز QR بأمر واحد فقط">
+<meta property="og:description" content="ثبّت قارئ الباركود ورمز QR المفتوح المصدر بأمر واحد عبر Homebrew أو Scoop أو Docker أو pip أو npm أو Cargo، ثم اختبره فورًا على صورة طرد بريدي تحمل رمزين.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/ar/install-barcode-scanner/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/card-ar.jpg">
+<meta property="og:image:alt" content="طرد وردي من الأعلى، حوله حبات تمر وبراعم ورد. على الملصق رمز QR أخضر داكن والباركود STOCK-4827.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تثبيت قارئ الباركود ورمز QR بأمر واحد فقط">
+<meta name="twitter:description" content="ثبّت قارئ الباركود ورمز QR المفتوح المصدر بأمر واحد عبر Homebrew أو Scoop أو Docker أو pip أو npm أو Cargo، ثم اختبره فورًا على صورة طرد بريدي تحمل رمزين.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/card-ar.jpg">
+<meta name="twitter:image:alt" content="طرد وردي من الأعلى، حوله حبات تمر وبراعم ورد. على الملصق رمز QR أخضر داكن والباركود STOCK-4827.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/ar/#website", "url": "https://qrcode-ai-com.github.io/ar/", "name": "قارئ الباركود ورموز QR", "inLanguage": "ar", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/ar/install-barcode-scanner/#page", "url": "https://qrcode-ai-com.github.io/ar/install-barcode-scanner/", "name": "تثبيت قارئ الباركود ورمز QR بأمر واحد فقط", "description": "ثبّت قارئ الباركود ورمز QR المفتوح المصدر بأمر واحد عبر Homebrew أو Scoop أو Docker أو pip أو npm أو Cargo، ثم اختبره فورًا على صورة طرد بريدي تحمل رمزين.", "inLanguage": "ar", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/ar/#website"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "قارئ الباركود ورموز QR", "item": "https://qrcode-ai-com.github.io/ar/"}, {"@type": "ListItem", "position": 2, "name": "تثبيت قارئ الباركود ورمز QR بأمر واحد فقط", "item": "https://qrcode-ai-com.github.io/ar/install-barcode-scanner/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="reference">
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<header>
+<p class="brand"><a href="/ar/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>قارئ الباركود ورموز QR</span></a></p>
+<nav class="site" aria-label="الموقع">
+<ul>
+<li><a href="/ar/">الرئيسية</a></li>
+<li><a href="/ar/install-barcode-scanner/" aria-current="page">التثبيت</a></li>
+<li><a href="/ar/canva-barcode-scanner/">دليل Canva</a></li>
+<li><a href="/ar/scan-barcode-help/">المساعدة</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/ar/">تجربة</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="اللغة">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">اللغة: </span>العربية</summary>
+<ul>
+<li><a href="/install/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/installeer-strepieskodeleser/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/instal-scan-barcode-qr/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/pasang-barcode-scanner/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/installar-lector-codis-de-barres/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/instalace-ctecky-qr-kodu/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/installer-qr-kode-scanner/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/barcode-scanner-installieren/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/instalar-lector-codigos-barras/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/instalar-lector-qr/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/installer-lecteur-qr-code/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/installer-lecteur-code-qr/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/setja-upp-strikamerkjalesara/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/installare-lettore-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/qr-kodo-skaitytuvo-diegimas/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/qr-kod-olvaso-telepitese/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/qr-code-scanner-installeren/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/installer-strekkodeleser/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/instalacja-skanera-qr/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/instalar-leitor-codigo-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/instalar-leitor-qr-code/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/instalare-cititor-coduri-de-bare/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/instalacia-citacky-ciarovych-kodov/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/namestitev-citalca-crtnih-kod/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/instalacija-bar-kod-citaca/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/asenna-viivakoodinlukija/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/installera-qr-kod-lasare/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/cai-dat-quet-ma-qr/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/barkod-okuyucu-kurulumu/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/egkatastasi-qr-code-scanner/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/instalirane-na-barkod-chetets/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/ustanovka-skanera-qr/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/vstanovyty-qr-skaner/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/install-barcode-scanner/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/install-barcode-scanner/" hreflang="ar" lang="ar" aria-current="true">العربية</a></li>
+<li><a href="/hi/install-qr-code-scanner/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/barcode-scanner-niruvuthal/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/install-qr-code-scanner/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/install-qr-code-scanner/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/install-qr-code-scanner/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/install-qr-code-scanner/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/install-qr-code-scanner/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<nav class="contents" aria-label="في هذه الصفحة">
+<ul>
+<li><a href="#command-line">سطر الأوامر: macOS وLinux وWindows</a></li>
+<li><a href="#containers">صور الحاويات</a></li>
+<li><a href="#libraries">مكتبات لبرنامجك</a></li>
+<li><a href="#agents">وكلاء الذكاء الاصطناعي</a></li>
+<li><a href="#tools">التطبيقات والمحررات والأتمتة</a></li>
+<li><a href="#try">جرّبه قبل التثبيت</a></li>
+<li><a href="#problems">إذا فشل التثبيت</a></li>
+</ul>
+</nav>
+<div class="text">
+<h1>تثبيت قارئ الباركود ورمز QR</h1>
+<p class="lead">يُثبَّت قارئ الباركود المفتوح المصدر هذا بأمر واحد ومجانًا، وهو يقرأ رموز QR أيضًا. اختر السطر
+المناسب لحاسوبك أو لغة برمجتك أو أداتك. المحرك واحد في كل مكان، وتبقى الصور على جهازك ما لم يُذكر غير ذلك. إذا
+كان لديك رمز واحد ولا تريد تثبيت شيء، فافتح
+<a href="https://qrcode-ai.com/ar-AE/%D9%85%D8%A7%D8%B3%D8%AD-%D8%B1%D9%85%D8%B2-qr">قارئ رمز QR أونلاين</a>
+أو
+<a href="https://qrcode-ai.com/ar-AE/%D9%85%D8%A7%D8%B3%D8%AD-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%83%D9%88%D8%AF">قارئ
+الباركود أونلاين</a>.</p>
+
+<h2 id="command-line">سطر الأوامر: macOS وLinux وWindows</h2>
+<p>تثبّت هذه الحزم الأمر <code>qrscan</code>، وهو يقرأ صورة واحدة ويطبع تقرير JSON فيه نوع كل رمز ونصه.
+الصفحات المرتبطة بالإنجليزية.</p>
+<ul class="packages">
+<li><a href="https://github.com/qrcode-ai-com/homebrew-tap">Homebrew على macOS وLinux</a><code>brew install qrcode-ai-com/tap/qrscan</code></li>
+<li><a href="https://github.com/qrcode-ai-com/scoop-bucket">Scoop على Windows</a><code>scoop bucket add qrcode-ai https://github.com/qrcode-ai-com/scoop-bucket</code><br><code>scoop install qrcode-ai/qrcode-barcode-scanner</code></li>
+<li><a href="https://community.chocolatey.org/packages/qrcode-barcode-scanner">Chocolatey على Windows</a><code>choco install qrcode-barcode-scanner</code></li>
+<li><a href="https://github.com/qrcode-ai-com/nix-packages">Nix وNixOS</a><code>nix profile install github:qrcode-ai-com/nix-packages</code></li>
+<li><a href="https://aur.archlinux.org/packages/qrcode-barcode-scanner-bin">Arch Linux من AUR</a><code>yay -S qrcode-barcode-scanner-bin</code></li>
+<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/linux-packages-v0.14.1">حزم Debian وUbuntu</a><code>sudo apt install ./qrcode-barcode-scanner_0.14.1-1_amd64.deb</code></li>
+<li><a href="https://copr.fedorainfracloud.org/coprs/thibautmelen/qrcode-barcode-scanner/">Fedora من COPR</a><code>sudo dnf copr enable thibautmelen/qrcode-barcode-scanner</code><br><code>sudo dnf install qrcode-barcode-scanner</code></li>
+<li><a href="https://appimage.github.io/qrcode-barcode-scanner/">AppImage لأي توزيعة Linux حديثة</a>اجعل الملف قابلًا للتشغيل بالأمر <code>chmod +x</code> ثم شغّله</li>
+<li><a href="https://github.com/termux-user-repository/tur/tree/master/tur/qrcode-barcode-scanner">Termux على Android</a><code>pkg install tur-repo</code><br><code>pkg install qrcode-barcode-scanner</code></li>
+<li><a href="https://crates.io/crates/qrcode-barcode-scanner-cli">Cargo من الشيفرة المصدرية</a><code>cargo install qrcode-barcode-scanner-cli --locked</code></li>
+<li><a href="https://wasmer.io/qrcode-ai-com/qrcode-barcode-scanner">Wasmer كوحدة WebAssembly</a><code>wasmer run qrcode-ai-com/qrcode-barcode-scanner</code></li>
+</ul>
+<p>ملفات كل نظام وقيم التحقق منها في
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases" hreflang="en">صفحة
+الإصدارات</a> (بالإنجليزية). ويعرض
+<a href="https://repology.org/project/qrcode-barcode-scanner/versions" hreflang="en">Repology</a>
+(بالإنجليزية) الإصدار المتوفر حاليًا في بعض هذه المستودعات. ويشرح دليلان بالعربية الخيارات:
+<a href="https://qrcode-ai.com/ar-AE/%D9%85%D8%A7%D8%B3%D8%AD-%D8%B1%D9%85%D8%B2-qr/cli">قراءة رمز QR من سطر
+الأوامر</a>
+و<a href="https://qrcode-ai.com/ar-AE/%D9%85%D8%A7%D8%B3%D8%AD-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%83%D9%88%D8%AF/cli">قراءة
+الباركود من سطر الأوامر</a>.</p>
+
+<h3 id="first-scan">اختبر التثبيت بصورة</h3>
+<p>تُظهر الصورة التي تنزّلها طردًا على ملصقه رمزان. يستخدم آخر الأمر الأداة <code>jq</code> ليُبقي على نوع كل
+رمز ونصه فقط.</p>
+<pre tabindex="0" aria-label="أوامر مسح صورة الطرد ونتيجتها"><code>curl -fLO https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/ar/parcel.jpg
+qrscan --budget-ms 0 parcel.jpg | jq -ac '.detections[] | [.symbology, .content.text]'
+
+<span class="output">["qr_code","https://qrcode-ai.com/ar-AE"]
+["code128","STOCK-4827"]</span></code></pre>
+<figure class="sample">
+<img src="/assets/ar/parcel.webp" width="960" height="640" alt="طرد وردي من الأعلى، حوله حبات تمر وبراعم ورد. على الملصق رمز QR أخضر داكن والباركود STOCK-4827." loading="lazy">
+<figcaption>
+<p>الصورة التي ينزّلها الأمر الأول.</p>
+</figcaption>
+</figure>
+
+<h2 id="containers">صور الحاويات</h2>
+<p>تشغّل صورة الحاوية الأمر <code>qrscan</code> على Linux بمعالجات AMD64 وARM64 من دون تثبيت أي شيء آخر. تقدّم
+السجلات الثلاثة الصورة نفسها، فاختر السجل الذي تستخدمه خوادمك. صفحاتها بالإنجليزية.</p>
+<ul class="packages">
+<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner">GitHub Container Registry</a><code>docker pull ghcr.io/qrcode-ai-com/qrcode-barcode-scanner:0.14.1</code></li>
+<li><a href="https://gallery.ecr.aws/w6p7l2o2/qrcode-barcode-scanner">Amazon ECR Public</a><code>docker pull public.ecr.aws/w6p7l2o2/qrcode-barcode-scanner:0.14.1</code></li>
+<li><a href="https://gitlab.com/qrcode-ai-com/qrcode-barcode-scanner/container_registry">GitLab Container Registry</a><code>docker pull registry.gitlab.com/qrcode-ai-com/qrcode-barcode-scanner:0.14.1</code></li>
+</ul>
+<p>إذا أردت خدمة تستقبل الصور عبر <bdi>HTTP</bdi>، فاستخدم
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http" hreflang="en">صورة
+HTTP</a> (الصفحة بالإنجليزية). ويوضح
+<a href="https://qrcode-ai.com/ar-AE/%D9%85%D8%A7%D8%B3%D8%AD-%D8%B1%D9%85%D8%B2-qr/docker">دليل Docker
+بالعربية</a> كيف تربط مجلدًا وتقرأ التقرير.</p>
+
+<h2 id="libraries">مكتبات لبرنامجك</h2>
+<p>تحتوي كل مكتبة على المحرك أو تستدعيه على الجهاز نفسه، فيقرأ تطبيقك الصور من دون الاتصال بأي خادم. صفحات
+الحزم بالإنجليزية.</p>
+<ul class="packages">
+<li><a href="https://pypi.org/project/qrcode-barcode-scanner/">Python</a><code>pip install qrcode-barcode-scanner</code></li>
+<li><a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner">Node.js</a><code>npm install @qrcode-ai-com/qrcode-barcode-scanner</code></li>
+<li><a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner-wasm">JavaScript في المتصفح</a><code>npm install @qrcode-ai-com/qrcode-barcode-scanner-wasm</code></li>
+<li><a href="https://jsr.io/@qrcode-ai-com/qrcode-barcode-scanner">Deno من JSR</a><code>deno add jsr:@qrcode-ai-com/qrcode-barcode-scanner</code></li>
+<li><a href="https://crates.io/crates/qrcode-barcode-scanner">Rust</a><code>cargo add qrcode-barcode-scanner</code></li>
+<li><a href="https://pub.dev/packages/qr_barcode_scanner">Flutter</a><code>flutter pub add qr_barcode_scanner</code></li>
+<li><a href="https://swiftpackageindex.com/qrcode-ai-com/qrcode-barcode-scanner-swift">Swift لنظامي iOS وmacOS</a><code>https://github.com/qrcode-ai-com/qrcode-barcode-scanner-swift</code></li>
+<li><a href="https://jitpack.io/#qrcode-ai-com/qrcode-barcode-scanner">Kotlin لنظام Android من JitPack</a><code>com.github.qrcode-ai-com:qrcode-barcode-scanner:0.14.1</code></li>
+<li><a href="https://www.nuget.org/packages/QRCodeAI.QRCodeBarcodeScanner"><bdi>C#</bdi> و<bdi>.NET</bdi></a><code>dotnet add package QRCodeAI.QRCodeBarcodeScanner</code></li>
+<li><a href="https://pkg.go.dev/github.com/qrcode-ai-com/qrcode-barcode-scanner-go">Go</a><code>go get github.com/qrcode-ai-com/qrcode-barcode-scanner-go@latest</code></li>
+<li><a href="https://packagist.org/packages/qrcode-ai-com/qrcode-barcode-scanner">PHP</a><code>composer require qrcode-ai-com/qrcode-barcode-scanner</code></li>
+</ul>
+<p>تستدعي حزمتا Go وPHP الأمر <code>qrscan</code>، لذلك ثبّته أولًا. ويمكن لصفحة ويب أن تحمّل حزمة المتصفح من
+دون خطوة بناء من
+<a href="https://www.jsdelivr.com/package/npm/@qrcode-ai-com/qrcode-barcode-scanner-wasm" hreflang="en">jsDelivr</a>
+أو <a href="https://app.unpkg.com/@qrcode-ai-com/qrcode-barcode-scanner-wasm@0.14.1" hreflang="en">UNPKG</a>
+(بالإنجليزية).</p>
+
+<h2 id="agents">وكلاء الذكاء الاصطناعي</h2>
+<p>بوجود خادم MCP أو مهارة، يقرأ مساعد الذكاء الاصطناعي رموز صورة محفوظة على حاسوبك. الصفحات المرتبطة
+بالإنجليزية.</p>
+<ul class="packages">
+<li><a href="https://registry.modelcontextprotocol.io/?q=qrcode-barcode-scanner">خادم MCP</a><code>npx -y @qrcode-ai-com/qrcode-barcode-scanner-mcp</code></li>
+<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin">مهارة لأي وكيل برمجة</a><code>npx skills add qrcode-ai-com/qrcode-barcode-scanner-plugin --skill qrcode-barcode-scanner</code></li>
+<li><a href="https://tessl.io/registry/qrcode-ai-com/qrcode-barcode-scanner">مهارة من Tessl</a><code>tessl install qrcode-ai-com/qrcode-barcode-scanner</code></li>
+<li><a href="https://geminicli.com/extensions/?name=qrcode-ai-comqrcode-barcode-scanner-plugin">إضافة Gemini CLI</a><code>gemini extensions install https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin</code></li>
+</ul>
+
+<h2 id="tools">التطبيقات والمحررات والأتمتة</h2>
+<p>تُثبَّت هذه النسخ من متجر كل أداة. تعرّف <a href="/ar/#integrations">الصفحة الرئيسية</a> بكل نسخة وتذكر ما
+لا يزال منها قيد المراجعة.</p>
+<ul>
+<li>المتصفح: <a href="https://addons.mozilla.org/ar/firefox/addon/qr-code-barcode-scanner/">إضافة Firefox</a>
+(صفحة المتجر بالإنجليزية)</li>
+<li>موقع ويب: <a href="https://ar.wordpress.org/plugins/qr-code-ai-qr-barcode-scanner/">إضافة WordPress</a>
+(الوصف بالإنجليزية) و<a href="https://extensions.joomla.org/extension/qr-code-barcode-scanner/">وحدة
+Joomla</a></li>
+<li>محرر أو دفتر ملاحظات برمجي، بالإنجليزية:
+<a href="https://marketplace.visualstudio.com/items?itemName=qrcode-ai-com.qrcode-barcode-scanner" hreflang="en">VS
+Code</a>، <a href="https://open-vsx.org/extension/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Open
+VSX</a>، <a href="https://community.obsidian.md/plugins/qrcode-barcode-scanner" hreflang="en">Obsidian</a>،
+<a href="https://pypi.org/project/jupyterlab-qrcode-barcode-scanner/" hreflang="en">JupyterLab</a>،
+<a href="https://napari-hub.org/plugins/napari-qrcode-barcode-scanner.html" hreflang="en">napari</a></li>
+<li>الأتمتة، بالإنجليزية:
+<a href="https://github.com/marketplace/actions/qr-code-barcode-scanner" hreflang="en">GitHub Action</a>،
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner" hreflang="en">n8n</a>،
+<a href="https://flows.nodered.org/node/@qrcode-ai-com/node-red-qrcode-barcode-scanner" hreflang="en">Node-RED</a>،
+<a href="https://apify.com/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Apify</a>،
+<a href="https://marketplace.dify.ai/plugin/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Dify</a></li>
+<li>صور الذكاء الاصطناعي، بالإنجليزية:
+<a href="https://registry.comfy.org/nodes/qrcode-barcode-scanner-nodes" hreflang="en">عُقد ComfyUI</a></li>
+</ul>
+
+<h2 id="try">جرّبه قبل التثبيت</h2>
+<ul>
+<li>في متصفحك: <a href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/ar/">النسخة التجريبية من المحرك</a> وشيفرتها المفتوحة في
+<a href="https://stackblitz.com/github/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/demos-v0.14.1-r2/examples/web-vite" hreflang="en">StackBlitz</a>
+(بالإنجليزية)</li>
+<li>في دفتر ملاحظات برمجي:
+<a href="https://colab.research.google.com/github/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/examples/notebooks/scan-images.ipynb" hreflang="en">Google
+Colab</a> أو
+<a href="https://www.kaggle.com/code/qrcodeai/qr-code-barcode-scanner-demo" hreflang="en">Kaggle</a> أو
+<a href="https://mybinder.org/v2/gh/qrcode-ai-com/qrcode-barcode-scanner-rust/demos-v0.14.1-r2?urlpath=doc/tree/examples/notebooks/scan-images.ipynb" hreflang="en">Binder</a>
+(بالإنجليزية)</li>
+<li>على صفحة جاهزة:
+<a href="https://huggingface.co/spaces/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Hugging Face</a> أو
+<a href="https://qrcode-barcode-scanner.streamlit.app" hreflang="en">Streamlit</a> (بالإنجليزية)</li>
+</ul>
+<p>لتحصل على رمز للاختبار،
+<a href="https://qrcode-ai.com/ar-AE/%D8%A7%D9%86%D8%B4%D8%A7%D8%A1-%D8%A8%D8%A7%D8%B1%D9%83%D9%88%D8%AF">أنشئ
+رمز QR</a> أو
+<a href="https://qrcode-ai.com/ar-AE/%D9%85%D9%88%D9%84%D8%AF-%D8%A8%D8%A7%D8%B1%D9%83%D9%88%D8%AF-%D9%84%D9%84%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA">أنشئ
+باركود</a>، واحتفظ بالنص الذي كتبته ثم قارنه بنتيجة المسح. وللرموز المطبوعة، يتوفر تطبيق مجاني
+<a href="https://qrcode-ai.com/ar-AE/%D9%85%D8%A7%D8%B3%D8%AD-%D8%B1%D9%85%D8%B2-qr/app">لرموز QR</a> وآخر
+<a href="https://qrcode-ai.com/ar-AE/%D9%85%D8%A7%D8%B3%D8%AD-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%83%D9%88%D8%AF/app">للباركود</a>
+على iPhone وAndroid. وتعرض أدلة أخرى استخدام القارئ في أدواتك،
+<a href="https://qrcode-ai.com/ar-AE/%D9%85%D8%A7%D8%B3%D8%AD-%D8%B1%D9%85%D8%B2-qr/integrations">لرموز QR</a>
+و<a href="https://qrcode-ai.com/ar-AE/%D9%85%D8%A7%D8%B3%D8%AD-%D8%A7%D9%84%D8%A8%D8%A7%D8%B1%D9%83%D9%88%D8%AF/integrations">للباركود</a>.</p>
+
+<h2 id="problems">إذا فشل التثبيت</h2>
+<ul>
+<li><strong>الأمر غير موجود:</strong> افتح نافذة طرفية جديدة لتُقرأ قيمة PATH من جديد.</li>
+<li><strong>يمنع macOS الملف الذي نزّلته:</strong> قارن قيمة <span class="whole">SHA-256</span> بالقيمة
+المذكورة في صفحة الإصدارات، ثم شغّل <code>xattr -d com.apple.quarantine qrscan</code> في مجلد الملف. لا حاجة
+إلى هذه الخطوة مع Homebrew.</li>
+<li><strong>لا يجد Termux الحزمة:</strong> شغّل <code>pkg install tur-repo</code> أولًا.</li>
+<li><strong>لا يجد Go أو PHP الأمر <code>qrscan</code>:</strong> ثبّت إحدى <a href="#command-line">حزم سطر
+الأوامر</a>.</li>
+<li><strong>لا يُعثر على أي رمز:</strong> جرّب صورة الطرد أعلاه، ثم اقرأ
+<a href="/ar/scan-barcode-help/#scan-tips">نصائح المسح</a>.</li>
+</ul>
+<p>لأي أمر آخر، <a href="/ar/scan-barcode-help/#issues">اطرح سؤالًا أو أبلغ عن مشكلة</a>.</p>
+</div>
+</main>
+<footer>
+<p>قارئ الباركود ورموز QR مشروع مفتوح المصدر. الشيفرة المصدرية متاحة في <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.ar.md">مستودع GitHub</a>، وهذا الموقع مبني من المجلد <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>النصوص القانونية متاحة بالإنجليزية فقط: <a href="/terms/" hreflang="en">التراخيص</a> · <a href="/privacy/" hreflang="en">الخصوصية</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/ar-AE">qrcode-ai.com</a>. لا يستخدم هذا الموقع ملفات تعريف الارتباط، ولا يحصي الزوار، ولا يشغّل أي نص برمجي.</p>
+</footer>
+</body>
+</html>

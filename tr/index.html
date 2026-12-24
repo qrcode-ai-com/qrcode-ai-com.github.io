@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Barkod okuyucu ve QR kod okuyucu, açık kaynak · QR Code AI</title>
+<meta name="description" content="Fotoğraf, ekran görüntüsü ya da etiketteki kodları okuyan ücretsiz barkod okuyucu ve QR kod okuyucu. Tarayıcınızda, editörünüzde, uygulamanızda çalışır.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/tr/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/">
+<link rel="alternate" hreflang="es-MX" href="https://qrcode-ai-com.github.io/es-mx/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/">
+<link rel="alternate" hreflang="fr-CA" href="https://qrcode-ai-com.github.io/fr-ca/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/">
+<link rel="alternate" hreflang="zh-HK" href="https://qrcode-ai-com.github.io/zh-hk/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Barkod okuyucu ve QR kod okuyucu, açık kaynak">
+<meta property="og:description" content="Fotoğraf, ekran görüntüsü ya da etiketteki kodları okuyan ücretsiz barkod okuyucu ve QR kod okuyucu. Tarayıcınızda, editörünüzde, uygulamanızda çalışır.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/tr/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/card-tr.jpg">
+<meta property="og:image:alt" content="Turuncu bir kolinin üstten görünümü, çevresinde mandalinalar ve bademler var. Etiketinde lacivert bir QR kod ve STOCK-4827 barkodu görünüyor.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Barkod okuyucu ve QR kod okuyucu, açık kaynak">
+<meta name="twitter:description" content="Fotoğraf, ekran görüntüsü ya da etiketteki kodları okuyan ücretsiz barkod okuyucu ve QR kod okuyucu. Tarayıcınızda, editörünüzde, uygulamanızda çalışır.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/card-tr.jpg">
+<meta name="twitter:image:alt" content="Turuncu bir kolinin üstten görünümü, çevresinde mandalinalar ve bademler var. Etiketinde lacivert bir QR kod ve STOCK-4827 barkodu görünüyor.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/tr/#website", "url": "https://qrcode-ai-com.github.io/tr/", "name": "QR Kod ve Barkod Okuyucu", "inLanguage": "tr", "publisher": {"@id": "https://qrcode-ai.com/#organization"}, "description": "Fotoğraf, ekran görüntüsü ya da etiketteki kodları okuyan ücretsiz barkod okuyucu ve QR kod okuyucu. Tarayıcınızda, editörünüzde, uygulamanızda çalışır."}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/tr/#page", "url": "https://qrcode-ai-com.github.io/tr/", "name": "Barkod okuyucu ve QR kod okuyucu, açık kaynak", "description": "Fotoğraf, ekran görüntüsü ya da etiketteki kodları okuyan ücretsiz barkod okuyucu ve QR kod okuyucu. Tarayıcınızda, editörünüzde, uygulamanızda çalışır.", "inLanguage": "tr", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/tr/#website"}, "about": {"@id": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust#code"}}, {"@type": "SoftwareSourceCode", "@id": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust#code", "name": "QR Code & Barcode Scanner", "description": "Fotoğraf, ekran görüntüsü ya da etiketteki kodları okuyan ücretsiz barkod okuyucu ve QR kod okuyucu. Tarayıcınızda, editörünüzde, uygulamanızda çalışır.", "codeRepository": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust", "programmingLanguage": "Rust", "license": "https://qrcode-ai-com.github.io/terms/", "image": "https://qrcode-ai-com.github.io/assets/card-tr.jpg", "author": {"@id": "https://qrcode-ai.com/#organization"}}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="home">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header>
+<p class="brand"><a href="/tr/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR Kod ve Barkod Okuyucu</span></a></p>
+<nav class="site" aria-label="Site">
+<ul>
+<li><a href="/tr/" aria-current="page">Ana sayfa</a></li>
+<li><a href="/tr/barkod-okuyucu-kurulumu/">Kurulum</a></li>
+<li><a href="/tr/canva-qr-kod-okutma/">Canva kılavuzu</a></li>
+<li><a href="/tr/qr-kod-okutma-yardim/">Yardım</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/tr/">Demo</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Dil">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Dil: </span>Türkçe</summary>
+<ul>
+<li><a href="/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></li>
+<li><a href="/el/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<section class="hero leaf" aria-labelledby="title">
+<div>
+<h1 id="title">Ücretsiz, açık kaynaklı barkod okuyucu ve QR kod okuyucu</h1>
+<p class="lead">Bu barkod okuyucu ve QR kod okuyucu; fotoğraf, ekran görüntüsü ya da etiketteki her kodun
+biçimini ve tam metnini gösterir. Ücretsizdir; tarayıcınızda da kendi uygulamanızda da çalışır.</p>
+<p class="actions"><a class="action" href="/tr/barkod-okuyucu-kurulumu/">Okuyucuyu kurun</a>
+<a class="action second" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/tr/">Demoyu deneyin</a></p>
+<p class="note">Hesap gerekmez. Okuma motoru çevrimdışı çalışır; demoda seçtiğiniz görsel de cihazınızda
+kalır.</p>
+</div>
+<figure class="sample">
+<img src="/assets/tr/market.webp" width="1080" height="720" alt="Yukarıdan görülen kırmızı bir pazar tezgâhı. Domates, yeşil biber, zeytin, salatalık, biberiye ve taze peynirin arasında beş kod var: domates etiketinde bir barkod, “Bugün çoban salata” yazan etikette bir QR kod, turkuaz biberiye kartında bir Data Matrix, fişte ikinci bir barkod ve bir Aztec kodu." fetchpriority="high">
+<figcaption>
+<p>0.14.1 sürümü bu fotoğrafta beş kod okuyor:</p>
+<dl>
+<dt>QR kod</dt><dd><code>https://qrcode-ai.com/tr-TR</code></dd>
+<dt><span class="whole">EAN-13</span></dt><dd><code>2400612002405</code></dd>
+<dt>Data Matrix</dt><dd><code>KASA-07</code></dd>
+<dt>Code 128</dt><dd><code>48120612</code></dd>
+<dt>Aztec</dt><dd><code>TRY 520,00</code></dd>
+</dl>
+</figcaption>
+</figure>
+</section>
+
+<section aria-labelledby="formats">
+<h2 id="formats">Hangi QR kodları ve barkodları okur?</h2>
+<p>Tek taramada, farklı biçimlerde birden çok kod okunabilir. Hasarlı ya da eğik bir kodun ne kadar kolay
+okunduğu biçimine göre değişir.</p>
+<ul class="formats">
+<li>
+<img src="/assets/tr/qr.webp" width="480" height="320" alt="Bir avlunun pembe duvarında, sardunyaların yanında çerçeveli bir konser afişi ve bilet için büyük bir QR kod." loading="lazy">
+<h3>QR kodlar</h3>
+<p>QR Code (karekod), Micro QR Code, rMQR Code</p>
+<p class="read">Bu fotoğrafta: QR kod, <code>https://qrcode-ai.com/tr-TR</code></p>
+</li>
+<li>
+<img src="/assets/tr/matrix.webp" width="480" height="320" alt="Kırmızı tezgâhta “Biberiye, 20 ₺ demeti” yazan turkuaz bir kart; üzerinde bir Data Matrix kodu var." loading="lazy">
+<h3>Matris ve yığın kodlar</h3>
+<p>Data Matrix, Aztec, PDF417, MaxiCode</p>
+<p class="read">Bu fotoğrafta: Data Matrix, <code>KASA-07</code></p>
+</li>
+<li>
+<img src="/assets/tr/product.webp" width="480" height="320" alt="“Domates, 60 ₺ kilosu” yazan açık mavi bir etiket; üzerinde bir barkod, çevresinde domatesler var." loading="lazy">
+<h3>Ürün barkodları</h3>
+<p><span class="whole">EAN-13</span>, <span class="whole">EAN-8</span>, <span class="whole">UPC-A</span>, <span class="whole">UPC-E</span></p>
+<p class="read">Bu fotoğrafta: <span class="whole">EAN-13</span>, <code>2400612002405</code></p>
+</li>
+<li>
+<img src="/assets/tr/label.webp" width="720" height="480" alt="Turuncu koli ve gönderi etiketi; etikette lacivert bir QR kod ve geniş bir barkod var." loading="lazy">
+<h3>Diğer barkodlar</h3>
+<p>Code 128, Code 39, Code 93, Codabar, ITF, Telepen, GS1 DataBar, DataBar Limited, DataBar Expanded</p>
+<p class="read">Bu fotoğrafta: Code 128, <code>STOCK-4827</code></p>
+</li>
+</ul>
+</section>
+
+<section class="tint" aria-labelledby="integrations">
+<h2 id="integrations">Okuyucuyu kullandığınız araçlara ekleyin</h2>
+<p>Bu araçların hepsi aynı okuma motorunu kullanır. <a href="/privacy/" hreflang="en">Gizlilik</a> sayfası
+(İngilizce), her birinin neyi okuduğunu, sakladığını ve gönderdiğini açıklar.</p>
+
+<h3 id="browser">Tarayıcıda ve web sitenizde</h3>
+<div class="split pair">
+<ul class="cards">
+<li class="card">
+<img src="/assets/tr/extension.webp" width="1080" height="675" alt="Konser afişinin yanında açılan eklenti penceresi: Afişteki QR kodun web adresi ve metni kopyalama düğmesi görünüyor." loading="lazy">
+<h4>Tarayıcı eklentisi</h4>
+<p>Bir görsele sağ tıklayıp “Bu görseli tara” seçeneğini seçin. Bağlantıyı açmadan önce her kodun metnini
+görürsünüz. Eklenti Firefox için yayında; Chrome ve Edge sürümleri henüz mağazalarında yok.</p>
+<p class="links"><a href="https://addons.mozilla.org/tr/firefox/addon/qr-code-barcode-scanner/">Firefox’a
+ekleyin</a></p>
+</li>
+</ul>
+<ul class="rows">
+<li>
+<h4>WordPress eklentisi</h4>
+<p>Blok ya da kısa kodla okuyucuyu bir sayfaya ekleyin. Ziyaretçileriniz görsel seçebilir veya fotoğraf
+çekebilir.</p>
+<p class="links"><a href="https://tr.wordpress.org/plugins/qr-code-ai-qr-barcode-scanner/">WordPress.org</a>
+<span>açıklaması İngilizce</span></p>
+</li>
+<li>
+<h4>Joomla modülü</h4>
+<p>Aynı okuyucu, Joomla şablonunuzdaki bir modül konumunda.</p>
+<p class="links"><a href="https://extensions.joomla.org/extension/qr-code-barcode-scanner/">Joomla Extensions Directory</a></p>
+</li>
+</ul>
+</div>
+
+<h3 id="design">Tasarım aracında, baskıdan önce</h3>
+<div class="split pair">
+<ul class="cards">
+<li class="card">
+<img src="/assets/tr/parcel.webp" width="960" height="640" alt="Turuncu bir kolinin üstten görünümü, çevresinde mandalinalar ve bademler var. Etiketinde lacivert bir QR kod ve STOCK-4827 barkodu görünüyor." loading="lazy">
+<h4>Canva için QR Barcode Scanner</h4>
+<p>Tasarımınızdaki etiket görselini seçin ve kodlarını olması gereken değerle karşılaştırın.</p>
+<p class="links"><span class="soon">Canva incelemesinde</span> <a href="/tr/canva-qr-kod-okutma/">Adım adım
+kılavuz</a></p>
+</li>
+</ul>
+<ul class="rows">
+<li>
+<h4>Adobe Express eklentisi</h4>
+<p>Tasarımınızın bir sayfasındaki ya da ilk 20 sayfasındaki kodları okuyun.</p>
+<p class="links"><span class="soon">Adobe incelemesinde</span>
+<a href="/tr/qr-kod-okutma-yardim/#adobe-express">Nasıl kullanılır?</a></p>
+</li>
+<li>
+<h4>Photoshop eklentisi</h4>
+<p>Belgedeki tüm kodları ya da yalnızca seçtiğiniz alandakileri kontrol edin.</p>
+<p class="links"><span class="soon">Geliştiriliyor</span> <a href="/tr/qr-kod-okutma-yardim/#photoshop">Nasıl
+kullanılır?</a></p>
+</li>
+</ul>
+</div>
+
+<h3 id="editors">Kod editöründe veya not defterinde</h3>
+<ul class="rows">
+<li>
+<h4>VS Code eklentisi</h4>
+<p>Projedeki bir görsele sağ tıklayın, kodlarını okuyun ve metnini kopyalayın.</p>
+<p class="links"><span>İngilizce:</span>
+<a href="https://marketplace.visualstudio.com/items?itemName=qrcode-ai-com.qrcode-barcode-scanner" hreflang="en">Visual
+Studio Marketplace</a>
+<a href="https://open-vsx.org/extension/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Open VSX</a></p>
+</li>
+<li>
+<h4>Obsidian eklentisi</h4>
+<p>Kasanızdaki bir görselin kodlarını okur ve metinlerini nota ekler.</p>
+<p class="links"><span>İngilizce:</span>
+<a href="https://community.obsidian.md/plugins/qrcode-barcode-scanner" hreflang="en">Obsidian
+Community</a></p>
+</li>
+<li>
+<h4>JupyterLab eklentisi</h4>
+<p>Dosya listesindeki bir görsele sağ tıklayın. Tüm işlem sekmenin içinde yapılır.</p>
+<p class="links"><span>İngilizce:</span>
+<a href="https://pypi.org/project/jupyterlab-qrcode-barcode-scanner/" hreflang="en">PyPI</a></p>
+</li>
+<li>
+<h4>napari eklentisi</h4>
+<p>Görsel katmanındaki her kodu çerçeveler ve metnini gösterir.</p>
+<p class="links"><span>İngilizce:</span>
+<a href="https://napari-hub.org/plugins/napari-qrcode-barcode-scanner.html" hreflang="en">napari hub</a></p>
+</li>
+<li>
+<h4>ComfyUI düğümleri</h4>
+<p>Üretilen görselde doğru bağlantının ya da numaranın hâlâ okunduğunu kontrol eder.</p>
+<p class="links"><span>İngilizce:</span>
+<a href="https://registry.comfy.org/nodes/qrcode-barcode-scanner-nodes" hreflang="en">Comfy Registry</a></p>
+</li>
+</ul>
+
+<h3 id="agents">Yapay zekâ ajanlarıyla</h3>
+<div class="split">
+<ul class="cards">
+<li class="card">
+<img src="/assets/tr/agents.webp" width="720" height="450" alt="QR kodlu ve barkodlu turuncu bir koli, kodlarla ilgili bir soru ve scan_image aracının verdiği iki değer." loading="lazy">
+<h4>MCP sunucusu</h4>
+<p>Yapay zekâ asistanınız, bilgisayarınızda kayıtlı bir görselin kodlarını okur.</p>
+<p class="links"><span>İngilizce:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner-mcp/v/0.4.1" hreflang="en">npm</a>
+<a href="https://registry.modelcontextprotocol.io/?q=qrcode-barcode-scanner" hreflang="en">MCP Registry</a>
+<a href="https://glama.ai/mcp/servers/qrcode-ai-com/qrcode-barcode-scanner-mcp" hreflang="en">Glama</a></p>
+</li>
+</ul>
+<ul class="rows">
+<li>
+<h4>Kodlama ajanları için beceri</h4>
+<p>Ajana, bir kodu kullanmadan önce görseli taramayı öğretir.</p>
+<p class="links"><span>İngilizce:</span>
+<a href="https://clawhub.ai/qrcode-ai-com/skills/qrcode-barcode-scanner" hreflang="en">ClawHub</a>
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin" hreflang="en">Claude Code ve Codex
+eklentisi</a></p>
+</li>
+<li>
+<h4>OpenClaw eklentisi</h4>
+<p>Bir sohbette gelen fotoğraf, ekran görüntüsü ya da fişteki kodları okur.</p>
+<p class="links"><span>İngilizce:</span>
+<a href="https://clawhub.ai/qrcode-ai-com/plugins/qrcode-barcode-scanner" hreflang="en">ClawHub’da
+OpenClaw</a></p>
+</li>
+<li>
+<h4>Dify eklentisi</h4>
+<p>Dify iş akışlarınız ve ajanlarınız için bir araç: Görseli verin, kodların metnini alın.</p>
+<p class="links"><span>İngilizce:</span>
+<a href="https://marketplace.dify.ai/plugin/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Dify
+Marketplace</a></p>
+</li>
+<li>
+<h4>Pi paketi</h4>
+<p>Pi kodlama ajanından bir görselin kodlarını okur.</p>
+<p class="links"><span>İngilizce:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/pi-qrcode-barcode-scanner" hreflang="en">npm’de Pi</a>
+<a href="https://pi.dev/packages/@qrcode-ai-com/pi-qrcode-barcode-scanner" hreflang="en">Pi galerisi</a></p>
+</li>
+</ul>
+</div>
+
+<h3 id="automation">Otomasyonlarda</h3>
+<ul class="rows">
+<li>
+<h4>Kendi sunucunuzda HTTP hizmeti</h4>
+<p>Küçük bir sunucu: Görseli gönderirsiniz, yanıt olarak JSON raporu alırsınız.</p>
+<p class="links"><span>İngilizce:</span>
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http" hreflang="en">Konteyner
+imajı</a></p>
+</li>
+<li>
+<h4>GitHub Action</h4>
+<p>Depodaki görselleri okur; beklenen metin bulunmazsa hata verir.</p>
+<p class="links"><span>İngilizce:</span>
+<a href="https://github.com/marketplace/actions/qr-code-barcode-scanner" hreflang="en">GitHub
+Marketplace</a></p>
+</li>
+<li>
+<h4>n8n düğümü</h4>
+<p>Kendi n8n sunucunuzda, iş akışındaki görsellerin kodlarını okur.</p>
+<p class="links"><span>İngilizce:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner" hreflang="en">npm’de
+n8n</a></p>
+</li>
+<li>
+<h4>Node-RED düğümü</h4>
+<p>Bir görsel dosyasını ya da baytlarını, Node-RED’in çalıştığı makinede okur.</p>
+<p class="links"><span>İngilizce:</span>
+<a href="https://flows.nodered.org/node/@qrcode-ai-com/node-red-qrcode-barcode-scanner" hreflang="en">Node-RED
+Library</a></p>
+</li>
+<li>
+<h4>Activepieces parçası</h4>
+<p>Akışlarınıza görsel okuma adımı ekler.</p>
+<p class="links"><span>İngilizce:</span>
+<a href="https://www.npmjs.com/package/@qrcode-ai-com/piece-qrcode-barcode-scanner" hreflang="en">npm’de
+Activepieces</a></p>
+</li>
+<li>
+<h4>Apify Actor</h4>
+<p>Bir dizi görsel adresini ya da dosyasını tarar ve her görsel için bir sonuç verir.</p>
+<p class="links"><span>İngilizce:</span>
+<a href="https://apify.com/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Apify Store</a></p>
+</li>
+</ul>
+
+<p class="note">Raycast, Zapier, Make ve Replicate entegrasyonları henüz mağazalarında yok.
+<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/integrations" hreflang="en">Kaynak
+kodları</a> herkese açık, açıklamaları İngilizce.</p>
+<p class="note" lang="en">Adobe, Adobe Express and Photoshop are either registered trademarks or trademarks of Adobe
+in the United States and/or other countries.</p>
+</section>
+
+<section class="brand-ground" aria-labelledby="packages">
+<h2 id="packages">Kendi kodunuzda barkod okuyucu</h2>
+<div class="code">
+<div>
+<p>Paketler okuma motorunun kendisini içerir. Uygulamanız görselleri hiçbir sunucuya bağlanmadan okur.</p>
+<p>Örnek Python ile yazıldı. <a href="https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/tr/parcel.jpg">Bu koli fotoğrafını</a> betiğin yanına kaydedin.
+Üzerinde bir QR kod ve bir Code 128 barkodu var; örnek her biri için bir satır yazdırır.</p>
+<p>Python belgeleri <a href="https://qrcode-barcode-scanner.readthedocs.io/en/latest/" hreflang="en">Read the Docs</a> üzerinde (İngilizce). İki sayfa daha
+İngilizcedir:
+<a href="https://docs.rs/qrcode-barcode-scanner/latest/qrcode_barcode_scanner/" hreflang="en">docs.rs üzerinde
+Rust</a> ve <a href="https://qrcode-ai-com.gitbook.io/qrcode-barcode-scanner" hreflang="en">her dil için ilk
+program</a>.</p>
+<p>Türkçe kısa bir kılavuz da var: <a href="https://qrcode-ai-com.gitbook.io/qrcode-barcode-scanner/languages/tr" hreflang="tr">fotoğraftaki QR kodu veya barkodu okuma</a>.</p>
+</div>
+<pre tabindex="0" aria-label="Python örneği"><code>import qrcode_barcode_scanner as qr
+
+with open("parcel.jpg", "rb") as image:
+    report = qr.scan(image.read())
+
+for code in report["detections"]:
+    print(code["symbology"], code["content"]["text"])
+
+<span class="output"># qr_code https://qrcode-ai.com/tr-TR
+# code128 STOCK-4827</span></code></pre>
+</div>
+<ul class="packages">
+<li><a href="https://pypi.org/project/qrcode-barcode-scanner/">Python</a><code>pip install qrcode-barcode-scanner</code></li>
+<li><a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner">Node.js</a><code>npm install @qrcode-ai-com/qrcode-barcode-scanner</code></li>
+<li><a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner-wasm">Tarayıcıda JavaScript</a><code>npm install @qrcode-ai-com/qrcode-barcode-scanner-wasm</code></li>
+<li><a href="https://crates.io/crates/qrcode-barcode-scanner">Rust</a><code>cargo add qrcode-barcode-scanner</code></li>
+<li><a href="https://github.com/qrcode-ai-com/homebrew-tap">macOS ve Linux’ta komut satırı</a><code>brew install qrcode-ai-com/tap/qrscan</code></li>
+<li><a href="https://community.chocolatey.org/packages/qrcode-barcode-scanner">Windows’ta komut satırı</a><code>choco install qrcode-barcode-scanner</code></li>
+</ul>
+<p>Flutter, Swift, Kotlin, .NET, Go, PHP, Docker ve Linux paketleri
+<a href="/tr/barkod-okuyucu-kurulumu/">kurulum sayfasında</a>.</p>
+</section>
+
+<section aria-labelledby="questions">
+<h2 id="questions">Sık sorulan sorular</h2>
+<dl class="questions">
+<div><dt>Görseldeki QR kod nasıl okutulur?</dt>
+<dd>Firefox’ta görsele sağ tıklayın ve “Bu görseli tara” seçeneğini seçin. Terminalde <code>qrscan
+photo.jpg</code> yazın.</dd></div>
+<div><dt>Görselim bir yere gönderiliyor mu?</dt>
+<dd>Okuma motoru hiçbir şey göndermez. Apify ya da kendi HTTP hizmetiniz gibi bazı entegrasyonlar sizin
+seçtiğiniz bir sunucuda çalışır. Hangileri olduğunu <a href="/privacy/#integrations" hreflang="en">gizlilik
+notlarında</a> (İngilizce) bulabilirsiniz.</dd></div>
+<div><dt>Okuyucu QR koddaki bağlantıyı açar mı?</dt>
+<dd>Hayır. Adresi metin olarak görürsünüz; bağlantı yalnızca siz isterseniz açılır.</dd></div>
+<div><dt>Hangi görselleri okuyabilir?</dt>
+<dd>PNG, JPEG, WebP ve GIF. Bir kod bulunamazsa <a href="/tr/qr-kod-okutma-yardim/#scan-tips">okutma
+ipuçlarına</a> bakın.</dd></div>
+<div><dt>İnternet bağlantısı gerekir mi?</dt>
+<dd>Kod okumak için gerekmez. Motor, kurduğunuz paketin içindedir ve çevrimdışı çalışır.</dd></div>
+<div><dt>Ticari bir üründe kullanabilir miyim?</dt>
+<dd>Evet, lisans bildirimlerini koruduğunuz sürece. Kaynak kodu MIT lisanslıdır; bazı bölümleri Apache-2.0
+lisansı altındadır. Ayrıntılar <a href="/terms/" hreflang="en">lisans sayfasında</a>, İngilizce.</dd></div>
+</dl>
+</section>
+
+<section class="online turquoise" aria-labelledby="online">
+<div>
+<h2 id="online">Tek bir görseliniz mi var? Çevrimiçi okutun</h2>
+<p>QR Code AI sitesi, kodu kameranızla ya da bir görselden okur; kurulum gerekmez. Denemeleriniz için kod da
+oluşturabilirsiniz.</p>
+<ul>
+<li>Kod okumak için: <a href="https://qrcode-ai.com/tr-TR/qr-kod-okuyucu">çevrimiçi QR kod okuyucu</a> veya
+<a href="https://qrcode-ai.com/tr-TR/barkod-okuyucu">çevrimiçi barkod okuyucu</a></li>
+<li>Telefonda: <a href="https://qrcode-ai.com/tr-TR/qr-kod-okuyucu/app">QR kod okuyucu uygulaması</a> ve
+<a href="https://qrcode-ai.com/tr-TR/barkod-okuyucu/app">barkod okuyucu uygulaması</a></li>
+<li>Kod hazırlamak için: <a href="https://qrcode-ai.com/tr-TR/qr-kod-olu%C5%9Fturma">QR kod oluşturun</a> veya
+<a href="https://qrcode-ai.com/tr-TR/barkod-olu%C5%9Fturma">barkod oluşturun</a></li>
+<li>Resimli kılavuzlar: <a href="https://qrcode-ai.com/tr-TR/qr-kod-okuyucu/integrations">araçlarınızda QR kod
+okuma</a> ve <a href="https://qrcode-ai.com/tr-TR/barkod-okuyucu/integrations">araçlarınızda barkod
+okuma</a></li>
+</ul>
+</div>
+<img src="/assets/museum.webp" width="960" height="640" alt="Turkuaz bir galeri duvarında, büyük mavi QR kodlu beyaz bir levha; yanında kırmızı, sarı ve mavi kıvrımlı bir heykel." loading="lazy">
+</section>
+</main>
+<footer>
+<p>QR Kod ve Barkod Okuyucu açık kaynaklıdır. Kaynak kodu <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.tr.md">GitHub deposunda</a> bulunur; bu site de <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a> klasöründen üretilir.</p>
+<p>Yasal metinler yalnızca İngilizcedir: <a href="/terms/" hreflang="en">Lisanslar</a> · <a href="/privacy/" hreflang="en">Gizlilik</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/tr-TR">qrcode-ai.com</a>. Bu sitede çerez, ziyaretçi ölçümü ve çalışan betik yoktur.</p>
+</footer>
+</body>
+</html>
