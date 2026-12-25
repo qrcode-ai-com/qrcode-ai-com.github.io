@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Jak zeskanować kod QR ze zdjęcia w telefonie · QR Code AI</title>
+<meta name="description" content="Jak zeskanować kod QR ze zdjęcia, zrzutu ekranu albo z ekranu własnego telefonu: iPhone, Android, komputer. Z testem przycinania na 16 przykładowych obrazach.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/pl/skanowanie-kodu-qr-ze-zdjecia/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/scan-qr-code-from-photo/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/skandeer-qr-kode-op-jou-eie-foon/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/cara-scan-barcode-di-hp-sendiri/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/cara-scan-qr-code-dari-gambar/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/escanejar-codi-qr-d-una-foto/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/jak-naskenovat-qr-kod-z-mobilu/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/scan-qr-kode-pa-egen-telefon/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/qr-code-aus-foto-scannen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/leer-codigo-qr-de-una-foto/">
+<link rel="alternate" hreflang="es-MX" href="https://qrcode-ai-com.github.io/es-mx/como-escanear-un-codigo-qr-de-una-foto/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/scanner-qr-code-depuis-une-photo/">
+<link rel="alternate" hreflang="fr-CA" href="https://qrcode-ai-com.github.io/fr-ca/scanner-code-qr-sur-une-photo/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/skanna-qr-koda-i-eigin-sima/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/leggere-qr-code-da-foto/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/nuskaityti-qr-koda-savo-telefone/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/qr-kod-beolvasasa-kepernyorol/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/qr-code-scannen-vanaf-foto/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/skanne-qr-kode-pa-egen-telefon/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/skanowanie-kodu-qr-ze-zdjecia/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/como-ler-qr-code-no-proprio-celular/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/ler-qr-code-no-proprio-telemovel/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/scanare-cod-qr-din-poza/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/ako-skenovat-qr-kod-z-fotky/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/kako-skenirati-qr-kodo-na-svojem-telefonu/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/kako-skenirati-qr-kod-sa-svog-telefona/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/lue-qr-koodi-omalta-naytolta/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/skanna-qr-kod-fran-bild/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/quet-ma-qr-tu-anh/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/galeriden-qr-kod-okutma/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/sarosi-qr-code-apo-fotografia/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/kak-da-skaniram-qr-kod-ot-snimka/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/otskanirovat-qr-kod-s-foto/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/vidskanuvaty-qr-kod-z-foto/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/scan-qr-code-from-photo/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/scan-qr-code-from-photo/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/scan-qr-code-from-photo/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/gallery-qr-code-scan/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/scan-qr-code-from-photo/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/scan-qr-code-from-photo/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/qr-%E7%94%BB%E5%83%8F-%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/scan-qr-code-from-photo/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/scan-qr-code-from-photo/">
+<link rel="alternate" hreflang="zh-HK" href="https://qrcode-ai-com.github.io/zh-hk/scan-qr-code-from-photo/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/scan-qr-code-from-photo/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Jak zeskanować kod QR ze zdjęcia w telefonie">
+<meta property="og:description" content="Jak zeskanować kod QR ze zdjęcia, zrzutu ekranu albo z ekranu własnego telefonu: iPhone, Android, komputer. Z testem przycinania na 16 przykładowych obrazach.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/pl/skanowanie-kodu-qr-ze-zdjecia/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/card-pl.jpg">
+<meta property="og:image:alt" content="Fioletowa paczka widziana z góry, wśród śliwek i miodu. Na etykiecie jest ciemnozielony kod QR i kod kreskowy STOCK-4827.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jak zeskanować kod QR ze zdjęcia w telefonie">
+<meta name="twitter:description" content="Jak zeskanować kod QR ze zdjęcia, zrzutu ekranu albo z ekranu własnego telefonu: iPhone, Android, komputer. Z testem przycinania na 16 przykładowych obrazach.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/card-pl.jpg">
+<meta name="twitter:image:alt" content="Fioletowa paczka widziana z góry, wśród śliwek i miodu. Na etykiecie jest ciemnozielony kod QR i kod kreskowy STOCK-4827.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/pl/#website", "url": "https://qrcode-ai-com.github.io/pl/", "name": "Skaner kodów QR i kodów kreskowych", "inLanguage": "pl", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/pl/skanowanie-kodu-qr-ze-zdjecia/#page", "url": "https://qrcode-ai-com.github.io/pl/skanowanie-kodu-qr-ze-zdjecia/", "name": "Jak zeskanować kod QR ze zdjęcia w telefonie", "description": "Jak zeskanować kod QR ze zdjęcia, zrzutu ekranu albo z ekranu własnego telefonu: iPhone, Android, komputer. Z testem przycinania na 16 przykładowych obrazach.", "inLanguage": "pl", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/pl/#website"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Skaner kodów QR i kodów kreskowych", "item": "https://qrcode-ai-com.github.io/pl/"}, {"@type": "ListItem", "position": 2, "name": "Jak zeskanować kod QR ze zdjęcia w telefonie", "item": "https://qrcode-ai-com.github.io/pl/skanowanie-kodu-qr-ze-zdjecia/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="reference">
+<a class="skip" href="#main">Przejdź do treści</a>
+<header>
+<p class="brand"><a href="/pl/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>Skaner QR i kodów kreskowych</span></a></p>
+<nav class="site" aria-label="Strona">
+<ul>
+<li><a href="/pl/">Start</a></li>
+<li><a href="/pl/instalacja-skanera-qr/">Instalacja</a></li>
+<li><a href="/pl/skanowanie-kodu-qr-canva/">Poradnik Canva</a></li>
+<li><a href="/pl/jak-zeskanowac-kod-qr/">Pomoc</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/pl/">Demo</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Język">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Język: </span>Polski</summary>
+<ul>
+<li><a href="/scan-qr-code-from-photo/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/skandeer-qr-kode-op-jou-eie-foon/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/cara-scan-barcode-di-hp-sendiri/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/cara-scan-qr-code-dari-gambar/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/escanejar-codi-qr-d-una-foto/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/jak-naskenovat-qr-kod-z-mobilu/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/scan-qr-kode-pa-egen-telefon/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/qr-code-aus-foto-scannen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/leer-codigo-qr-de-una-foto/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/como-escanear-un-codigo-qr-de-una-foto/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/scanner-qr-code-depuis-une-photo/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/scanner-code-qr-sur-une-photo/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/skanna-qr-koda-i-eigin-sima/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/leggere-qr-code-da-foto/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/nuskaityti-qr-koda-savo-telefone/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/qr-kod-beolvasasa-kepernyorol/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/qr-code-scannen-vanaf-foto/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/skanne-qr-kode-pa-egen-telefon/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/skanowanie-kodu-qr-ze-zdjecia/" hreflang="pl" lang="pl" aria-current="true">Polski</a></li>
+<li><a href="/pt-br/como-ler-qr-code-no-proprio-celular/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/ler-qr-code-no-proprio-telemovel/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/scanare-cod-qr-din-poza/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/ako-skenovat-qr-kod-z-fotky/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/kako-skenirati-qr-kodo-na-svojem-telefonu/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/kako-skenirati-qr-kod-sa-svog-telefona/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/lue-qr-koodi-omalta-naytolta/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/skanna-qr-kod-fran-bild/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/quet-ma-qr-tu-anh/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/galeriden-qr-kod-okutma/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/sarosi-qr-code-apo-fotografia/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/kak-da-skaniram-qr-kod-ot-snimka/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/otskanirovat-qr-kod-s-foto/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/vidskanuvaty-qr-kod-z-foto/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/scan-qr-code-from-photo/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/scan-qr-code-from-photo/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/scan-qr-code-from-photo/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/gallery-qr-code-scan/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/scan-qr-code-from-photo/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/scan-qr-code-from-photo/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/qr-%E7%94%BB%E5%83%8F-%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/scan-qr-code-from-photo/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/scan-qr-code-from-photo/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/scan-qr-code-from-photo/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<nav class="contents" aria-label="Na tej stronie">
+<ul>
+<li><a href="#steps">Odczytaj kod z obrazu w trzech krokach</a></li>
+<li><a href="#phone">Narzędziem, które już masz</a></li>
+<li><a href="#whole">Mały kod wystarczy, ucięty już nie</a></li>
+<li><a href="#several">Kilka kodów na jednym obrazie</a></li>
+<li><a href="#address">Sprawdź adres, zanim go otworzysz</a></li>
+<li><a href="#nothing">Skaner nie znajduje kodu</a></li>
+<li><a href="#tools">Zrób kod albo odczytuj kody we własnych narzędziach</a></li>
+</ul>
+</nav>
+<div class="text">
+<h1>Jak zeskanować kod QR ze zdjęcia lub zrzutu ekranu na tym samym telefonie</h1>
+<p class="lead">Masz kod QR na ekranie własnego telefonu, więc nie skierujesz na niego aparatu. Żeby zeskanować kod QR ze zdjęcia, nie potrzebujesz drugiego telefonu. Skaner odczyta sam obraz: zdjęcie, zrzut ekranu albo obrazek, który ktoś Ci przysłał.</p>
+
+<h2 id="steps">Odczytaj kod z obrazu w trzech krokach</h2>
+<ol>
+<li><strong>Cały kod musi być widoczny.</strong> Zapisz zdjęcie albo zrób zrzut ekranu, na którym widać wszystkie cztery boki kodu. Nie musisz niczego powiększać ani przycinać.</li>
+<li><strong>Otwórz obraz w skanerze.</strong> Wybierz go w <a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-qr">skanerze kodów QR online</a>, na telefonie albo na komputerze. Obraz odczytuje Twoja przeglądarka i nigdzie go nie wysyła.</li>
+<li><strong>Przeczytaj adres strony, potem zdecyduj.</strong> Skaner pokazuje, co jest w kodzie. Od Ciebie zależy, czy to otworzysz.</li>
+</ol>
+<p>Często dostajesz kody od innych? <a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-qr/app">Aplikacja na iPhone’a i Androida</a> odczytuje obrazy zapisane w telefonie, bez połączenia z internetem.</p>
+
+<h2 id="phone">Narzędziem, które już masz</h2>
+<h3>Na iPhonie</h3>
+<p>Otwórz obraz w aplikacji Zdjęcia, a potem dotknij kodu i przytrzymaj go. Pojawi się menu, w którym otworzysz link albo dołączysz do sieci Wi-Fi. Jeśli menu się nie pojawia, użyj skanera z kroku drugiego.</p>
+<h3>Na Androidzie</h3>
+<p>Niektóre telefony mają funkcję „Zaznacz, aby wyszukać”. Wyświetl kod na ekranie, przytrzymaj przycisk ekranu głównego albo pasek na dole, a potem zakreśl kod palcem. Działa to też w e-mailu, w pliku PDF i w filmie. Na stronie Androida przeczytasz, <a href="https://www.android.com/intl/pl_pl/articles/how-to-use-circle-to-search/">jak włączyć funkcję „Zaznacz, aby wyszukać”</a>.</p>
+<h3>Na komputerze</h3>
+<p>Skopiuj obraz albo zrzut ekranu, otwórz <a href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/pl/">demo naszego skanera</a> i wklej go skrótem Ctrl+V, a na Macu Command+V. W systemie Windows 11 także narzędzie Wycinanie <a href="https://www.microsoft.com/en-us/windows/learning-center/your-guide-snipping-tool">znajduje kod QR na zrzucie ekranu</a> (po angielsku).</p>
+
+<h2 id="whole">Mały kod wystarczy, ucięty już nie</h2>
+<figure class="sample">
+<img src="/assets/pl/cut.webp" width="1200" height="480" alt="Ten sam plakat koncertu dwa razy: zbliżenie z uciętym bokiem kodu QR, a potem cały plakat z zaznaczonym małym kodem." loading="lazy">
+<figcaption><p>Ten sam plakat, dwa razy. Na zbliżeniu brakuje jednego boku kodu i nasz skaner nic nie znajduje. Na całym obrazie kod jest mały, a nasz skaner go odczytuje.</p></figcaption>
+</figure>
+<p>Wzięliśmy 16 naszych przykładowych obrazów z kodami QR, za każdym razem zmienialiśmy jedną rzecz i skanowaliśmy je ponownie. Tyle z nich nasz skaner nadal odczytuje:</p>
+<ul>
+<li><strong>Obraz zmniejszony tak, że kod ma 50 pikseli szerokości:</strong> 15 z 16</li>
+<li><strong>Obraz przycięty równo z krawędziami kodu:</strong> 16 z 16</li>
+<li><strong>Kod bez jednej dziesiątej z jednego boku:</strong> 0 z 16</li>
+<li><strong>Obraz do góry nogami:</strong> 16 z 16</li>
+<li><strong>Obraz o szerokości 800 pikseli, zapisany w niskiej jakości:</strong> 16 z 16</li>
+</ul>
+<p>Przycięcie tuż przy kodzie nic więc nie daje, a możesz przez nie stracić kod. Jeśli brakuje boku, poproś o cały obraz. To wyniki naszego skanera w wersji 0.14.2, bez limitu czasu: narzędzie w Twoim telefonie może dać inne. <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/assets/scan-from-photo/trials.json">Obrazy i ich wyniki</a> są dostępne dla każdego (po angielsku).</p>
+
+<h2 id="several">Kilka kodów na jednym obrazie</h2>
+<figure class="sample">
+<img src="/assets/pl/market.webp" width="1080" height="720" alt="Miętowy stół na targu widziany z góry. Wśród białych szparagów, czereśni, kalarabki, koperku, rzodkiewek i chleba żytniego jest pięć kodów: kod kreskowy na etykiecie czereśni, kod QR na karteczce „Dziś szparagi”, Data Matrix na zielonej karcie koperku oraz drugi kod kreskowy i kod Aztec na paragonie." loading="lazy">
+<figcaption><p>Nasz skaner odczytuje z tego obrazu pięć kodów: kod QR, dwa kody kreskowe, Data Matrix i kod Aztec.</p></figcaption>
+</figure>
+<p>Na paczce, paragonie albo etykiecie na półce mogą być i kod QR, i kod kreskowy. Skaner wypisuje każdy kod z jego dokładnym tekstem. Potrzebujesz numeru produktu? <a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-kreskowych">Zeskanuj kod kreskowy online</a> albo użyj <a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-kreskowych/app">aplikacji, która czyta kody kreskowe</a>.</p>
+
+<h2 id="address">Sprawdź adres, zanim go otworzysz</h2>
+<p>Znajdź nazwę strony: stoi między <code>https://</code> a następnym ukośnikiem. W adresie <code>https://qrcode-ai.com/qr-code-scanner</code> strona to <code>qrcode-ai.com</code>.</p>
+<ul>
+<li><strong>Nie znasz tej strony.</strong> Nie otwieraj linku, zwłaszcza jeśli obraz przysłał ktoś nieznajomy.</li>
+<li><strong>Adres jest bardzo krótki.</strong> Taki adres często prowadzi na inną stronę. Zapytaj nadawcę, na jaką.</li>
+<li><strong>To kod do sieci Wi-Fi.</strong> Zawiera nazwę sieci i hasło zapisane zwykłym tekstem. Pokazuj ten obraz tylko swoim gościom.</li>
+</ul>
+
+<h2 id="nothing">Skaner nie znajduje kodu</h2>
+<ul>
+<li><strong>Brakuje boku albo rogu.</strong> Zrób zrzut jeszcze raz, z całym kodem na ekranie.</li>
+<li><strong>Obraz jest rozmazany.</strong> Poproś o oryginalne zdjęcie albo zrób ostrzejsze.</li>
+<li><strong>Coś zasłania kod.</strong> Skaner nie odczyta kodu, gdy przycisk, naklejka albo palec zasłania jeden z trzech dużych kwadratów. Zrób obraz jeszcze raz, już bez tego.</li>
+</ul>
+<p>Dalej nic? Zobacz <a href="/pl/kod-qr-nie-dziala/">osiem przyczyn i co zmienić</a>, z obrazami.</p>
+
+<h2 id="tools">Zrób kod albo odczytuj kody we własnych narzędziach</h2>
+<ul>
+<li>Zrób kod, który otwiera Twoją stronę: <a href="https://qrcode-ai.com/pl-PL/generator-kod%C3%B3w-qr">generator kodów QR</a></li>
+<li>Zrób kod na produkt albo na półkę: <a href="https://qrcode-ai.com/pl-PL/generator-kod%C3%B3w-kreskowych">generator kodów kreskowych</a></li>
+<li>Odczytuj kody w narzędziach, których używasz: <a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-qr/integrations">przewodniki po kodach QR</a> i <a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-kreskowych/integrations">przewodniki po kodach kreskowych</a></li>
+<li>Odczytuj pliki graficzne ze skryptu: <a href="/pl/instalacja-skanera-qr/">zainstaluj skaner</a></li>
+</ul>
+<p>Te strony należą do <a href="https://qrcode-ai.com/pl-PL">QR Code AI</a>. <a href="/pl/jak-zeskanowac-kod-qr/">Strona pomocy</a> wymienia formaty obrazów i wyjaśnia komunikaty o błędach.</p>
+</div>
+</main>
+<footer>
+<p>Skaner kodów QR i kodów kreskowych to projekt open source. Kod źródłowy znajdziesz w <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.pl.md">repozytorium na GitHubie</a>, a ta strona powstaje z folderu <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>Teksty prawne są dostępne tylko po angielsku: <a href="/terms/" hreflang="en">Licencje</a> · <a href="/privacy/" hreflang="en">Prywatność</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/pl-PL">qrcode-ai.com</a>. Ta strona nie używa plików cookie, nie mierzy ruchu i nie uruchamia żadnych skryptów.</p>
+</footer>
+</body>
+</html>
