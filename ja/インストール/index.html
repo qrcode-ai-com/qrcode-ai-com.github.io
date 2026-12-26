@@ -157,8 +157,11 @@
 <li><a href="https://community.chocolatey.org/packages/qrcode-barcode-scanner">Chocolatey（Windows）</a><code>choco install qrcode-barcode-scanner</code></li>
 <li><a href="https://github.com/qrcode-ai-com/nix-packages">NixとNixOS</a><code>nix profile install github:qrcode-ai-com/nix-packages</code></li>
 <li><a href="https://aur.archlinux.org/packages/qrcode-barcode-scanner-bin">Arch Linux（AUR）</a><code>yay -S qrcode-barcode-scanner-bin</code></li>
-<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/linux-packages-v0.14.2">Debian・Ubuntu用パッケージ</a><code>sudo apt install ./qrcode-barcode-scanner_0.14.2-1_amd64.deb</code></li>
+<li><a href="https://launchpad.net/~qrcode-ai-com/+archive/ubuntu/qrcode-barcode-scanner">Ubuntu 24.04, 26.04 (PPA)</a><code>sudo add-apt-repository ppa:qrcode-ai-com/qrcode-barcode-scanner</code><br><code>sudo apt install qrcode-barcode-scanner</code></li>
+<li><a href="https://snapcraft.io/qrcode-barcode-scanner">Snap Store (Ubuntu, Linux)</a><code>sudo snap install qrcode-barcode-scanner</code><br><code>sudo snap alias qrcode-barcode-scanner.qrscan qrscan</code></li>
+<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/linux-packages-v0.15.0">Debian・Ubuntu用パッケージ</a><code>sudo apt install ./qrcode-barcode-scanner_0.15.0-1_amd64.deb</code></li>
 <li><a href="https://copr.fedorainfracloud.org/coprs/thibautmelen/qrcode-barcode-scanner/">Fedora（COPR）</a><code>sudo dnf copr enable thibautmelen/qrcode-barcode-scanner</code><br><code>sudo dnf install qrcode-barcode-scanner</code></li>
+<li><a href="https://build.opensuse.org/package/show/home:qrcode-ai-com/qrcode-barcode-scanner">openSUSE Tumbleweed</a><code>sudo zypper addrepo https://download.opensuse.org/repositories/home:/qrcode-ai-com/openSUSE_Tumbleweed/home:qrcode-ai-com.repo</code><br><code>sudo zypper install qrcode-barcode-scanner</code></li>
 <li><a href="https://appimage.github.io/qrcode-barcode-scanner/">AppImage（最近のLinux全般）</a>ダウンロードしたファイルに<code>chmod +x</code>を付けて実行します</li>
 <li><a href="https://github.com/termux-user-repository/tur/tree/master/tur/qrcode-barcode-scanner">Termux（Android）</a><code>pkg install tur-repo</code><br><code>pkg install qrcode-barcode-scanner</code></li>
 <li><a href="https://crates.io/crates/qrcode-barcode-scanner-cli">Cargo（ソースからビルド）</a><code>cargo install qrcode-barcode-scanner-cli --locked</code></li>
@@ -167,12 +170,12 @@
 <p>OSごとのアーカイブとチェックサムは<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases" hreflang="en">リリースページ</a>（英語）にあります。各リポジトリが配布中のバージョンの一部は、<a href="https://repology.org/project/qrcode-barcode-scanner/versions" hreflang="en">Repology</a>（英語）で確認できます。オプションの説明は、日本語の<a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/cli">QRコード用コマンドラインガイド</a>と<a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/cli">バーコード用コマンドラインガイド</a>をご覧ください。</p>
 
 <h3 id="first-scan">サンプル画像1枚で動作を確認する</h3>
-<p>ダウンロードするのは、送り状に2つのコードが付いた荷物の画像です。コマンドの後半では<a href="https://jqlang.org/download/" hreflang="en"><code>jq</code></a>を使い、形式と文字列だけを取り出しています。</p>
+<p>ダウンロードするのは、送り状に2つのコードが付いた荷物の画像です。<code>--plain</code>を付けると、コードごとに形式と文字列を1行で出力します。古いバージョンの<code>qrscan</code>では<code>--plain</code>を使えません。その場合は付けずに実行すると、JSONで出力します。</p>
 <pre tabindex="0" aria-label="荷物の画像をスキャンするコマンドとその結果"><code>curl -fLO https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/ja/parcel.jpg
-qrscan --budget-ms 0 parcel.jpg | jq -ac '.detections[] | [.symbology, .content.text]'
+qrscan parcel.jpg --plain
 
-<span class="output">["qr_code","https://qrcode-ai.com/ja-JP"]
-["code128","STOCK-4827"]</span></code></pre>
+<span class="output">qr_code	https://qrcode-ai.com/ja-JP
+code128	STOCK-4827</span></code></pre>
 <figure class="sample">
 <img src="/assets/ja/parcel.webp" width="960" height="640" loading="lazy" alt="藍色の布の上のクラフト紙色の箱を真上から見た画像。日本語の送り状には淡い黄色の地に紺色のQRコードと横長のバーコード。まわりには柚子、煎茶の入った茶筒、木の茶さじ、急須。">
 <figcaption>
@@ -183,9 +186,9 @@ qrscan --budget-ms 0 parcel.jpg | jq -ac '.detections[] | [.symbology, .content.
 <h2 id="containers">コンテナイメージ</h2>
 <p>LinuxのAMD64とARM64で、インストールせずに<code>qrscan</code>を実行できます。3つのレジストリのイメージは同じものです。サーバーから使いやすいものを選んでください。リンク先は英語です。</p>
 <ul class="packages">
-<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner">GitHub Container Registry</a><code>docker pull ghcr.io/qrcode-ai-com/qrcode-barcode-scanner:0.14.2</code></li>
-<li><a href="https://gallery.ecr.aws/w6p7l2o2/qrcode-barcode-scanner">Amazon ECR Public</a><code>docker pull public.ecr.aws/w6p7l2o2/qrcode-barcode-scanner:0.14.2</code></li>
-<li><a href="https://gitlab.com/qrcode-ai-com/qrcode-barcode-scanner/container_registry">GitLab Container Registry</a><code>docker pull registry.gitlab.com/qrcode-ai-com/qrcode-barcode-scanner:0.14.2</code></li>
+<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner">GitHub Container Registry</a><code>docker pull ghcr.io/qrcode-ai-com/qrcode-barcode-scanner:0.15.0</code></li>
+<li><a href="https://gallery.ecr.aws/w6p7l2o2/qrcode-barcode-scanner">Amazon ECR Public</a><code>docker pull public.ecr.aws/w6p7l2o2/qrcode-barcode-scanner:0.15.0</code></li>
+<li><a href="https://gitlab.com/qrcode-ai-com/qrcode-barcode-scanner/container_registry">GitLab Container Registry</a><code>docker pull registry.gitlab.com/qrcode-ai-com/qrcode-barcode-scanner:0.15.0</code></li>
 </ul>
 <p>HTTPで画像を受け取るサービスを動かす場合は、<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http" hreflang="en">HTTPイメージ</a>（英語）を使います。フォルダーのマウント方法とレポートの読み方は、日本語の<a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/docker">Dockerガイド</a>で説明しています。</p>
 
@@ -199,12 +202,13 @@ qrscan --budget-ms 0 parcel.jpg | jq -ac '.detections[] | [.symbology, .content.
 <li><a href="https://crates.io/crates/qrcode-barcode-scanner">Rust</a><code>cargo add qrcode-barcode-scanner</code></li>
 <li><a href="https://pub.dev/packages/qr_barcode_scanner">Flutter</a><code>flutter pub add qr_barcode_scanner</code></li>
 <li><a href="https://swiftpackageindex.com/qrcode-ai-com/qrcode-barcode-scanner-swift">Swift（iOS、macOS）</a><code>https://github.com/qrcode-ai-com/qrcode-barcode-scanner-swift</code></li>
-<li><a href="https://jitpack.io/#qrcode-ai-com/qrcode-barcode-scanner">Kotlin（Android、JitPack）</a><code>com.github.qrcode-ai-com:qrcode-barcode-scanner:0.14.2</code></li>
+<li><a href="https://jitpack.io/#qrcode-ai-com/qrcode-barcode-scanner">Kotlin（Android、JitPack）</a><code>com.github.qrcode-ai-com:qrcode-barcode-scanner:0.15.0</code></li>
 <li><a href="https://www.nuget.org/packages/QRCodeAI.QRCodeBarcodeScanner">C#と.NET</a><code>dotnet add package QRCodeAI.QRCodeBarcodeScanner</code></li>
 <li><a href="https://pkg.go.dev/github.com/qrcode-ai-com/qrcode-barcode-scanner-go">Go</a><code>go get github.com/qrcode-ai-com/qrcode-barcode-scanner-go@latest</code></li>
 <li><a href="https://packagist.org/packages/qrcode-ai-com/qrcode-barcode-scanner">PHP</a><code>composer require qrcode-ai-com/qrcode-barcode-scanner</code></li>
+<li><a href="https://rubygems.org/gems/qrcode-barcode-scanner">Ruby</a><code>gem install qrcode-barcode-scanner</code></li>
 </ul>
-<p>GoとPHPのパッケージは<code>qrscan</code>コマンドを呼び出すので、先にインストールしてください。ウェブページでは、<a href="https://www.jsdelivr.com/package/npm/@qrcode-ai-com/qrcode-barcode-scanner-wasm" hreflang="en">jsDelivr</a>や<a href="https://app.unpkg.com/@qrcode-ai-com/qrcode-barcode-scanner-wasm@0.14.2" hreflang="en">UNPKG</a>（いずれも英語）から、ビルドなしで読み込めます。</p>
+<p>GoとPHPのパッケージは<code>qrscan</code>コマンドを呼び出すので、先にインストールしてください。ウェブページでは、<a href="https://www.jsdelivr.com/package/npm/@qrcode-ai-com/qrcode-barcode-scanner-wasm" hreflang="en">jsDelivr</a>や<a href="https://app.unpkg.com/@qrcode-ai-com/qrcode-barcode-scanner-wasm@0.15.0" hreflang="en">UNPKG</a>（いずれも英語）から、ビルドなしで読み込めます。</p>
 
 <h2 id="agents">AIエージェント</h2>
 <p>MCPサーバーまたはスキルを追加すると、アシスタントがパソコンの画像からコードを読み取れるようになります。リンク先は英語です。</p>
@@ -227,8 +231,8 @@ qrscan --budget-ms 0 parcel.jpg | jq -ac '.detections[] | [.symbology, .content.
 
 <h2 id="try">インストール前に試す</h2>
 <ul>
-<li>ブラウザーで：<a href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/ja/">エンジンのデモ</a>、またはそのコードを<a href="https://stackblitz.com/github/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/demos-v0.14.2-r2/examples/web-vite" hreflang="en">StackBlitz</a>で（英語）</li>
-<li>ノートブックで：<a href="https://colab.research.google.com/github/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/examples/notebooks/scan-images.ja.ipynb" hreflang="ja">Google Colab</a>、<a href="https://www.kaggle.com/code/qrcodeai/qr-code-barcode-scanner-demo" hreflang="en">Kaggle</a>（英語）、<a href="https://mybinder.org/v2/gh/qrcode-ai-com/qrcode-barcode-scanner-rust/demos-v0.14.2-r2?urlpath=doc/tree/examples/notebooks/scan-images.ipynb" hreflang="en">Binder</a>（英語）</li>
+<li>ブラウザーで：<a href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/ja/">エンジンのデモ</a>、またはそのコードを<a href="https://stackblitz.com/github/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/demos-v0.15.0/examples/web-vite" hreflang="en">StackBlitz</a>で（英語）</li>
+<li>ノートブックで：<a href="https://colab.research.google.com/github/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/examples/notebooks/scan-images.ja.ipynb" hreflang="ja">Google Colab</a>、<a href="https://www.kaggle.com/code/qrcodeai/qr-code-barcode-scanner-demo" hreflang="en">Kaggle</a>（英語）、<a href="https://mybinder.org/v2/gh/qrcode-ai-com/qrcode-barcode-scanner-rust/demos-v0.15.0?urlpath=doc/tree/examples/notebooks/scan-images.ipynb" hreflang="en">Binder</a>（英語）</li>
 <li>公開ページで：<a href="https://huggingface.co/spaces/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Hugging Face</a>（英語）、<a href="https://qrcode-barcode-scanner.streamlit.app/?lang=ja" hreflang="ja">Streamlit</a></li>
 </ul>
 <p>テスト用のコードは、<a href="https://qrcode-ai.com/ja-JP/QR%E3%82%B3%E3%83%BC%E3%83%89%E4%BD%9C%E6%88%90">QRコード作成</a>や<a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E4%BD%9C%E6%88%90">バーコード作成</a>で用意できます。入力した文字列を控えておき、スキャン結果と比べてください。印刷済みのコードには、iPhoneとAndroidで無料で使える<a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/app">QRコード読み取りアプリ</a>と<a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/app">バーコード読み取りアプリ</a>があります。ほかのツールでの使い方は、<a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/integrations">QRコードのガイド一覧</a>と<a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/integrations">バーコードのガイド一覧</a>にまとめています。</p>

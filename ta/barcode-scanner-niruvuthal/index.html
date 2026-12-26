@@ -164,8 +164,11 @@ QR குறியீடு ஸ்கேனர்</a> அல்லது
 <li><a href="https://community.chocolatey.org/packages/qrcode-barcode-scanner">Windows க்கான Chocolatey</a><code>choco install qrcode-barcode-scanner</code></li>
 <li><a href="https://github.com/qrcode-ai-com/nix-packages">Nix, NixOS</a><code>nix profile install github:qrcode-ai-com/nix-packages</code></li>
 <li><a href="https://aur.archlinux.org/packages/qrcode-barcode-scanner-bin">Arch Linux, AUR இலிருந்து</a><code>yay -S qrcode-barcode-scanner-bin</code></li>
-<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/linux-packages-v0.14.2">Debian, Ubuntu தொகுப்பு</a><code>sudo apt install ./qrcode-barcode-scanner_0.14.2-1_amd64.deb</code></li>
+<li><a href="https://launchpad.net/~qrcode-ai-com/+archive/ubuntu/qrcode-barcode-scanner">Ubuntu 24.04, 26.04 (PPA)</a><code>sudo add-apt-repository ppa:qrcode-ai-com/qrcode-barcode-scanner</code><br><code>sudo apt install qrcode-barcode-scanner</code></li>
+<li><a href="https://snapcraft.io/qrcode-barcode-scanner">Snap Store (Ubuntu, Linux)</a><code>sudo snap install qrcode-barcode-scanner</code><br><code>sudo snap alias qrcode-barcode-scanner.qrscan qrscan</code></li>
+<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/releases/tag/linux-packages-v0.15.0">Debian, Ubuntu தொகுப்பு</a><code>sudo apt install ./qrcode-barcode-scanner_0.15.0-1_amd64.deb</code></li>
 <li><a href="https://copr.fedorainfracloud.org/coprs/thibautmelen/qrcode-barcode-scanner/">Fedora, COPR இலிருந்து</a><code>sudo dnf copr enable thibautmelen/qrcode-barcode-scanner</code><br><code>sudo dnf install qrcode-barcode-scanner</code></li>
+<li><a href="https://build.opensuse.org/package/show/home:qrcode-ai-com/qrcode-barcode-scanner">openSUSE Tumbleweed</a><code>sudo zypper addrepo https://download.opensuse.org/repositories/home:/qrcode-ai-com/openSUSE_Tumbleweed/home:qrcode-ai-com.repo</code><br><code>sudo zypper install qrcode-barcode-scanner</code></li>
 <li><a href="https://appimage.github.io/qrcode-barcode-scanner/">AppImage, எல்லாப் புதிய Linux க்கும்</a><code>chmod +x</code> மூலம் கோப்பை இயக்கக்கூடியதாக மாற்றி, பிறகு இயக்குங்கள்</li>
 <li><a href="https://github.com/termux-user-repository/tur/tree/master/tur/qrcode-barcode-scanner">Android க்கான Termux</a><code>pkg install tur-repo</code><br><code>pkg install qrcode-barcode-scanner</code></li>
 <li><a href="https://crates.io/crates/qrcode-barcode-scanner-cli">Cargo, மூல நிரலிலிருந்து</a><code>cargo install qrcode-barcode-scanner-cli --locked</code></li>
@@ -182,13 +185,14 @@ QR குறியீடு ஸ்கேனர்</a> அல்லது
 வரியில் பார்கோடுகளைப் படித்தல்</a>.</p>
 
 <h3 id="first-scan">ஒரு மாதிரிப் படத்தில் நிறுவலைச் சோதியுங்கள்</h3>
-<p>நீங்கள் பதிவிறக்கும் படத்தில், லேபிளில் இரண்டு குறியீடுகள் உள்ள ஒரு பார்சல் இருக்கும். கட்டளையின் இறுதியில்
-உள்ள <a href="https://jqlang.org/download/" hreflang="en"><code>jq</code></a> பகுதி ஒவ்வொரு குறியீட்டின் வகையையும் உரையையும் மட்டும் வைத்துக்கொள்ளும்.</p>
+<p>நீங்கள் பதிவிறக்கும் படத்தில், லேபிளில் இரண்டு குறியீடுகள் உள்ள ஒரு பார்சல் இருக்கும். <code>--plain</code> விருப்பத்துடன் கட்டளை
+ஒவ்வொரு குறியீட்டுக்கும் ஒரு வரியைத் தரும், அதன் வகையும் உரையும் அதில் இருக்கும். <code>qrscan</code>-இன் பழைய பதிப்புக்கு
+<code>--plain</code> தெரியாது: அந்த விருப்பம் இல்லாமல் கட்டளை JSON அறிக்கையைத் தரும்.</p>
 <pre tabindex="0" aria-label="பார்சல் படத்தைப் படிக்கும் கட்டளைகளும் அவற்றின் முடிவும்"><code>curl -fLO https://raw.githubusercontent.com/qrcode-ai-com/qrcode-barcode-scanner-rust/main/docs/assets/scenes/ta/parcel.jpg
-qrscan --budget-ms 0 parcel.jpg | jq -ac '.detections[] | [.symbology, .content.text]'
+qrscan parcel.jpg --plain
 
-<span class="output">["qr_code","https://qrcode-ai.com/ta-IN"]
-["code128","STOCK-4827"]</span></code></pre>
+<span class="output">qr_code	https://qrcode-ai.com/ta-IN
+code128	STOCK-4827</span></code></pre>
 <figure class="sample">
 <img src="/assets/ta/parcel.webp" width="960" height="640" alt="மேலிருந்து பார்த்த இளஞ்சிவப்புப் பார்சல், சுற்றிலும் தேயிலை, ஏலக்காய், பட்டை, இஞ்சி. லேபிளில் அடர் பச்சை QR குறியீடும் STOCK-4827 என்ற பார்கோடும் உள்ளன." loading="lazy">
 <figcaption>
@@ -201,9 +205,9 @@ qrscan --budget-ms 0 parcel.jpg | jq -ac '.detections[] | [.symbology, .content.
 மூன்று முகவரிகளிலும் ஒரே இமேஜ்தான், உங்கள் சேவையகங்கள் ஏற்கெனவே பயன்படுத்தும் ரெஜிஸ்ட்ரியைத் தேர்ந்தெடுங்கள்.
 பக்கங்கள் ஆங்கிலத்தில் உள்ளன.</p>
 <ul class="packages">
-<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner">GitHub Container Registry</a><code>docker pull ghcr.io/qrcode-ai-com/qrcode-barcode-scanner:0.14.2</code></li>
-<li><a href="https://gallery.ecr.aws/w6p7l2o2/qrcode-barcode-scanner">Amazon ECR Public</a><code>docker pull public.ecr.aws/w6p7l2o2/qrcode-barcode-scanner:0.14.2</code></li>
-<li><a href="https://gitlab.com/qrcode-ai-com/qrcode-barcode-scanner/container_registry">GitLab Container Registry</a><code>docker pull registry.gitlab.com/qrcode-ai-com/qrcode-barcode-scanner:0.14.2</code></li>
+<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner">GitHub Container Registry</a><code>docker pull ghcr.io/qrcode-ai-com/qrcode-barcode-scanner:0.15.0</code></li>
+<li><a href="https://gallery.ecr.aws/w6p7l2o2/qrcode-barcode-scanner">Amazon ECR Public</a><code>docker pull public.ecr.aws/w6p7l2o2/qrcode-barcode-scanner:0.15.0</code></li>
+<li><a href="https://gitlab.com/qrcode-ai-com/qrcode-barcode-scanner/container_registry">GitLab Container Registry</a><code>docker pull registry.gitlab.com/qrcode-ai-com/qrcode-barcode-scanner:0.15.0</code></li>
 </ul>
 <p>HTTP மூலம் படங்களைப் பெற
 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http" hreflang="en">HTTP
@@ -222,16 +226,17 @@ qrscan --budget-ms 0 parcel.jpg | jq -ac '.detections[] | [.symbology, .content.
 <li><a href="https://crates.io/crates/qrcode-barcode-scanner">Rust</a><code>cargo add qrcode-barcode-scanner</code></li>
 <li><a href="https://pub.dev/packages/qr_barcode_scanner">Flutter</a><code>flutter pub add qr_barcode_scanner</code></li>
 <li><a href="https://swiftpackageindex.com/qrcode-ai-com/qrcode-barcode-scanner-swift">iOS, macOS க்கான Swift</a><code>https://github.com/qrcode-ai-com/qrcode-barcode-scanner-swift</code></li>
-<li><a href="https://jitpack.io/#qrcode-ai-com/qrcode-barcode-scanner">Android க்கான Kotlin, JitPack இலிருந்து</a><code>com.github.qrcode-ai-com:qrcode-barcode-scanner:0.14.2</code></li>
+<li><a href="https://jitpack.io/#qrcode-ai-com/qrcode-barcode-scanner">Android க்கான Kotlin, JitPack இலிருந்து</a><code>com.github.qrcode-ai-com:qrcode-barcode-scanner:0.15.0</code></li>
 <li><a href="https://www.nuget.org/packages/QRCodeAI.QRCodeBarcodeScanner">C#, .NET</a><code>dotnet add package QRCodeAI.QRCodeBarcodeScanner</code></li>
 <li><a href="https://pkg.go.dev/github.com/qrcode-ai-com/qrcode-barcode-scanner-go">Go</a><code>go get github.com/qrcode-ai-com/qrcode-barcode-scanner-go@latest</code></li>
 <li><a href="https://packagist.org/packages/qrcode-ai-com/qrcode-barcode-scanner">PHP</a><code>composer require qrcode-ai-com/qrcode-barcode-scanner</code></li>
+<li><a href="https://rubygems.org/gems/qrcode-barcode-scanner">Ruby</a><code>gem install qrcode-barcode-scanner</code></li>
 </ul>
 <p>Go, PHP தொகுப்புகள் <code>qrscan</code> கட்டளையை அழைக்கின்றன, எனவே முதலில் அதை நிறுவுங்கள். ஒரு இணையப்
 பக்கம் உலாவித் தொகுப்பை
 <a href="https://www.jsdelivr.com/package/npm/@qrcode-ai-com/qrcode-barcode-scanner-wasm" hreflang="en">jsDelivr</a>
 அல்லது
-<a href="https://app.unpkg.com/@qrcode-ai-com/qrcode-barcode-scanner-wasm@0.14.2" hreflang="en">UNPKG</a>
+<a href="https://app.unpkg.com/@qrcode-ai-com/qrcode-barcode-scanner-wasm@0.15.0" hreflang="en">UNPKG</a>
 தளத்திலிருந்து பில்டு இல்லாமல் ஏற்றலாம் (ஆங்கிலத்தில்).</p>
 
 <h2 id="agents">AI ஏஜென்ட்டுகள்</h2>
@@ -273,13 +278,13 @@ VSX</a>, <a href="https://community.obsidian.md/plugins/qrcode-barcode-scanner" 
 <h2 id="try">நிறுவும் முன் முயன்று பாருங்கள்</h2>
 <ul>
 <li>உலாவியில்: <a href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/ta/">படிக்கும் இயந்திரத்தின் டெமோ</a>, அதன் நிரல்
-<a href="https://stackblitz.com/github/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/demos-v0.14.2-r2/examples/web-vite" hreflang="en">StackBlitz</a>
+<a href="https://stackblitz.com/github/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/demos-v0.15.0/examples/web-vite" hreflang="en">StackBlitz</a>
 தளத்தில் (ஆங்கிலத்தில்)</li>
 <li>நோட்புக்கில்:
 <a href="https://colab.research.google.com/github/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/examples/notebooks/scan-images.ipynb" hreflang="en">Google
 Colab</a>,
 <a href="https://www.kaggle.com/code/qrcodeai/qr-code-barcode-scanner-demo" hreflang="en">Kaggle</a> அல்லது
-<a href="https://mybinder.org/v2/gh/qrcode-ai-com/qrcode-barcode-scanner-rust/demos-v0.14.2-r2?urlpath=doc/tree/examples/notebooks/scan-images.ipynb" hreflang="en">Binder</a>
+<a href="https://mybinder.org/v2/gh/qrcode-ai-com/qrcode-barcode-scanner-rust/demos-v0.15.0?urlpath=doc/tree/examples/notebooks/scan-images.ipynb" hreflang="en">Binder</a>
 (ஆங்கிலத்தில்)</li>
 <li>தயாராக உள்ள பக்கத்தில்:
 <a href="https://huggingface.co/spaces/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Hugging Face</a> (ஆங்கிலத்தில்)
