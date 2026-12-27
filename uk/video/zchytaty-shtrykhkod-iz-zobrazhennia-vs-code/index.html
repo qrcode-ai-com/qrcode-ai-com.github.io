@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Як зчитати штрихкод із зображення у VS Code · QR Code AI</title>
+<meta name="description" content="Читайте штрихкоди та QR-коди із зображень у своєму проєкті, не виходячи з редактора. Для цього є безплатне розширення для VS Code, QR Code &amp; Barcode Scanner.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/uk/video/zchytaty-shtrykhkod-iz-zobrazhennia-vs-code/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/strepieskode-in-prent-skandeer-vs-code/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/cara-scan-barcode-dari-gambar-vs-code/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/cara-imbas-kod-bar-daripada-gambar-vs-code/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/escanejar-codi-de-barres-vs-code/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/jak-nacist-carovy-kod-z-obrazku-vs-code/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/scan-stregkode-fra-billede-vs-code/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/barcode-aus-bild-auslesen-vs-code/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/leer-codigo-de-barras-de-una-imagen-vs-code/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/lire-code-barres-image-vs-code/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/skanna-strikamerki-af-mynd-vs-code/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/leggere-codice-a-barre-da-immagine-vs-code/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/nuskaityti-bruksnini-koda-vs-code/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/vonalkod-beolvasasa-keprol-vs-code/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/barcode-scannen-uit-afbeelding-vs-code/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/skann-strekkode-fra-bilde-vs-code/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/jak-zeskanowac-kod-kreskowy-z-obrazu-vs-code/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/como-ler-codigo-de-barras-de-imagem-vs-code/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/ler-codigo-de-barras-numa-imagem-vs-code/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/scanare-cod-de-bare-din-imagine-vs-code/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/ako-nacitat-ciarovy-kod-z-obrazka-vs-code/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/kako-prebrati-crtno-kodo-s-slike-vs-code/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/skeniranje-bar-koda-sa-slike-vs-code/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/lue-viivakoodi-kuvasta-vs-code/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/skanna-streckkod-fran-bild-vs-code/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/cach-quet-ma-vach-tu-anh-vs-code/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/gorselden-barkod-okuma-vs-code/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/sarosi-barcode-apo-eikona-vs-code/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/skanirane-na-barkod-ot-snimka-vs-code/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/schitat-shtrikhkod-s-kartinki-vs-code/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/zchytaty-shtrykhkod-iz-zobrazhennia-vs-code/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/scan-barcode-from-image-vs-code/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="Як зчитати штрихкод із зображення у VS Code">
+<meta property="og:description" content="Читайте штрихкоди та QR-коди із зображень у своєму проєкті, не виходячи з редактора. Для цього є безплатне розширення для VS Code, QR Code &amp; Barcode Scanner.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/uk/video/zchytaty-shtrykhkod-iz-zobrazhennia-vs-code/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-vscode.jpg">
+<meta property="og:image:alt" content="Бляшанка газованого напою з червоним апельсином і номер її штрихкоду в рядку коду.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Як зчитати штрихкод із зображення у VS Code">
+<meta name="twitter:description" content="Читайте штрихкоди та QR-коди із зображень у своєму проєкті, не виходячи з редактора. Для цього є безплатне розширення для VS Code, QR Code &amp; Barcode Scanner.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-vscode.jpg">
+<meta name="twitter:image:alt" content="Бляшанка газованого напою з червоним апельсином і номер її штрихкоду в рядку коду.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/uk/#website", "url": "https://qrcode-ai-com.github.io/uk/", "name": "Сканер QR-кодів і штрихкодів", "inLanguage": "uk", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/uk/video/zchytaty-shtrykhkod-iz-zobrazhennia-vs-code/#page", "url": "https://qrcode-ai-com.github.io/uk/video/zchytaty-shtrykhkod-iz-zobrazhennia-vs-code/", "name": "Як зчитати штрихкод із зображення у VS Code", "description": "Читайте штрихкоди та QR-коди із зображень у своєму проєкті, не виходячи з редактора. Для цього є безплатне розширення для VS Code, QR Code & Barcode Scanner.", "inLanguage": "uk", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/uk/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/uk/video/zchytaty-shtrykhkod-iz-zobrazhennia-vs-code/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/uk/video/zchytaty-shtrykhkod-iz-zobrazhennia-vs-code/#film", "name": "Як зчитати штрихкод із зображення у VS Code", "description": "Читайте штрихкоди та QR-коди із зображень у своєму проєкті, не виходячи з редактора. Для цього є безплатне розширення для VS Code, QR Code & Barcode Scanner.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-vscode.jpg"], "uploadDate": "2026-12-27T00:59:19Z", "duration": "PT36S", "embedUrl": "https://www.youtube-nocookie.com/embed/4WcCA1qpAgY", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Сканер QR-кодів і штрихкодів", "item": "https://qrcode-ai-com.github.io/uk/"}, {"@type": "ListItem", "position": 2, "name": "Сканер QR-кодів і штрихкодів: усі відео", "item": "https://qrcode-ai-com.github.io/uk/video/"}, {"@type": "ListItem", "position": 3, "name": "Як зчитати штрихкод із зображення у VS Code", "item": "https://qrcode-ai-com.github.io/uk/video/zchytaty-shtrykhkod-iz-zobrazhennia-vs-code/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">Перейти до вмісту</a>
+<header>
+<p class="brand"><a href="/uk/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>Сканер QR і штрихкодів</span></a></p>
+<nav class="site" aria-label="Сайт">
+<ul>
+<li><a href="/uk/">Головна</a></li>
+<li><a href="/uk/vstanovyty-qr-skaner/">Встановлення</a></li>
+<li><a href="/uk/skanuvaty-qr-kod-canva/">Гід по Canva</a></li>
+<li><a href="/uk/skanuvaty-qr-kod-z-foto/">Довідка</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/uk/">Демо</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Мова">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Мова: </span>Українська</summary>
+<ul>
+<li><a href="/videos/scan-barcode-from-image-vs-code/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/strepieskode-in-prent-skandeer-vs-code/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/cara-scan-barcode-dari-gambar-vs-code/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/cara-imbas-kod-bar-daripada-gambar-vs-code/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/escanejar-codi-de-barres-vs-code/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/jak-nacist-carovy-kod-z-obrazku-vs-code/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/scan-stregkode-fra-billede-vs-code/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/barcode-aus-bild-auslesen-vs-code/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/leer-codigo-de-barras-de-una-imagen-vs-code/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/lire-code-barres-image-vs-code/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/skanna-strikamerki-af-mynd-vs-code/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/leggere-codice-a-barre-da-immagine-vs-code/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/nuskaityti-bruksnini-koda-vs-code/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/vonalkod-beolvasasa-keprol-vs-code/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/barcode-scannen-uit-afbeelding-vs-code/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/skann-strekkode-fra-bilde-vs-code/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/jak-zeskanowac-kod-kreskowy-z-obrazu-vs-code/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/como-ler-codigo-de-barras-de-imagem-vs-code/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/ler-codigo-de-barras-numa-imagem-vs-code/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/scanare-cod-de-bare-din-imagine-vs-code/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/ako-nacitat-ciarovy-kod-z-obrazka-vs-code/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/kako-prebrati-crtno-kodo-s-slike-vs-code/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/skeniranje-bar-koda-sa-slike-vs-code/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/lue-viivakoodi-kuvasta-vs-code/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/skanna-streckkod-fran-bild-vs-code/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/cach-quet-ma-vach-tu-anh-vs-code/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/gorselden-barkod-okuma-vs-code/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/sarosi-barcode-apo-eikona-vs-code/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/skanirane-na-barkod-ot-snimka-vs-code/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/schitat-shtrikhkod-s-kartinki-vs-code/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/zchytaty-shtrykhkod-iz-zobrazhennia-vs-code/" hreflang="uk" lang="uk" aria-current="true">Українська</a></li>
+<li><a href="/he/videos/scan-barcode-from-image-vs-code/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/scan-barcode-from-image-vs-code/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/scan-barcode-from-image-vs-code/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/scan-barcode-from-image-vs-code/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/scan-barcode-from-image-vs-code/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/scan-barcode-from-image-vs-code/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/scan-barcode-from-image-vs-code/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/scan-barcode-from-image-vs-code/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/scan-barcode-from-image-vs-code/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>Як відсканувати штрихкод або QR-код із зображення у VS Code (безплатне розширення)</h1>
+<p class="lead">Читайте штрихкоди та QR-коди із зображень у своєму проєкті, не виходячи з редактора. Для цього є безплатне розширення для VS Code, QR Code &amp; Barcode Scanner.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1" title="Як зчитати штрихкод із зображення у VS Code" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">Плеєр належить YouTube. Ваш браузер з’єднується з YouTube, щойно відкривається ця сторінка. Також можна <a href="https://www.youtube.com/watch?v=4WcCA1qpAgY">переглянути відео на YouTube</a>.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">Відео рядок за рядком</h2>
+<p>Виберіть рядок, і відео почнеться з нього. У ньому є музика, але немає голосу. Слова на екрані англійською, субтитри українською.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>Ви цілий день читаєте рядки.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=6&amp;autoplay=1" target="film"><span class="film-time">0:06</span> <span>Рядки коду.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=9&amp;autoplay=1" target="film"><span class="film-time">0:09</span> <span>Цьому товару бракує номера штрихкоду.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=11&amp;autoplay=1" target="film"><span class="film-time">0:11</span> <span>Правою кнопкою по зображенню: «Scan QR codes and barcodes».</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=13&amp;autoplay=1" target="film"><span class="film-time">0:13</span> <span>Штрихкод стає текстом.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=15&amp;autoplay=1" target="film"><span class="film-time">0:15</span> <span>Виберіть його й вставте у свій код.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=19&amp;autoplay=1" target="film"><span class="film-time">0:19</span> <span>Бібліотечні етикетки (Codabar)</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>Data Matrix на упаковці ліків</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=23&amp;autoplay=1" target="film"><span class="film-time">0:23</span> <span>Скіпаси (Aztec)</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>Коди у ваших кольорах і з логотипом</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>Коди, вписані в малюнок</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=29&amp;autoplay=1" target="film"><span class="film-time">0:29</span> <span>Сканування відбувається на вашому комп’ютері.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=31&amp;autoplay=1" target="film"><span class="film-time">0:31</span> <span>QR Code &amp; Barcode Scanner. Безплатне розширення для VS Code.</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">Крок за кроком</h2>
+<ol class="guide-steps">
+<li>Установіть його з <a href="https://marketplace.visualstudio.com/items?itemName=qrcode-ai-com.qrcode-barcode-scanner" hreflang="en">Marketplace</a> або <a href="https://open-vsx.org/extension/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Open VSX</a>.</li>
+<li>На панелі Explorer клацніть зображення правою кнопкою миші й виберіть «Scan QR codes and barcodes».</li>
+<li>Виберіть код, щоб скопіювати його точний текст, і вставте текст у свій вихідний код.</li>
+</ol>
+<div>
+<p>Розширення читає 20 форматів: EAN-13 на товарах, Codabar на бібліотечних етикетках, Data Matrix на упаковках ліків, Aztec на скіпасах, QR-коди у ваших кольорах і з логотипом, а також коди, вписані в малюнок.</p>
+<p>Сканування відбувається на вашому комп’ютері й працює без інтернету. Акаунт не потрібен. Безплатно, з відкритим кодом.</p>
+<p><a class="guide-action" href="https://marketplace.visualstudio.com/items?itemName=qrcode-ai-com.qrcode-barcode-scanner" hreflang="en">Установити безплатно</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">Інші відео</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-firefox-small.webp" width="720" height="405" loading="lazy" alt="Фіолетова афіша концерту з QR-кодом, а під вказівником пункт меню «Сканувати це зображення».">
+<h3><a href="/uk/video/vidskanuvaty-qr-kod-iz-zobrazhennia-firefox/">Як відсканувати QR-код із зображення у Firefox</a></h3>
+<p class="film-time">0:32</p>
+</li>
+</ul>
+<p class="films-all"><a href="/uk/video/">Усі відео</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">Читання та створення кодів</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/uk-UA/%D1%81%D0%BA%D0%B0%D0%BD%D0%B5%D1%80-qr-%D0%BA%D0%BE%D0%B4%D1%96%D0%B2">QR-сканер онлайн</a></li>
+<li><a href="https://qrcode-ai.com/uk-UA/%D1%81%D0%BA%D0%B0%D0%BD%D0%B5%D1%80-%D1%88%D1%82%D1%80%D0%B8%D1%85%D0%BA%D0%BE%D0%B4%D1%96%D0%B2">Сканер штрихкодів онлайн</a></li>
+<li><a href="https://qrcode-ai.com/uk-UA/%D1%81%D0%BA%D0%B0%D0%BD%D0%B5%D1%80-qr-%D0%BA%D0%BE%D0%B4%D1%96%D0%B2/app">Застосунок для сканування QR-кодів</a></li>
+<li><a href="https://qrcode-ai.com/uk-UA/%D1%81%D0%BA%D0%B0%D0%BD%D0%B5%D1%80-%D1%88%D1%82%D1%80%D0%B8%D1%85%D0%BA%D0%BE%D0%B4%D1%96%D0%B2/app">Застосунок для сканування штрихкодів</a></li>
+<li><a href="https://qrcode-ai.com/uk-UA/%D1%81%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B8-qr-%D0%BA%D0%BE%D0%B4">Генератор QR-кодів</a></li>
+<li><a href="https://qrcode-ai.com/uk-UA/%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80-%D1%88%D1%82%D1%80%D0%B8%D1%85%D0%BA%D0%BE%D0%B4%D1%96%D0%B2">Генератор штрихкодів</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">Посібники</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/uk-UA/%D1%81%D0%BA%D0%B0%D0%BD%D0%B5%D1%80-qr-%D0%BA%D0%BE%D0%B4%D1%96%D0%B2/integrations">Сканер QR-кодів для вашого сайту та ваших програм</a></li>
+<li><a href="https://qrcode-ai.com/uk-UA/%D1%81%D0%BA%D0%B0%D0%BD%D0%B5%D1%80-%D1%88%D1%82%D1%80%D0%B8%D1%85%D0%BA%D0%BE%D0%B4%D1%96%D0%B2/integrations">Сканер штрихкодів для вашого сайту та ваших програм</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">Напій, бібліотека, упаковка ліків і скіпас у цьому відео вигадані, їх створено для демонстрації. Це розширення не пов’язане з Microsoft і не схвалене нею.</p>
+</main>
+<footer>
+<p>Сканер QR-кодів і штрихкодів має відкритий код. Він лежить у <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.uk.md">репозиторії на GitHub</a>, а цей сайт створено з папки <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>Юридичні тексти доступні лише англійською: <a href="/terms/" hreflang="en">Ліцензії</a> · <a href="/privacy/" hreflang="en">Конфіденційність</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/uk-UA">qrcode-ai.com</a>. Плеєр на цій сторінці належить YouTube і запускає власні скрипти.</p>
+</footer>
+</body>
+</html>
