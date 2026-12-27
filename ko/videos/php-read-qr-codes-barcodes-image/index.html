@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>PHP로 이미지에서 QR코드와 바코드 읽기 · QR Code AI</title>
+<meta name="description" content="사진, 방문자가 보낸 파일, 폴더 전체의 QR코드와 바코드를 PHP 몇 줄로 읽으세요. QR Code &amp; Barcode Scanner는 Packagist에 있는 무료 패키지입니다. 한국어 자막 제공.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/ko/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/php-lees-qr-kodes-strepieskodes-prent/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/php-baca-qr-code-barcode-gambar/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/php-baca-kod-qr-kod-bar-imej/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/php-llegir-codis-qr-barres-imatge/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/php-qr-kody-carove-kody-z-obrazku/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/php-laes-qr-koder-stregkoder-billede/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/php-qr-codes-barcodes-aus-bild-lesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/php-leer-codigos-qr-y-de-barras-imagen/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/php-lire-qr-codes-codes-barres-image/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/php-lesa-qr-koda-strikamerki-mynd/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/php-leggere-qr-code-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/php-qr-bruksniniai-kodai-is-nuotraukos/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/php-qr-kod-vonalkod-beolvasasa-keprol/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/php-qr-codes-barcodes-uit-afbeelding/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/php-les-qr-koder-strekkoder-bilde/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/php-odczyt-kodow-qr-kreskowych-obraz/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/php-ler-qr-code-codigo-de-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/php-ler-qr-codes-codigos-de-barras-imagem/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/php-coduri-qr-coduri-de-bare-imagine/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/php-qr-kody-ciarove-kody-z-obrazka/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/php-branje-qr-kod-crtnih-kod-slika/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/php-citanje-qr-kodova-bar-kodova-slika/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/php-lue-qr-koodit-viivakoodit-kuvasta/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/php-las-qr-koder-streckkoder-bild/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/php-doc-ma-qr-ma-vach-tu-anh/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/php-gorselden-qr-kod-barkod-okuma/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/php-anagnosi-qr-code-barcode-eikona/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/php-chetene-qr-kod-barkod-ot-snimka/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/php-chtenie-qr-kodov-shtrikhkodov-foto/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/php-chytannia-qr-kodiv-shtrykhkodiv-foto/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/php-read-qr-codes-barcodes-image/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="PHP로 이미지에서 QR코드와 바코드 읽기">
+<meta property="og:description" content="사진, 방문자가 보낸 파일, 폴더 전체의 QR코드와 바코드를 PHP 몇 줄로 읽으세요. QR Code &amp; Barcode Scanner는 Packagist에 있는 무료 패키지입니다. 한국어 자막 제공.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/ko/videos/php-read-qr-codes-barcodes-image/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-php.jpg">
+<meta property="og:image:alt" content="빨간색과 흰색 건반이 있는 피아노 위에 PHP 글자가 서 있고, 옆에는 QR코드가 놓인 카페 테이블 사진이 있습니다.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PHP로 이미지에서 QR코드와 바코드 읽기">
+<meta name="twitter:description" content="사진, 방문자가 보낸 파일, 폴더 전체의 QR코드와 바코드를 PHP 몇 줄로 읽으세요. QR Code &amp; Barcode Scanner는 Packagist에 있는 무료 패키지입니다. 한국어 자막 제공.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-php.jpg">
+<meta name="twitter:image:alt" content="빨간색과 흰색 건반이 있는 피아노 위에 PHP 글자가 서 있고, 옆에는 QR코드가 놓인 카페 테이블 사진이 있습니다.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/ko/#website", "url": "https://qrcode-ai-com.github.io/ko/", "name": "QR코드 및 바코드 스캐너", "inLanguage": "ko", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/ko/videos/php-read-qr-codes-barcodes-image/#page", "url": "https://qrcode-ai-com.github.io/ko/videos/php-read-qr-codes-barcodes-image/", "name": "PHP로 이미지에서 QR코드와 바코드 읽기", "description": "사진, 방문자가 보낸 파일, 폴더 전체의 QR코드와 바코드를 PHP 몇 줄로 읽으세요. QR Code & Barcode Scanner는 Packagist에 있는 무료 패키지입니다. 한국어 자막 제공.", "inLanguage": "ko", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/ko/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/ko/videos/php-read-qr-codes-barcodes-image/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/ko/videos/php-read-qr-codes-barcodes-image/#film", "name": "PHP로 이미지에서 QR코드와 바코드 읽기", "description": "사진, 방문자가 보낸 파일, 폴더 전체의 QR코드와 바코드를 PHP 몇 줄로 읽으세요. QR Code & Barcode Scanner는 Packagist에 있는 무료 패키지입니다. 한국어 자막 제공.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-php.jpg"], "uploadDate": "2026-12-27T08:13:42Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/taqx5gRnKs8", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QR코드 및 바코드 스캐너", "item": "https://qrcode-ai-com.github.io/ko/"}, {"@type": "ListItem", "position": 2, "name": "이미지 속 QR코드와 바코드 스캔 동영상 모음", "item": "https://qrcode-ai-com.github.io/ko/videos/"}, {"@type": "ListItem", "position": 3, "name": "PHP로 이미지에서 QR코드와 바코드 읽기", "item": "https://qrcode-ai-com.github.io/ko/videos/php-read-qr-codes-barcodes-image/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">본문으로 이동</a>
+<header>
+<p class="brand"><a href="/ko/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR코드·바코드 스캐너</span></a></p>
+<nav class="site" aria-label="사이트">
+<ul>
+<li><a href="/ko/">홈</a></li>
+<li><a href="/ko/install-qr-code-scanner/">설치</a></li>
+<li><a href="/ko/canva-qr-code-scanner/">Canva 안내</a></li>
+<li><a href="/ko/scan-qr-code-help/">도움말</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/ko/">데모</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="언어">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">언어: </span>한국어</summary>
+<ul>
+<li><a href="/videos/php-read-qr-codes-barcodes-image/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/php-lees-qr-kodes-strepieskodes-prent/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/php-baca-qr-code-barcode-gambar/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/php-baca-kod-qr-kod-bar-imej/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/php-llegir-codis-qr-barres-imatge/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/php-qr-kody-carove-kody-z-obrazku/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/php-laes-qr-koder-stregkoder-billede/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/php-qr-codes-barcodes-aus-bild-lesen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/php-leer-codigos-qr-y-de-barras-imagen/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/php-lire-qr-codes-codes-barres-image/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/php-lesa-qr-koda-strikamerki-mynd/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/php-leggere-qr-code-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/php-qr-bruksniniai-kodai-is-nuotraukos/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/php-qr-kod-vonalkod-beolvasasa-keprol/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/php-qr-codes-barcodes-uit-afbeelding/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/php-les-qr-koder-strekkoder-bilde/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/php-odczyt-kodow-qr-kreskowych-obraz/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/php-ler-qr-code-codigo-de-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/php-ler-qr-codes-codigos-de-barras-imagem/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/php-coduri-qr-coduri-de-bare-imagine/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/php-qr-kody-ciarove-kody-z-obrazka/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/php-branje-qr-kod-crtnih-kod-slika/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/php-citanje-qr-kodova-bar-kodova-slika/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/php-lue-qr-koodit-viivakoodit-kuvasta/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/php-las-qr-koder-streckkoder-bild/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/php-doc-ma-qr-ma-vach-tu-anh/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/php-gorselden-qr-kod-barkod-okuma/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/php-anagnosi-qr-code-barcode-eikona/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/php-chetene-qr-kod-barkod-ot-snimka/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/php-chtenie-qr-kodov-shtrikhkodov-foto/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/php-chytannia-qr-kodiv-shtrykhkodiv-foto/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/php-read-qr-codes-barcodes-image/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/php-read-qr-codes-barcodes-image/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/php-read-qr-codes-barcodes-image/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/php-read-qr-codes-barcodes-image/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/php-read-qr-codes-barcodes-image/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/php-read-qr-codes-barcodes-image/" hreflang="ko" lang="ko" aria-current="true">한국어</a></li>
+<li><a href="/ja/videos/php-read-qr-codes-barcodes-image/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/php-read-qr-codes-barcodes-image/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/php-read-qr-codes-barcodes-image/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>PHP로 이미지에서 QR코드와 바코드 읽기 (무료 Composer 패키지)</h1>
+<p class="lead">사진, 방문자가 보낸 파일, 폴더 전체의 QR코드와 바코드를 PHP 몇 줄로 읽으세요. QR Code &amp; Barcode Scanner는 Packagist에 있는 무료 패키지입니다.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=ko&amp;cc_lang_pref=ko&amp;cc_load_policy=1" title="PHP로 이미지에서 QR코드와 바코드 읽기" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">플레이어는 YouTube에서 제공합니다. 이 페이지를 열면 브라우저가 YouTube에 연결됩니다. <a href="https://www.youtube.com/watch?v=taqx5gRnKs8">YouTube에서 동영상 보기</a>도 가능합니다.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">동영상 내용 한 줄씩 보기</h2>
+<p>줄을 선택하면 동영상이 그 부분부터 시작됩니다. 음악만 나오고 음성은 없습니다. 화면의 글은 영어이며 한국어 자막이 함께 나옵니다.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=ko&amp;cc_lang_pref=ko&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>피아노 위의 일곱 글자, A부터 G까지.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=ko&amp;cc_lang_pref=ko&amp;cc_load_policy=1&amp;start=2&amp;autoplay=1" target="film"><span class="film-time">0:02</span> <span>EGG. BEE. CAB.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=ko&amp;cc_lang_pref=ko&amp;cc_load_policy=1&amp;start=4&amp;autoplay=1" target="film"><span class="film-time">0:04</span> <span>CAGE. CABBAGE. 단어가 저절로 연주됩니다.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=ko&amp;cc_lang_pref=ko&amp;cc_load_policy=1&amp;start=6&amp;autoplay=1" target="film"><span class="film-time">0:06</span> <span>그럼 이건?</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=ko&amp;cc_lang_pref=ko&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>이 QR코드에는 CAFE라고 적혀 있습니다.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=ko&amp;cc_lang_pref=ko&amp;cc_load_policy=1&amp;start=9&amp;autoplay=1" target="film"><span class="film-time">0:09</span> <span>Composer로 패키지를 설치하고, 이어서 qrscan을 설치합니다.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=ko&amp;cc_lang_pref=ko&amp;cc_load_policy=1&amp;start=13&amp;autoplay=1" target="film"><span class="film-time">0:13</span> <span>PHP 몇 줄이 사진을 읽습니다.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=ko&amp;cc_lang_pref=ko&amp;cc_load_policy=1&amp;start=18&amp;autoplay=1" target="film"><span class="film-time">0:18</span> <span>답: CAFE.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=ko&amp;cc_lang_pref=ko&amp;cc_load_policy=1&amp;start=20&amp;autoplay=1" target="film"><span class="film-time">0:20</span> <span>폼으로 사진을 보내면 페이지가 BADGE라고 답합니다.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=ko&amp;cc_lang_pref=ko&amp;cc_load_policy=1&amp;start=22&amp;autoplay=1" target="film"><span class="film-time">0:22</span> <span>라벨 폴더: 사진 다섯 장, 형식 다섯 가지, 단어 다섯 개.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=ko&amp;cc_lang_pref=ko&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>포스터 두 장, 점수 두 개: 0은 나쁨, 75는 좋음.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=ko&amp;cc_lang_pref=ko&amp;cc_load_policy=1&amp;start=29&amp;autoplay=1" target="film"><span class="film-time">0:29</span> <span>매일 밤 cron이 새 사진을 읽습니다: BAGGAGE.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=ko&amp;cc_lang_pref=ko&amp;cc_load_policy=1&amp;start=31&amp;autoplay=1" target="film"><span class="film-time">0:31</span> <span>이미지는 서버를 벗어나지 않습니다.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=ko&amp;cc_lang_pref=ko&amp;cc_load_policy=1&amp;start=33&amp;autoplay=1" target="film"><span class="film-time">0:33</span> <span>PHP용 QR Code &amp; Barcode Scanner. 무료 오픈소스입니다.</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">단계별 방법</h2>
+<ol class="guide-steps">
+<li>패키지를 설치합니다: <a href="https://packagist.org/packages/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">composer require qrcode-ai-com/qrcode-barcode-scanner</a> (PHP 8.2 이상).</li>
+<li>패키지가 실행하는 프로그램 qrscan을 따로 설치합니다: brew install qrcode-ai-com/tap/qrscan</li>
+<li>코드에서 Scanner를 만들고 이미지 경로를 넘긴 뒤, 각 코드의 텍스트와 형식을 읽습니다.</li>
+</ol>
+<div>
+<p>QR Code, Data Matrix, PDF417, Aztec, Code 128, EAN-13 등 20가지 형식을 읽습니다. 점수는 QR코드가 얼마나 잘 스캔될지 0에서 100까지로 추정합니다.</p>
+<ul>
+<li><a href="https://qrcode-ai.com/ko-KR/qr%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%90%EB%84%88/sdk/php">PHP 가이드 (qrscan을 설치하는 다른 방법 포함)</a></li>
+</ul>
+<p>qrscan은 내 서버에서 실행되며, 이미지는 서버를 벗어나지 않습니다. PHP에는 proc_open이 필요한데, 일부 공유 호스팅은 이를 꺼 둡니다. 무료 오픈소스입니다.</p>
+<p><a class="guide-action" href="https://packagist.org/packages/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">무료로 설치</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">다른 동영상</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-dotnet-small.webp" width="720" height="405" loading="lazy" alt="초록색 막대 네 개가 라벨의 QR코드 둘레에 # 기호를 만들고, 그 아래에 바코드가 있습니다. 왼쪽에는 See sharp라고 쓰여 있습니다.">
+<h3><a href="/ko/videos/csharp-read-qr-codes-barcodes-image/">C#으로 이미지에서 QR코드와 바코드 읽기</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-rust-small.webp" width="720" height="405" loading="lazy" alt="작은 색 블록으로 만든 QR코드 위에 체리즙 한 방울이 튑니다. 몇몇 블록에는 글자가 있습니다. 왼쪽에는 Scan codes in Rust라고 쓰여 있습니다.">
+<h3><a href="/ko/videos/rust-read-qr-codes-barcodes-image/">Rust로 이미지에서 QR코드와 바코드 읽기</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-nodered-small.webp" width="720" height="405" loading="lazy" alt="골판지 상자에 붙은 QR코드의 타일이 뒤집혀 빛나는 노란 글자 CLAY BOX가 됩니다. 왼쪽에는 Red, Red, Read라는 단어가 있고 마지막은 초록색입니다.">
+<h3><a href="/ko/videos/node-red-read-qr-codes-barcodes-flow/">Node-RED 플로우에서 QR코드와 바코드 읽기</a></h3>
+<p class="film-time">0:37</p>
+</li>
+</ul>
+<p class="films-all"><a href="/ko/videos/">모든 동영상</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">코드 읽기와 만들기</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ko-KR/qr%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%90%EB%84%88">온라인 QR코드 스캔</a></li>
+<li><a href="https://qrcode-ai.com/ko-KR/%EB%B0%94%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%90%EB%84%88">온라인 바코드 스캐너</a></li>
+<li><a href="https://qrcode-ai.com/ko-KR/qr%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%90%EB%84%88/app">QR코드 스캔 앱</a></li>
+<li><a href="https://qrcode-ai.com/ko-KR/%EB%B0%94%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%90%EB%84%88/app">바코드 스캐너 앱</a></li>
+<li><a href="https://qrcode-ai.com/ko-KR/QR%EC%BD%94%EB%93%9C-%EB%A7%8C%EB%93%A4%EA%B8%B0">QR코드 만들기</a></li>
+<li><a href="https://qrcode-ai.com/ko-KR/%EB%B0%94%EC%BD%94%EB%93%9C-%EC%83%9D%EC%84%B1%EA%B8%B0">바코드 만들기</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">가이드</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ko-KR/qr%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%90%EB%84%88/integrations">내 사이트와 도구에 넣는 QR코드 스캐너</a></li>
+<li><a href="https://qrcode-ai.com/ko-KR/%EB%B0%94%EC%BD%94%EB%93%9C-%EC%8A%A4%EC%BA%90%EB%84%88/integrations">내 사이트와 도구에 넣는 바코드 스캐너</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">영상 속 카페, 명찰, 라벨, 포스터는 데모용으로 만든 샘플입니다. 결과는 버전 0.15.0을 실제로 실행한 것입니다. 이 패키지는 PHP 프로젝트 및 Composer와 제휴 관계가 없으며, 이들의 승인이나 보증을 받지 않았습니다.</p>
+</main>
+<footer>
+<p>QR코드 및 바코드 스캐너는 오픈소스입니다. 소스 코드는 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.ko.md">GitHub 저장소</a>에 있으며, 이 사이트는 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a> 폴더에서 만들어집니다.</p>
+<p>법률 문서는 영어로만 제공됩니다: <a href="/terms/" hreflang="en">라이선스</a> · <a href="/privacy/" hreflang="en">개인정보 보호</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/ko-KR">qrcode-ai.com</a>. 이 페이지의 플레이어는 YouTube의 것이며 자체 스크립트를 실행합니다.</p>
+</footer>
+</body>
+</html>
