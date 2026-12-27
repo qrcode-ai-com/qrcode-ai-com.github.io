@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Node.js: படத்திலிருந்து QR கோடு, பார்கோடு படிக்க · QR Code AI</title>
+<meta name="description" content="படத்தில் உள்ள QR கோடு, பார்கோடுகளை JavaScript-இன் சில வரிகளில் படியுங்கள்: சர்வரிலும் சோதனையிலும். QR Code &amp; Barcode Scanner என்பது Node.js-க்கான இலவச npm தொகுப்பு.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/ta/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/nodejs-lees-qr-kodes-strepieskodes-prent/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/nodejs-baca-qr-code-barcode-gambar/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/nodejs-baca-kod-qr-kod-bar-imej/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/nodejs-llegir-codis-qr-barres-imatge/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/nodejs-qr-kody-carove-kody-z-obrazku/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/nodejs-laes-qr-koder-stregkoder-billede/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/nodejs-qr-code-barcode-aus-bild-lesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/nodejs-leer-codigos-qr-y-de-barras-imagen/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/nodejs-lire-qr-code-code-barres-image/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/nodejs-lesa-qr-koda-strikamerki-mynd/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/nodejs-leggere-qr-code-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/nodejs-qr-bruksniniai-kodai-nuotraukose/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/nodejs-qr-kod-vonalkod-olvasasa-keprol/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/nodejs-qr-codes-barcodes-lezen-afbeelding/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/nodejs-les-qr-koder-strekkoder-bilde/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/nodejs-odczyt-kodow-qr-kreskowych-obraz/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/nodejs-ler-qr-code-codigo-de-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/nodejs-ler-qr-codes-codigos-de-barras-imagem/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/nodejs-citire-coduri-qr-coduri-de-bare/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/nodejs-qr-kody-ciarove-kody-z-obrazka/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/nodejs-branje-qr-kod-crtnih-kod-slika/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/nodejs-citanje-qr-kodova-bar-kodova-slika/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/nodejs-lue-qr-koodit-viivakoodit-kuvasta/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/nodejs-las-qr-koder-streckkoder-bild/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/nodejs-doc-ma-qr-ma-vach-tu-anh/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/nodejs-gorselden-qr-kod-barkod-okuma/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/nodejs-anagnosi-qr-code-barcode-eikona/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/nodejs-chetene-qr-kod-barkod-ot-snimka/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/nodejs-chtenie-qr-kodov-shtrikhkodov-foto/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/nodejs-chytannia-qr-kodiv-shtrykhkodiv-foto/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/nodejs-read-qr-codes-barcodes-image/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="ta_IN">
+<meta property="og:title" content="Node.js: படத்திலிருந்து QR கோடு, பார்கோடு படிக்க">
+<meta property="og:description" content="படத்தில் உள்ள QR கோடு, பார்கோடுகளை JavaScript-இன் சில வரிகளில் படியுங்கள்: சர்வரிலும் சோதனையிலும். QR Code &amp; Barcode Scanner என்பது Node.js-க்கான இலவச npm தொகுப்பு.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/ta/videos/nodejs-read-qr-codes-barcodes-image/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-node.jpg">
+<meta property="og:image:alt" content="ஆரஞ்சு நிறப் பூனை ஒன்று வட்டமான சுஷி பெல்ட்டின் நடுவில் படுத்து, அதைப் பாதத்தால் பிடித்திருக்கிறது; அருகில் பெரிய QR கோடும் Node.js என்ற சொல்லும்.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Node.js: படத்திலிருந்து QR கோடு, பார்கோடு படிக்க">
+<meta name="twitter:description" content="படத்தில் உள்ள QR கோடு, பார்கோடுகளை JavaScript-இன் சில வரிகளில் படியுங்கள்: சர்வரிலும் சோதனையிலும். QR Code &amp; Barcode Scanner என்பது Node.js-க்கான இலவச npm தொகுப்பு.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-node.jpg">
+<meta name="twitter:image:alt" content="ஆரஞ்சு நிறப் பூனை ஒன்று வட்டமான சுஷி பெல்ட்டின் நடுவில் படுத்து, அதைப் பாதத்தால் பிடித்திருக்கிறது; அருகில் பெரிய QR கோடும் Node.js என்ற சொல்லும்.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/ta/#website", "url": "https://qrcode-ai-com.github.io/ta/", "name": "QR குறியீடு மற்றும் பார்கோடு ரீடர்", "inLanguage": "ta", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/ta/videos/nodejs-read-qr-codes-barcodes-image/#page", "url": "https://qrcode-ai-com.github.io/ta/videos/nodejs-read-qr-codes-barcodes-image/", "name": "Node.js: படத்திலிருந்து QR கோடு, பார்கோடு படிக்க", "description": "படத்தில் உள்ள QR கோடு, பார்கோடுகளை JavaScript-இன் சில வரிகளில் படியுங்கள்: சர்வரிலும் சோதனையிலும். QR Code & Barcode Scanner என்பது Node.js-க்கான இலவச npm தொகுப்பு.", "inLanguage": "ta", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/ta/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/ta/videos/nodejs-read-qr-codes-barcodes-image/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/ta/videos/nodejs-read-qr-codes-barcodes-image/#film", "name": "Node.js: படத்திலிருந்து QR கோடு, பார்கோடு படிக்க", "description": "படத்தில் உள்ள QR கோடு, பார்கோடுகளை JavaScript-இன் சில வரிகளில் படியுங்கள்: சர்வரிலும் சோதனையிலும். QR Code & Barcode Scanner என்பது Node.js-க்கான இலவச npm தொகுப்பு.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-node.jpg"], "uploadDate": "2026-12-27T08:41:04Z", "duration": "PT38S", "embedUrl": "https://www.youtube-nocookie.com/embed/pcKuvj0HXIY", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QR குறியீடு மற்றும் பார்கோடு ரீடர்", "item": "https://qrcode-ai-com.github.io/ta/"}, {"@type": "ListItem", "position": 2, "name": "QR கோடு, பார்கோடு ஸ்கேனர்: எல்லா வீடியோக்களும்", "item": "https://qrcode-ai-com.github.io/ta/videos/"}, {"@type": "ListItem", "position": 3, "name": "Node.js: படத்திலிருந்து QR கோடு, பார்கோடு படிக்க", "item": "https://qrcode-ai-com.github.io/ta/videos/nodejs-read-qr-codes-barcodes-image/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">உள்ளடக்கத்திற்குச் செல்</a>
+<header>
+<p class="brand"><a href="/ta/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR, பார்கோடு ரீடர்</span></a></p>
+<nav class="site" aria-label="தளம்">
+<ul>
+<li><a href="/ta/">முகப்பு</a></li>
+<li><a href="/ta/barcode-scanner-niruvuthal/">நிறுவுதல்</a></li>
+<li><a href="/ta/canva-qr-code-scan/">Canva வழிகாட்டி</a></li>
+<li><a href="/ta/padathil-qr-code-scan/">உதவி</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/ta/">டெமோ</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="மொழி">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">மொழி: </span>தமிழ்</summary>
+<ul>
+<li><a href="/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/nodejs-lees-qr-kodes-strepieskodes-prent/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/nodejs-baca-qr-code-barcode-gambar/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/nodejs-baca-kod-qr-kod-bar-imej/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/nodejs-llegir-codis-qr-barres-imatge/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/nodejs-qr-kody-carove-kody-z-obrazku/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/nodejs-laes-qr-koder-stregkoder-billede/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/nodejs-qr-code-barcode-aus-bild-lesen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/nodejs-leer-codigos-qr-y-de-barras-imagen/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/nodejs-lire-qr-code-code-barres-image/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/nodejs-lesa-qr-koda-strikamerki-mynd/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/nodejs-leggere-qr-code-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/nodejs-qr-bruksniniai-kodai-nuotraukose/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/nodejs-qr-kod-vonalkod-olvasasa-keprol/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/nodejs-qr-codes-barcodes-lezen-afbeelding/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/nodejs-les-qr-koder-strekkoder-bilde/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/nodejs-odczyt-kodow-qr-kreskowych-obraz/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/nodejs-ler-qr-code-codigo-de-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/nodejs-ler-qr-codes-codigos-de-barras-imagem/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/nodejs-citire-coduri-qr-coduri-de-bare/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/nodejs-qr-kody-ciarove-kody-z-obrazka/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/nodejs-branje-qr-kod-crtnih-kod-slika/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/nodejs-citanje-qr-kodova-bar-kodova-slika/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/nodejs-lue-qr-koodit-viivakoodit-kuvasta/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/nodejs-las-qr-koder-streckkoder-bild/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/nodejs-doc-ma-qr-ma-vach-tu-anh/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/nodejs-gorselden-qr-kod-barkod-okuma/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/nodejs-anagnosi-qr-code-barcode-eikona/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/nodejs-chetene-qr-kod-barkod-ot-snimka/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/nodejs-chtenie-qr-kodov-shtrikhkodov-foto/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/nodejs-chytannia-qr-kodiv-shtrykhkodiv-foto/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="ta" lang="ta" aria-current="true">தமிழ்</a></li>
+<li><a href="/th/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>Node.js-இல் படத்திலிருந்து QR கோடு, பார்கோடு படிப்பது எப்படி (இலவச npm தொகுப்பு)</h1>
+<p class="lead">படத்தில் உள்ள QR கோடு, பார்கோடுகளை JavaScript-இன் சில வரிகளில் படியுங்கள்: சர்வரிலும் சோதனையிலும். QR Code &amp; Barcode Scanner என்பது Node.js-க்கான இலவச npm தொகுப்பு.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1" title="Node.js: படத்திலிருந்து QR கோடு, பார்கோடு படிக்க" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">இது YouTube-இன் பிளேயர். இந்தப் பக்கம் திறந்ததும் உங்கள் உலாவி YouTube உடன் இணைகிறது. <a href="https://www.youtube.com/watch?v=pcKuvj0HXIY">வீடியோவை YouTube-இலும் பார்க்கலாம்</a>.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">வீடியோ, வரி வரியாக</h2>
+<p>ஒரு வரியைத் தேர்ந்தெடுத்தால் வீடியோ அங்கிருந்து தொடங்கும். இசை உண்டு, குரல் இல்லை. திரையில் உள்ள சொற்கள் ஆங்கிலத்தில் உள்ளன; வசனங்கள் தமிழில் வரும்.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>பூனையைச் சுற்றி, கடிகாரத்தைச் சுற்றி, உலகைச் சுற்றி: இசைக்கும் ஒரு பெல்ட்.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=3&amp;autoplay=1" target="film"><span class="film-time">0:03</span> <span>ஒவ்வொரு சுற்றிலும் இன்னொரு ஜோடி இசைக் கோல்கள் சேரும்.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=6&amp;autoplay=1" target="film"><span class="film-time">0:06</span> <span>நின்றது. பூனை பெல்ட்டைப் பிடித்திருக்கிறது.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=8&amp;autoplay=1" target="film"><span class="film-time">0:08</span> <span>ஒரே கட்டளை தொகுப்பை நிறுவும்.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=12&amp;autoplay=1" target="film"><span class="film-time">0:12</span> <span>JavaScript-இன் ஐந்து வரிகள் ஒரு படத்தைப் படிக்கும்.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>சீட்டின் கோடுகள் ஒலிக்கும்; பார்கோடு சொல்வது KEEP GOING.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>படத்தைப் படிக்கும்போதும் சர்வர் தொடர்ந்து பதிலளிக்கும்: TEDDY-17.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=24&amp;autoplay=1" target="film"><span class="film-time">0:24</span> <span>கண்காணிக்கும் கோப்புறை: ஏழு படங்கள், ஐந்து வடிவங்கள், ஏழு பதில்கள்.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=28&amp;autoplay=1" target="film"><span class="film-time">0:28</span> <span>சோதனை ஒவ்வொரு சுவரொட்டியையும் படிக்கும். இது சொல்வது CLOSED.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=31&amp;autoplay=1" target="film"><span class="film-time">0:31</span> <span>உங்கள் படங்கள் உங்கள் கணினியிலேயே. உங்கள் சுழற்சி தொடரும்.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=33&amp;autoplay=1" target="film"><span class="film-time">0:33</span> <span>Node.js-க்கான QR Code &amp; Barcode Scanner. இலவசம், திறந்த மூலம்.</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">படிப்படியாக</h2>
+<ol class="guide-steps">
+<li>தொகுப்பை நிறுவுங்கள், Node.js 18 அல்லது புதியது: npm install <a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">@qrcode-ai-com/qrcode-barcode-scanner</a></li>
+<li>படத்தின் பைட்டுகளைக் கொடுங்கள்: const report = await scan(photo);</li>
+<li>report.detections பாருங்கள்: content.text என்பது கோடின் உரை, symbology அதன் வடிவம்.</li>
+<li>படத்தில் கோடு இல்லையா? பட்டியல் காலியாக இருக்கும்; பிழை எழாது.</li>
+</ol>
+<div>
+<p>QR Code, Data Matrix, PDF417, Aztec, Code 128, EAN-13 உட்பட 20 வடிவங்களைப் படிக்கும். படம் பின்னணியில் படிக்கப்படும்: சர்வர் மற்றவர்களுக்குப் பதிலளிக்கும்.</p>
+<ul>
+<li><a href="https://qrcode-ai.com/ta-IN/qr-%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%81-%E0%AE%B8%E0%AF%8D%E0%AE%95%E0%AF%87%E0%AE%A9%E0%AE%B0%E0%AF%8D/sdk/nodejs">Node.js வழிகாட்டி</a></li>
+</ul>
+<p>ஸ்கேனர் உங்கள் நிரலுக்குள் இயங்கும்: Windows, Linux, macOS. பதிவேற்றம் இல்லை, API key இல்லை, கணக்கு இல்லை. இலவசம், திறந்த மூலம்.</p>
+<p><a class="guide-action" href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">இலவசமாக நிறுவுங்கள்</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">மேலும் வீடியோக்கள்</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-php-small.webp" width="720" height="405" loading="lazy" alt="சிவப்பு, வெள்ளை கட்டைகள் கொண்ட பியானோ மீது PHP எழுத்துகள்; அருகில் QR கோடு உள்ள கஃபே மேசையின் படம்.">
+<h3><a href="/ta/videos/php-read-qr-codes-barcodes-image/">PHP: படத்திலிருந்து QR கோடு, பார்கோடு படிக்க</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-dotnet-small.webp" width="720" height="405" loading="lazy" alt="நான்கு பச்சைக் கம்பிகள் ஒரு லேபிளின் QR கோடைச் சுற்றி # குறியை உருவாக்குகின்றன; கீழே ஒரு பார்கோடு. இடப்பக்கம் See sharp.">
+<h3><a href="/ta/videos/csharp-read-qr-codes-barcodes-image/">C#: படத்திலிருந்து QR கோடு, பார்கோடு படிக்க</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-rust-small.webp" width="720" height="405" loading="lazy" alt="சிறிய வண்ணக் கட்டங்களால் ஆன QR கோட்டின் மீது ஒரு துளி செர்ரி சாறு தெறிக்கிறது; சில கட்டங்களில் எழுத்துகள். இடப்பக்கம் Scan codes in Rust.">
+<h3><a href="/ta/videos/rust-read-qr-codes-barcodes-image/">Rust: படத்திலிருந்து QR கோடு, பார்கோடு படிக்க</a></h3>
+<p class="film-time">0:37</p>
+</li>
+</ul>
+<p class="films-all"><a href="/ta/videos/">எல்லா வீடியோக்களும்</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">குறியீடு படிக்க, உருவாக்க</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ta-IN/qr-%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%81-%E0%AE%B8%E0%AF%8D%E0%AE%95%E0%AF%87%E0%AE%A9%E0%AE%B0%E0%AF%8D">ஆன்லைன் QR கோடு ஸ்கேனர்</a></li>
+<li><a href="https://qrcode-ai.com/ta-IN/%E0%AE%AA%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%81-%E0%AE%B8%E0%AF%8D%E0%AE%95%E0%AF%87%E0%AE%A9%E0%AE%B0%E0%AF%8D">ஆன்லைன் பார்கோடு ஸ்கேனர்</a></li>
+<li><a href="https://qrcode-ai.com/ta-IN/qr-%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%81-%E0%AE%B8%E0%AF%8D%E0%AE%95%E0%AF%87%E0%AE%A9%E0%AE%B0%E0%AF%8D/app">QR கோடு ஸ்கேனர் செயலி</a></li>
+<li><a href="https://qrcode-ai.com/ta-IN/%E0%AE%AA%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%81-%E0%AE%B8%E0%AF%8D%E0%AE%95%E0%AF%87%E0%AE%A9%E0%AE%B0%E0%AF%8D/app">பார்கோடு ஸ்கேனர் செயலி</a></li>
+<li><a href="https://qrcode-ai.com/ta-IN/qr-code-generator">QR கோடு ஜெனரேட்டர்</a></li>
+<li><a href="https://qrcode-ai.com/ta-IN/%E0%AE%AA%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%81-%E0%AE%9C%E0%AF%86%E0%AE%A9%E0%AE%B0%E0%AF%87%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D">பார்கோடு ஜெனரேட்டர்</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">வழிகாட்டிகள்</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ta-IN/qr-%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%81-%E0%AE%B8%E0%AF%8D%E0%AE%95%E0%AF%87%E0%AE%A9%E0%AE%B0%E0%AF%8D/integrations">தளத்துக்கும் கருவிகளுக்கும் QR கோடு ஸ்கேனர்</a></li>
+<li><a href="https://qrcode-ai.com/ta-IN/%E0%AE%AA%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%81-%E0%AE%B8%E0%AF%8D%E0%AE%95%E0%AF%87%E0%AE%A9%E0%AE%B0%E0%AF%8D/integrations">தளத்துக்கும் கருவிகளுக்கும் பார்கோடு ஸ்கேனர்</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">சீட்டு, படங்கள், சுவரொட்டிகள் வீடியோவுக்கானவை; கோடுகள் நாங்கள் வரைந்தவை. முடிவுகள் Linux-இல் Node.js 24 உடன் 0.15.0 பதிப்பின் உண்மையான இயக்கங்கள். இசை வீடியோவுக்காக எழுதப்பட்டது: VSCO 2 Community Edition, VCSL (Versilian Studios, CC0), Karoryfer (CC0), D. Smolken ஒலிகள். OpenJS Foundation, npm உடன் தொடர்போ அங்கீகாரமோ இல்லை.</p>
+</main>
+<footer>
+<p>QR குறியீடு மற்றும் பார்கோடு ரீடர் ஒரு திறந்த மூல மென்பொருள். அதன் நிரல் <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.ta.md">GitHub களஞ்சியத்தில்</a> உள்ளது. இந்தத் தளம் <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a> கோப்புறையிலிருந்து உருவாக்கப்படுகிறது.</p>
+<p>சட்ட உரைகள் ஆங்கிலத்தில் மட்டுமே உள்ளன: <a href="/terms/" hreflang="en">உரிமங்கள்</a> · <a href="/privacy/" hreflang="en">தனியுரிமை</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/ta-IN">qrcode-ai.com</a>. இந்தப் பக்கத்தில் உள்ள பிளேயர் YouTube-இன் பிளேயர்; அது தன் சொந்த ஸ்கிரிப்ட்களை இயக்குகிறது.</p>
+</footer>
+</body>
+</html>
