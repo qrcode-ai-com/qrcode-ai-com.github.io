@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>VS Codeで画像のバーコードを読み取る方法 · QR Code AI</title>
+<meta name="description" content="プロジェクトの画像ファイルに入っているバーコードやQRコードを、エディターから離れずに読み取れます。QR Code &amp; Barcode Scannerは、VS Code用の無料の拡張機能です。">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/ja/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/strepieskode-in-prent-skandeer-vs-code/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/cara-scan-barcode-dari-gambar-vs-code/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/cara-imbas-kod-bar-daripada-gambar-vs-code/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/escanejar-codi-de-barres-vs-code/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/jak-nacist-carovy-kod-z-obrazku-vs-code/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/scan-stregkode-fra-billede-vs-code/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/barcode-aus-bild-auslesen-vs-code/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/leer-codigo-de-barras-de-una-imagen-vs-code/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/lire-code-barres-image-vs-code/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/skanna-strikamerki-af-mynd-vs-code/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/leggere-codice-a-barre-da-immagine-vs-code/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/nuskaityti-bruksnini-koda-vs-code/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/vonalkod-beolvasasa-keprol-vs-code/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/barcode-scannen-uit-afbeelding-vs-code/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/skann-strekkode-fra-bilde-vs-code/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/jak-zeskanowac-kod-kreskowy-z-obrazu-vs-code/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/como-ler-codigo-de-barras-de-imagem-vs-code/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/ler-codigo-de-barras-numa-imagem-vs-code/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/scanare-cod-de-bare-din-imagine-vs-code/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/ako-nacitat-ciarovy-kod-z-obrazka-vs-code/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/kako-prebrati-crtno-kodo-s-slike-vs-code/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/skeniranje-bar-koda-sa-slike-vs-code/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/lue-viivakoodi-kuvasta-vs-code/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/skanna-streckkod-fran-bild-vs-code/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/cach-quet-ma-vach-tu-anh-vs-code/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/gorselden-barkod-okuma-vs-code/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/sarosi-barcode-apo-eikona-vs-code/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/skanirane-na-barkod-ot-snimka-vs-code/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/schitat-shtrikhkod-s-kartinki-vs-code/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/zchytaty-shtrykhkod-iz-zobrazhennia-vs-code/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/scan-barcode-from-image-vs-code/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="VS Codeで画像のバーコードを読み取る方法">
+<meta property="og:description" content="プロジェクトの画像ファイルに入っているバーコードやQRコードを、エディターから離れずに読み取れます。QR Code &amp; Barcode Scannerは、VS Code用の無料の拡張機能です。">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/ja/videos/scan-barcode-from-image-vs-code/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-vscode.jpg">
+<meta property="og:image:alt" content="ブラッドオレンジソーダの缶と、コードの1行に入ったバーコードの番号。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VS Codeで画像のバーコードを読み取る方法">
+<meta name="twitter:description" content="プロジェクトの画像ファイルに入っているバーコードやQRコードを、エディターから離れずに読み取れます。QR Code &amp; Barcode Scannerは、VS Code用の無料の拡張機能です。">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-vscode.jpg">
+<meta name="twitter:image:alt" content="ブラッドオレンジソーダの缶と、コードの1行に入ったバーコードの番号。">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/ja/#website", "url": "https://qrcode-ai-com.github.io/ja/", "name": "QRコード読み取り・バーコードリーダー", "inLanguage": "ja", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/ja/videos/scan-barcode-from-image-vs-code/#page", "url": "https://qrcode-ai-com.github.io/ja/videos/scan-barcode-from-image-vs-code/", "name": "VS Codeで画像のバーコードを読み取る方法", "description": "プロジェクトの画像ファイルに入っているバーコードやQRコードを、エディターから離れずに読み取れます。QR Code & Barcode Scannerは、VS Code用の無料の拡張機能です。", "inLanguage": "ja", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/ja/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/ja/videos/scan-barcode-from-image-vs-code/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/ja/videos/scan-barcode-from-image-vs-code/#film", "name": "VS Codeで画像のバーコードを読み取る方法", "description": "プロジェクトの画像ファイルに入っているバーコードやQRコードを、エディターから離れずに読み取れます。QR Code & Barcode Scannerは、VS Code用の無料の拡張機能です。", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-vscode.jpg"], "uploadDate": "2026-12-27T00:59:19Z", "duration": "PT36S", "embedUrl": "https://www.youtube-nocookie.com/embed/4WcCA1qpAgY", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QRコード読み取り・バーコードリーダー", "item": "https://qrcode-ai-com.github.io/ja/"}, {"@type": "ListItem", "position": 2, "name": "QRコードとバーコードを画像から読む動画一覧", "item": "https://qrcode-ai-com.github.io/ja/videos/"}, {"@type": "ListItem", "position": 3, "name": "VS Codeで画像のバーコードを読み取る方法", "item": "https://qrcode-ai-com.github.io/ja/videos/scan-barcode-from-image-vs-code/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">本文へ移動</a>
+<header>
+<p class="brand"><a href="/ja/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR・バーコードリーダー</span></a></p>
+<nav class="site" aria-label="サイト">
+<ul>
+<li><a href="/ja/">ホーム</a></li>
+<li><a href="/ja/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB/">インストール</a></li>
+<li><a href="/ja/canva-%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/">Canvaガイド</a></li>
+<li><a href="/ja/%E4%BD%BF%E3%81%84%E6%96%B9/">ヘルプ</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/ja/">デモ</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="言語">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">言語: </span>日本語</summary>
+<ul>
+<li><a href="/videos/scan-barcode-from-image-vs-code/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/strepieskode-in-prent-skandeer-vs-code/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/cara-scan-barcode-dari-gambar-vs-code/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/cara-imbas-kod-bar-daripada-gambar-vs-code/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/escanejar-codi-de-barres-vs-code/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/jak-nacist-carovy-kod-z-obrazku-vs-code/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/scan-stregkode-fra-billede-vs-code/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/barcode-aus-bild-auslesen-vs-code/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/leer-codigo-de-barras-de-una-imagen-vs-code/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/lire-code-barres-image-vs-code/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/skanna-strikamerki-af-mynd-vs-code/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/leggere-codice-a-barre-da-immagine-vs-code/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/nuskaityti-bruksnini-koda-vs-code/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/vonalkod-beolvasasa-keprol-vs-code/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/barcode-scannen-uit-afbeelding-vs-code/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/skann-strekkode-fra-bilde-vs-code/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/jak-zeskanowac-kod-kreskowy-z-obrazu-vs-code/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/como-ler-codigo-de-barras-de-imagem-vs-code/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/ler-codigo-de-barras-numa-imagem-vs-code/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/scanare-cod-de-bare-din-imagine-vs-code/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/ako-nacitat-ciarovy-kod-z-obrazka-vs-code/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/kako-prebrati-crtno-kodo-s-slike-vs-code/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/skeniranje-bar-koda-sa-slike-vs-code/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/lue-viivakoodi-kuvasta-vs-code/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/skanna-streckkod-fran-bild-vs-code/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/cach-quet-ma-vach-tu-anh-vs-code/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/gorselden-barkod-okuma-vs-code/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/sarosi-barcode-apo-eikona-vs-code/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/skanirane-na-barkod-ot-snimka-vs-code/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/schitat-shtrikhkod-s-kartinki-vs-code/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/zchytaty-shtrykhkod-iz-zobrazhennia-vs-code/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/scan-barcode-from-image-vs-code/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/scan-barcode-from-image-vs-code/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/scan-barcode-from-image-vs-code/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/scan-barcode-from-image-vs-code/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/scan-barcode-from-image-vs-code/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/scan-barcode-from-image-vs-code/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/scan-barcode-from-image-vs-code/" hreflang="ja" lang="ja" aria-current="true">日本語</a></li>
+<li><a href="/zh-cn/videos/scan-barcode-from-image-vs-code/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/scan-barcode-from-image-vs-code/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>VS Codeで画像のバーコードやQRコードを読み取る方法（無料の拡張機能）</h1>
+<p class="lead">プロジェクトの画像ファイルに入っているバーコードやQRコードを、エディターから離れずに読み取れます。QR Code &amp; Barcode Scannerは、VS Code用の無料の拡張機能です。</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1" title="VS Codeで画像のバーコードを読み取る方法" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">プレーヤーはYouTubeのものです。このページを開くと、ブラウザがYouTubeに接続します。<a href="https://www.youtube.com/watch?v=4WcCA1qpAgY">YouTubeで動画を見る</a>こともできます。</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">動画の内容を1行ずつ</h2>
+<p>行を選ぶと、動画がそこから始まります。音楽だけで、音声の説明はありません。画面の文字は英語で、日本語字幕が付きます。</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>一日中、何行も何行も読んでいます。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=6&amp;autoplay=1" target="film"><span class="film-time">0:06</span> <span>コードの行を。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=9&amp;autoplay=1" target="film"><span class="film-time">0:09</span> <span>この商品には、バーコードの番号が必要です。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=11&amp;autoplay=1" target="film"><span class="film-time">0:11</span> <span>画像を右クリックして「QRコードとバーコードを読み取る」。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=13&amp;autoplay=1" target="film"><span class="film-time">0:13</span> <span>バーコードがテキストになります。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=15&amp;autoplay=1" target="film"><span class="film-time">0:15</span> <span>選んでコピーし、コードに貼り付けます。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=19&amp;autoplay=1" target="film"><span class="film-time">0:19</span> <span>図書館のラベル（Codabar）</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>薬の箱のData Matrix</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=23&amp;autoplay=1" target="film"><span class="film-time">0:23</span> <span>リフト券（Aztec）</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>色やロゴを入れたコード</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>イラストに溶け込んだコード</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=29&amp;autoplay=1" target="film"><span class="film-time">0:29</span> <span>読み取りは、自分のパソコンの中で。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=31&amp;autoplay=1" target="film"><span class="film-time">0:31</span> <span>QR Code &amp; Barcode Scanner。VS Code用の無料の拡張機能です。</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">手順</h2>
+<ol class="guide-steps">
+<li><a href="https://marketplace.visualstudio.com/items?itemName=qrcode-ai-com.qrcode-barcode-scanner" hreflang="en">Marketplace</a>か<a href="https://open-vsx.org/extension/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Open VSX</a>からインストールします。</li>
+<li>エクスプローラーで画像を右クリックして「QRコードとバーコードを読み取る」を選びます。</li>
+<li>コードを選ぶと正確なテキストがコピーされるので、ソースコードに貼り付けます。</li>
+</ol>
+<div>
+<p>20種類の形式に対応しています。商品のEAN-13、図書館ラベルのCodabar、薬の箱のData Matrix、リフト券のAztecのほか、好きな色やロゴを入れたQRコードや、イラストに溶け込んだコードも読み取ります。</p>
+<p>読み取りは自分のパソコンの中で行われ、オフラインでも使えます。アカウントは不要です。無料のオープンソースです。</p>
+<p><a class="guide-action" href="https://marketplace.visualstudio.com/items?itemName=qrcode-ai-com.qrcode-barcode-scanner" hreflang="en">無料でインストール</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">ほかの動画</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-firefox-small.webp" width="720" height="405" loading="lazy" alt="QRコードの入った紫色のコンサートのポスターと、ポインターの下にあるメニュー「この画像をスキャン」。">
+<h3><a href="/ja/videos/scan-qr-code-from-image-firefox/">Firefoxで画像のQRコードを読み取る方法</a></h3>
+<p class="film-time">0:32</p>
+</li>
+</ul>
+<p class="films-all"><a href="/ja/videos/">すべての動画</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">コードの読み取りと作成</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A">QRコード読み取り（オンライン）</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A">バーコード読み取り（オンライン）</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/app">QRコードリーダーのアプリ</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/app">バーコードリーダーのアプリ</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/QR%E3%82%B3%E3%83%BC%E3%83%89%E4%BD%9C%E6%88%90">QRコード作成</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E4%BD%9C%E6%88%90">バーコード作成</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">ガイド</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/integrations">サイトやツールに組み込むQRコード読み取り</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/integrations">サイトやツールに組み込むバーコード読み取り</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">動画に登場する飲み物、図書館、薬の箱、リフト券は、デモ用に作った架空のものです。この拡張機能は、Microsoftとは提携しておらず、承認も受けていません。</p>
+</main>
+<footer>
+<p>QRコード読み取り・バーコードリーダーはオープンソースです。ソースコードは<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.ja.md">GitHubのリポジトリ</a>で公開しています。このサイトは、その中の<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>から生成しています。</p>
+<p>法的な文書は英語のみです：<a href="/terms/" hreflang="en">ライセンス</a> · <a href="/privacy/" hreflang="en">プライバシー</a></p>
+<p>QR Code AI：<a href="https://qrcode-ai.com/ja-JP">qrcode-ai.com</a>。このページのプレーヤーはYouTubeのもので、独自のスクリプトを実行します。</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>VS Code में इमेज से बारकोड (Barcode) कैसे स्कैन करें · QR Code AI</title>
+<meta name="description" content="अपने प्रोजेक्ट की इमेज फ़ाइलों के बारकोड और QR कोड पढ़िए, एडिटर से बाहर निकले बिना। QR Code &amp; Barcode Scanner, VS Code के लिए एक मुफ़्त एक्सटेंशन है। हिंदी सबटाइटल के साथ।">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/hi/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/strepieskode-in-prent-skandeer-vs-code/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/cara-scan-barcode-dari-gambar-vs-code/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/cara-imbas-kod-bar-daripada-gambar-vs-code/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/escanejar-codi-de-barres-vs-code/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/jak-nacist-carovy-kod-z-obrazku-vs-code/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/scan-stregkode-fra-billede-vs-code/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/barcode-aus-bild-auslesen-vs-code/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/leer-codigo-de-barras-de-una-imagen-vs-code/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/lire-code-barres-image-vs-code/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/skanna-strikamerki-af-mynd-vs-code/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/leggere-codice-a-barre-da-immagine-vs-code/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/nuskaityti-bruksnini-koda-vs-code/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/vonalkod-beolvasasa-keprol-vs-code/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/barcode-scannen-uit-afbeelding-vs-code/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/skann-strekkode-fra-bilde-vs-code/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/jak-zeskanowac-kod-kreskowy-z-obrazu-vs-code/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/como-ler-codigo-de-barras-de-imagem-vs-code/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/ler-codigo-de-barras-numa-imagem-vs-code/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/scanare-cod-de-bare-din-imagine-vs-code/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/ako-nacitat-ciarovy-kod-z-obrazka-vs-code/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/kako-prebrati-crtno-kodo-s-slike-vs-code/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/skeniranje-bar-koda-sa-slike-vs-code/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/lue-viivakoodi-kuvasta-vs-code/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/skanna-streckkod-fran-bild-vs-code/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/cach-quet-ma-vach-tu-anh-vs-code/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/gorselden-barkod-okuma-vs-code/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/sarosi-barcode-apo-eikona-vs-code/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/skanirane-na-barkod-ot-snimka-vs-code/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/schitat-shtrikhkod-s-kartinki-vs-code/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/zchytaty-shtrykhkod-iz-zobrazhennia-vs-code/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/scan-barcode-from-image-vs-code/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="hi_IN">
+<meta property="og:title" content="VS Code में इमेज से बारकोड (Barcode) कैसे स्कैन करें">
+<meta property="og:description" content="अपने प्रोजेक्ट की इमेज फ़ाइलों के बारकोड और QR कोड पढ़िए, एडिटर से बाहर निकले बिना। QR Code &amp; Barcode Scanner, VS Code के लिए एक मुफ़्त एक्सटेंशन है। हिंदी सबटाइटल के साथ।">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/hi/videos/scan-barcode-from-image-vs-code/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-vscode.jpg">
+<meta property="og:image:alt" content="ब्लड ऑरेंज सोडा का एक कैन, और कोड की एक पंक्ति में उसके बारकोड का नंबर।">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VS Code में इमेज से बारकोड (Barcode) कैसे स्कैन करें">
+<meta name="twitter:description" content="अपने प्रोजेक्ट की इमेज फ़ाइलों के बारकोड और QR कोड पढ़िए, एडिटर से बाहर निकले बिना। QR Code &amp; Barcode Scanner, VS Code के लिए एक मुफ़्त एक्सटेंशन है। हिंदी सबटाइटल के साथ।">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-vscode.jpg">
+<meta name="twitter:image:alt" content="ब्लड ऑरेंज सोडा का एक कैन, और कोड की एक पंक्ति में उसके बारकोड का नंबर।">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/hi/#website", "url": "https://qrcode-ai-com.github.io/hi/", "name": "क्यूआर कोड और बारकोड स्कैनर", "inLanguage": "hi", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/hi/videos/scan-barcode-from-image-vs-code/#page", "url": "https://qrcode-ai-com.github.io/hi/videos/scan-barcode-from-image-vs-code/", "name": "VS Code में इमेज से बारकोड (Barcode) कैसे स्कैन करें", "description": "अपने प्रोजेक्ट की इमेज फ़ाइलों के बारकोड और QR कोड पढ़िए, एडिटर से बाहर निकले बिना। QR Code & Barcode Scanner, VS Code के लिए एक मुफ़्त एक्सटेंशन है। हिंदी सबटाइटल के साथ।", "inLanguage": "hi", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/hi/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/hi/videos/scan-barcode-from-image-vs-code/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/hi/videos/scan-barcode-from-image-vs-code/#film", "name": "VS Code में इमेज से बारकोड (Barcode) कैसे स्कैन करें", "description": "अपने प्रोजेक्ट की इमेज फ़ाइलों के बारकोड और QR कोड पढ़िए, एडिटर से बाहर निकले बिना। QR Code & Barcode Scanner, VS Code के लिए एक मुफ़्त एक्सटेंशन है। हिंदी सबटाइटल के साथ।", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-vscode.jpg"], "uploadDate": "2026-12-27T00:59:19Z", "duration": "PT36S", "embedUrl": "https://www.youtube-nocookie.com/embed/4WcCA1qpAgY", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "क्यूआर कोड और बारकोड स्कैनर", "item": "https://qrcode-ai-com.github.io/hi/"}, {"@type": "ListItem", "position": 2, "name": "इमेज से क्यूआर कोड और बारकोड स्कैन करने के वीडियो", "item": "https://qrcode-ai-com.github.io/hi/videos/"}, {"@type": "ListItem", "position": 3, "name": "VS Code में इमेज से बारकोड (Barcode) कैसे स्कैन करें", "item": "https://qrcode-ai-com.github.io/hi/videos/scan-barcode-from-image-vs-code/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">सीधे मुख्य सामग्री पर जाएँ</a>
+<header>
+<p class="brand"><a href="/hi/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>क्यूआर कोड और बारकोड स्कैनर</span></a></p>
+<nav class="site" aria-label="साइट">
+<ul>
+<li><a href="/hi/">होम</a></li>
+<li><a href="/hi/install-qr-code-scanner/">इंस्टॉल</a></li>
+<li><a href="/hi/canva-qr-code-scanner/">Canva गाइड</a></li>
+<li><a href="/hi/scan-qr-code-help/">मदद</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/hi/">डेमो</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="भाषा">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">भाषा: </span>हिन्दी</summary>
+<ul>
+<li><a href="/videos/scan-barcode-from-image-vs-code/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/strepieskode-in-prent-skandeer-vs-code/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/cara-scan-barcode-dari-gambar-vs-code/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/cara-imbas-kod-bar-daripada-gambar-vs-code/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/escanejar-codi-de-barres-vs-code/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/jak-nacist-carovy-kod-z-obrazku-vs-code/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/scan-stregkode-fra-billede-vs-code/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/barcode-aus-bild-auslesen-vs-code/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/leer-codigo-de-barras-de-una-imagen-vs-code/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/lire-code-barres-image-vs-code/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/skanna-strikamerki-af-mynd-vs-code/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/leggere-codice-a-barre-da-immagine-vs-code/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/nuskaityti-bruksnini-koda-vs-code/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/vonalkod-beolvasasa-keprol-vs-code/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/barcode-scannen-uit-afbeelding-vs-code/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/skann-strekkode-fra-bilde-vs-code/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/jak-zeskanowac-kod-kreskowy-z-obrazu-vs-code/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/como-ler-codigo-de-barras-de-imagem-vs-code/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/ler-codigo-de-barras-numa-imagem-vs-code/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/scanare-cod-de-bare-din-imagine-vs-code/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/ako-nacitat-ciarovy-kod-z-obrazka-vs-code/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/kako-prebrati-crtno-kodo-s-slike-vs-code/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/skeniranje-bar-koda-sa-slike-vs-code/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/lue-viivakoodi-kuvasta-vs-code/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/skanna-streckkod-fran-bild-vs-code/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/cach-quet-ma-vach-tu-anh-vs-code/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/gorselden-barkod-okuma-vs-code/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/sarosi-barcode-apo-eikona-vs-code/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/skanirane-na-barkod-ot-snimka-vs-code/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/schitat-shtrikhkod-s-kartinki-vs-code/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/zchytaty-shtrykhkod-iz-zobrazhennia-vs-code/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/scan-barcode-from-image-vs-code/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/scan-barcode-from-image-vs-code/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/scan-barcode-from-image-vs-code/" hreflang="hi" lang="hi" aria-current="true">हिन्दी</a></li>
+<li><a href="/ta/videos/scan-barcode-from-image-vs-code/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/scan-barcode-from-image-vs-code/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/scan-barcode-from-image-vs-code/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/scan-barcode-from-image-vs-code/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/scan-barcode-from-image-vs-code/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/scan-barcode-from-image-vs-code/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>VS Code में इमेज से बारकोड और QR कोड कैसे स्कैन करें (मुफ़्त एक्सटेंशन)</h1>
+<p class="lead">अपने प्रोजेक्ट की इमेज फ़ाइलों के बारकोड और QR कोड पढ़िए, एडिटर से बाहर निकले बिना। QR Code &amp; Barcode Scanner, VS Code के लिए एक मुफ़्त एक्सटेंशन है।</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=hi&amp;cc_lang_pref=hi&amp;cc_load_policy=1" title="VS Code में इमेज से बारकोड (Barcode) कैसे स्कैन करें" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">यह प्लेयर YouTube का है। यह पेज खुलते ही आपका ब्राउज़र YouTube से जुड़ जाता है। आप <a href="https://www.youtube.com/watch?v=4WcCA1qpAgY">वीडियो YouTube पर भी देख सकते हैं</a>।</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">वीडियो, एक-एक पंक्ति</h2>
+<p>किसी पंक्ति को चुनिए, वीडियो वहीं से शुरू होगा। इसमें संगीत है, आवाज़ नहीं। स्क्रीन पर शब्द अंग्रेज़ी में हैं और सबटाइटल हिंदी में।</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=hi&amp;cc_lang_pref=hi&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>आप दिन भर लाइनें पढ़ते हैं।</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=hi&amp;cc_lang_pref=hi&amp;cc_load_policy=1&amp;start=6&amp;autoplay=1" target="film"><span class="film-time">0:06</span> <span>कोड की लाइनें।</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=hi&amp;cc_lang_pref=hi&amp;cc_load_policy=1&amp;start=9&amp;autoplay=1" target="film"><span class="film-time">0:09</span> <span>इस प्रोडक्ट को उसका बारकोड नंबर चाहिए।</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=hi&amp;cc_lang_pref=hi&amp;cc_load_policy=1&amp;start=11&amp;autoplay=1" target="film"><span class="film-time">0:11</span> <span>इमेज पर राइट-क्लिक: “Scan QR codes and barcodes”।</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=hi&amp;cc_lang_pref=hi&amp;cc_load_policy=1&amp;start=13&amp;autoplay=1" target="film"><span class="film-time">0:13</span> <span>बारकोड टेक्स्ट बन जाता है।</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=hi&amp;cc_lang_pref=hi&amp;cc_load_policy=1&amp;start=15&amp;autoplay=1" target="film"><span class="film-time">0:15</span> <span>इसे चुनिए, फिर अपने कोड में पेस्ट कीजिए।</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=hi&amp;cc_lang_pref=hi&amp;cc_load_policy=1&amp;start=19&amp;autoplay=1" target="film"><span class="film-time">0:19</span> <span>लाइब्रेरी के लेबल (Codabar)</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=hi&amp;cc_lang_pref=hi&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>दवा के डिब्बे पर Data Matrix</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=hi&amp;cc_lang_pref=hi&amp;cc_load_policy=1&amp;start=23&amp;autoplay=1" target="film"><span class="film-time">0:23</span> <span>स्की पास (Aztec)</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=hi&amp;cc_lang_pref=hi&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>अपने रंगों और लोगो वाले कोड</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=hi&amp;cc_lang_pref=hi&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>चित्र में बने कोड</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=hi&amp;cc_lang_pref=hi&amp;cc_load_policy=1&amp;start=29&amp;autoplay=1" target="film"><span class="film-time">0:29</span> <span>स्कैन आपके कंप्यूटर पर ही होता है।</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=hi&amp;cc_lang_pref=hi&amp;cc_load_policy=1&amp;start=31&amp;autoplay=1" target="film"><span class="film-time">0:31</span> <span>QR Code &amp; Barcode Scanner। VS Code के लिए मुफ़्त एक्सटेंशन।</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">एक-एक चरण</h2>
+<ol class="guide-steps">
+<li>इसे <a href="https://marketplace.visualstudio.com/items?itemName=qrcode-ai-com.qrcode-barcode-scanner" hreflang="en">Marketplace</a> या <a href="https://open-vsx.org/extension/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Open VSX</a> से इंस्टॉल कीजिए।</li>
+<li>Explorer में किसी इमेज पर राइट-क्लिक कीजिए, फिर “Scan QR codes and barcodes” चुनिए।</li>
+<li>कोई कोड चुनकर उसका हूबहू टेक्स्ट कॉपी कीजिए, फिर उसे अपने सोर्स कोड में पेस्ट कीजिए।</li>
+</ol>
+<div>
+<p>यह 20 फ़ॉर्मैट पढ़ता है: प्रोडक्ट पर EAN-13, लाइब्रेरी के लेबल पर Codabar, दवा के डिब्बों पर Data Matrix, स्की पास पर Aztec, आपके रंगों और लोगो वाले QR कोड, और किसी चित्र में बने कोड।</p>
+<p>स्कैन आपके कंप्यूटर पर ही होता है और इंटरनेट के बिना भी चलता है। अकाउंट की ज़रूरत नहीं। मुफ़्त और ओपन सोर्स।</p>
+<p><a class="guide-action" href="https://marketplace.visualstudio.com/items?itemName=qrcode-ai-com.qrcode-barcode-scanner" hreflang="en">मुफ़्त इंस्टॉल कीजिए</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">और वीडियो</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-firefox-small.webp" width="720" height="405" loading="lazy" alt="बैंगनी रंग का कॉन्सर्ट पोस्टर, जिस पर QR कोड है, और पॉइंटर के नीचे मेनू का विकल्प “यह तस्वीर स्कैन करें”।">
+<h3><a href="/hi/videos/scan-qr-code-from-image-firefox/">Firefox में इमेज से क्यूआर कोड (QR Code) कैसे स्कैन करें</a></h3>
+<p class="film-time">0:32</p>
+</li>
+</ul>
+<p class="films-all"><a href="/hi/videos/">सभी वीडियो</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">कोड पढ़िए और बनाइए</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/hi-IN/%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%86%E0%A4%B0-%E0%A4%95%E0%A5%8B%E0%A4%A1-%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%88%E0%A4%A8%E0%A4%B0">ऑनलाइन क्यूआर कोड स्कैनर</a></li>
+<li><a href="https://qrcode-ai.com/hi-IN/%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A4%95%E0%A5%8B%E0%A4%A1-%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%88%E0%A4%A8%E0%A4%B0">ऑनलाइन बारकोड स्कैनर</a></li>
+<li><a href="https://qrcode-ai.com/hi-IN/%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%86%E0%A4%B0-%E0%A4%95%E0%A5%8B%E0%A4%A1-%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%88%E0%A4%A8%E0%A4%B0/app">क्यूआर कोड स्कैनर ऐप</a></li>
+<li><a href="https://qrcode-ai.com/hi-IN/%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A4%95%E0%A5%8B%E0%A4%A1-%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%88%E0%A4%A8%E0%A4%B0/app">बारकोड स्कैनर ऐप</a></li>
+<li><a href="https://qrcode-ai.com/hi-IN/qr-code-generator">क्यूआर कोड जनरेटर</a></li>
+<li><a href="https://qrcode-ai.com/hi-IN/%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A4%95%E0%A5%8B%E0%A4%A1-%E0%A4%9C%E0%A4%A8%E0%A4%B0%E0%A5%87%E0%A4%9F%E0%A4%B0">बारकोड जनरेटर</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">गाइड</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/hi-IN/%E0%A4%95%E0%A5%8D%E0%A4%AF%E0%A5%82%E0%A4%86%E0%A4%B0-%E0%A4%95%E0%A5%8B%E0%A4%A1-%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%88%E0%A4%A8%E0%A4%B0/integrations">आपकी साइट और टूल के लिए क्यूआर कोड स्कैनर</a></li>
+<li><a href="https://qrcode-ai.com/hi-IN/%E0%A4%AC%E0%A4%BE%E0%A4%B0%E0%A4%95%E0%A5%8B%E0%A4%A1-%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%88%E0%A4%A8%E0%A4%B0/integrations">आपकी साइट और टूल के लिए बारकोड स्कैनर</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">इस वीडियो में दिखे ड्रिंक, लाइब्रेरी, दवा का डिब्बा और स्की पास असली नहीं हैं, ये सिर्फ़ डेमो के लिए बनाए गए हैं। यह एक्सटेंशन न तो Microsoft से जुड़ा है, न ही उसके द्वारा अनुमोदित है।</p>
+</main>
+<footer>
+<p>क्यूआर कोड और बारकोड स्कैनर ओपन सोर्स है। इसका कोड <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.hi.md">GitHub रिपॉज़िटरी</a> में है और यह साइट <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a> फ़ोल्डर से बनती है।</p>
+<p>कानूनी जानकारी सिर्फ़ अंग्रेज़ी में है: <a href="/terms/" hreflang="en">लाइसेंस</a> · <a href="/privacy/" hreflang="en">निजता</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/hi-IN">qrcode-ai.com</a>। इस पेज का प्लेयर YouTube का है और अपनी स्क्रिप्ट चलाता है।</p>
+</footer>
+</body>
+</html>

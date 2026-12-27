@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Cách quét mã vạch từ ảnh trong VS Code · QR Code AI</title>
+<meta name="description" content="Đọc mã vạch và mã QR trong các tệp ảnh của dự án mà không cần rời trình soạn thảo. QR Code &amp; Barcode Scanner là tiện ích miễn phí cho VS Code.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/vi/video/cach-quet-ma-vach-tu-anh-vs-code/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/strepieskode-in-prent-skandeer-vs-code/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/cara-scan-barcode-dari-gambar-vs-code/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/cara-imbas-kod-bar-daripada-gambar-vs-code/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/escanejar-codi-de-barres-vs-code/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/jak-nacist-carovy-kod-z-obrazku-vs-code/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/scan-stregkode-fra-billede-vs-code/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/barcode-aus-bild-auslesen-vs-code/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/leer-codigo-de-barras-de-una-imagen-vs-code/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/lire-code-barres-image-vs-code/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/skanna-strikamerki-af-mynd-vs-code/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/leggere-codice-a-barre-da-immagine-vs-code/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/nuskaityti-bruksnini-koda-vs-code/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/vonalkod-beolvasasa-keprol-vs-code/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/barcode-scannen-uit-afbeelding-vs-code/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/skann-strekkode-fra-bilde-vs-code/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/jak-zeskanowac-kod-kreskowy-z-obrazu-vs-code/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/como-ler-codigo-de-barras-de-imagem-vs-code/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/ler-codigo-de-barras-numa-imagem-vs-code/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/scanare-cod-de-bare-din-imagine-vs-code/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/ako-nacitat-ciarovy-kod-z-obrazka-vs-code/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/kako-prebrati-crtno-kodo-s-slike-vs-code/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/skeniranje-bar-koda-sa-slike-vs-code/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/lue-viivakoodi-kuvasta-vs-code/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/skanna-streckkod-fran-bild-vs-code/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/cach-quet-ma-vach-tu-anh-vs-code/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/gorselden-barkod-okuma-vs-code/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/sarosi-barcode-apo-eikona-vs-code/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/skanirane-na-barkod-ot-snimka-vs-code/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/schitat-shtrikhkod-s-kartinki-vs-code/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/zchytaty-shtrykhkod-iz-zobrazhennia-vs-code/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/scan-barcode-from-image-vs-code/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/scan-barcode-from-image-vs-code/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Cách quét mã vạch từ ảnh trong VS Code">
+<meta property="og:description" content="Đọc mã vạch và mã QR trong các tệp ảnh của dự án mà không cần rời trình soạn thảo. QR Code &amp; Barcode Scanner là tiện ích miễn phí cho VS Code.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/vi/video/cach-quet-ma-vach-tu-anh-vs-code/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-vscode.jpg">
+<meta property="og:image:alt" content="Một lon nước ngọt cam đỏ và số mã vạch của nó trong một dòng mã.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cách quét mã vạch từ ảnh trong VS Code">
+<meta name="twitter:description" content="Đọc mã vạch và mã QR trong các tệp ảnh của dự án mà không cần rời trình soạn thảo. QR Code &amp; Barcode Scanner là tiện ích miễn phí cho VS Code.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-vscode.jpg">
+<meta name="twitter:image:alt" content="Một lon nước ngọt cam đỏ và số mã vạch của nó trong một dòng mã.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/vi/#website", "url": "https://qrcode-ai-com.github.io/vi/", "name": "Trình quét mã QR và mã vạch", "inLanguage": "vi", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/vi/video/cach-quet-ma-vach-tu-anh-vs-code/#page", "url": "https://qrcode-ai-com.github.io/vi/video/cach-quet-ma-vach-tu-anh-vs-code/", "name": "Cách quét mã vạch từ ảnh trong VS Code", "description": "Đọc mã vạch và mã QR trong các tệp ảnh của dự án mà không cần rời trình soạn thảo. QR Code & Barcode Scanner là tiện ích miễn phí cho VS Code.", "inLanguage": "vi", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/vi/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/vi/video/cach-quet-ma-vach-tu-anh-vs-code/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/vi/video/cach-quet-ma-vach-tu-anh-vs-code/#film", "name": "Cách quét mã vạch từ ảnh trong VS Code", "description": "Đọc mã vạch và mã QR trong các tệp ảnh của dự án mà không cần rời trình soạn thảo. QR Code & Barcode Scanner là tiện ích miễn phí cho VS Code.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-vscode.jpg"], "uploadDate": "2026-12-27T00:59:19Z", "duration": "PT36S", "embedUrl": "https://www.youtube-nocookie.com/embed/4WcCA1qpAgY", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trình quét mã QR và mã vạch", "item": "https://qrcode-ai-com.github.io/vi/"}, {"@type": "ListItem", "position": 2, "name": "Video hướng dẫn quét mã QR và mã vạch từ ảnh", "item": "https://qrcode-ai-com.github.io/vi/video/"}, {"@type": "ListItem", "position": 3, "name": "Cách quét mã vạch từ ảnh trong VS Code", "item": "https://qrcode-ai-com.github.io/vi/video/cach-quet-ma-vach-tu-anh-vs-code/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">Đến phần nội dung</a>
+<header>
+<p class="brand"><a href="/vi/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>Trình quét mã QR và mã vạch</span></a></p>
+<nav class="site" aria-label="Trang web">
+<ul>
+<li><a href="/vi/">Trang chủ</a></li>
+<li><a href="/vi/cai-dat-quet-ma-qr/">Cài đặt</a></li>
+<li><a href="/vi/quet-ma-qr-canva/">Hướng dẫn Canva</a></li>
+<li><a href="/vi/tro-giup-quet-ma-qr/">Trợ giúp</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/vi/">Bản thử</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Ngôn ngữ">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Ngôn ngữ: </span>Tiếng Việt</summary>
+<ul>
+<li><a href="/videos/scan-barcode-from-image-vs-code/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/strepieskode-in-prent-skandeer-vs-code/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/cara-scan-barcode-dari-gambar-vs-code/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/cara-imbas-kod-bar-daripada-gambar-vs-code/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/escanejar-codi-de-barres-vs-code/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/jak-nacist-carovy-kod-z-obrazku-vs-code/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/scan-stregkode-fra-billede-vs-code/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/barcode-aus-bild-auslesen-vs-code/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/leer-codigo-de-barras-de-una-imagen-vs-code/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/lire-code-barres-image-vs-code/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/skanna-strikamerki-af-mynd-vs-code/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/leggere-codice-a-barre-da-immagine-vs-code/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/nuskaityti-bruksnini-koda-vs-code/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/vonalkod-beolvasasa-keprol-vs-code/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/barcode-scannen-uit-afbeelding-vs-code/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/skann-strekkode-fra-bilde-vs-code/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/jak-zeskanowac-kod-kreskowy-z-obrazu-vs-code/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/como-ler-codigo-de-barras-de-imagem-vs-code/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/ler-codigo-de-barras-numa-imagem-vs-code/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/scanare-cod-de-bare-din-imagine-vs-code/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/ako-nacitat-ciarovy-kod-z-obrazka-vs-code/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/kako-prebrati-crtno-kodo-s-slike-vs-code/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/skeniranje-bar-koda-sa-slike-vs-code/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/lue-viivakoodi-kuvasta-vs-code/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/skanna-streckkod-fran-bild-vs-code/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/cach-quet-ma-vach-tu-anh-vs-code/" hreflang="vi" lang="vi" aria-current="true">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/gorselden-barkod-okuma-vs-code/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/sarosi-barcode-apo-eikona-vs-code/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/skanirane-na-barkod-ot-snimka-vs-code/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/schitat-shtrikhkod-s-kartinki-vs-code/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/zchytaty-shtrykhkod-iz-zobrazhennia-vs-code/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/scan-barcode-from-image-vs-code/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/scan-barcode-from-image-vs-code/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/scan-barcode-from-image-vs-code/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/scan-barcode-from-image-vs-code/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/scan-barcode-from-image-vs-code/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/scan-barcode-from-image-vs-code/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/scan-barcode-from-image-vs-code/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/scan-barcode-from-image-vs-code/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/scan-barcode-from-image-vs-code/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>Cách quét mã vạch và mã QR từ ảnh trong VS Code (tiện ích miễn phí)</h1>
+<p class="lead">Đọc mã vạch và mã QR trong các tệp ảnh của dự án mà không cần rời trình soạn thảo. QR Code &amp; Barcode Scanner là tiện ích miễn phí cho VS Code.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1" title="Cách quét mã vạch từ ảnh trong VS Code" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">Trình phát này là của YouTube. Trình duyệt của bạn kết nối với YouTube ngay khi trang này mở. Bạn cũng có thể <a href="https://www.youtube.com/watch?v=4WcCA1qpAgY">xem video trên YouTube</a>.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">Nội dung video từng dòng</h2>
+<p>Chọn một dòng để video bắt đầu từ đó. Video có nhạc, không có lời nói. Chữ trên màn hình là tiếng Anh, kèm phụ đề tiếng Việt.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>Cả ngày bạn đọc từng dòng một.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=6&amp;autoplay=1" target="film"><span class="film-time">0:06</span> <span>Từng dòng code.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=9&amp;autoplay=1" target="film"><span class="film-time">0:09</span> <span>Sản phẩm này còn thiếu số mã vạch.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=11&amp;autoplay=1" target="film"><span class="film-time">0:11</span> <span>Nhấp chuột phải vào ảnh: “Scan QR codes and barcodes”.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=13&amp;autoplay=1" target="film"><span class="film-time">0:13</span> <span>Mã vạch trở thành văn bản.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=15&amp;autoplay=1" target="film"><span class="film-time">0:15</span> <span>Chọn rồi dán vào mã nguồn của bạn.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=19&amp;autoplay=1" target="film"><span class="film-time">0:19</span> <span>Nhãn sách thư viện (Codabar)</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>Data Matrix trên hộp thuốc</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=23&amp;autoplay=1" target="film"><span class="film-time">0:23</span> <span>Vé trượt tuyết (Aztec)</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>Mã có màu sắc và logo riêng</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>Mã vẽ lồng trong tranh minh họa</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=29&amp;autoplay=1" target="film"><span class="film-time">0:29</span> <span>Ảnh được quét ngay trên máy của bạn.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/4WcCA1qpAgY?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=31&amp;autoplay=1" target="film"><span class="film-time">0:31</span> <span>QR Code &amp; Barcode Scanner. Tiện ích miễn phí cho VS Code.</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">Từng bước một</h2>
+<ol class="guide-steps">
+<li>Cài đặt từ <a href="https://marketplace.visualstudio.com/items?itemName=qrcode-ai-com.qrcode-barcode-scanner" hreflang="en">Marketplace</a> hoặc <a href="https://open-vsx.org/extension/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Open VSX</a>.</li>
+<li>Nhấp chuột phải vào ảnh trong Explorer rồi chọn “Scan QR codes and barcodes”.</li>
+<li>Chọn một mã để sao chép chính xác nội dung, rồi dán vào mã nguồn của bạn.</li>
+</ol>
+<div>
+<p>Tiện ích đọc được 20 định dạng: EAN-13 trên sản phẩm, Codabar trên nhãn sách thư viện, Data Matrix trên hộp thuốc, Aztec trên vé trượt tuyết, mã QR có màu sắc và logo riêng của bạn, và mã vẽ lồng trong tranh minh họa.</p>
+<p>Ảnh được quét ngay trên máy của bạn, không cần mạng. Không cần tài khoản. Miễn phí và mã nguồn mở.</p>
+<p><a class="guide-action" href="https://marketplace.visualstudio.com/items?itemName=qrcode-ai-com.qrcode-barcode-scanner" hreflang="en">Cài đặt miễn phí</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">Video khác</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-firefox-small.webp" width="720" height="405" loading="lazy" alt="Áp phích hòa nhạc màu tím có mã QR, và mục “Quét ảnh này” của trình đơn dưới con trỏ.">
+<h3><a href="/vi/video/cach-quet-ma-qr-tu-anh-firefox/">Cách quét mã QR từ ảnh trên web bằng Firefox</a></h3>
+<p class="film-time">0:32</p>
+</li>
+</ul>
+<p class="films-all"><a href="/vi/video/">Tất cả video</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">Quét và tạo mã</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/vi-VN/quet-ma-qr">Quét mã QR online</a></li>
+<li><a href="https://qrcode-ai.com/vi-VN/quet-ma-vach">Quét mã vạch online</a></li>
+<li><a href="https://qrcode-ai.com/vi-VN/quet-ma-qr/app">Ứng dụng quét mã QR</a></li>
+<li><a href="https://qrcode-ai.com/vi-VN/quet-ma-vach/app">Ứng dụng quét mã vạch</a></li>
+<li><a href="https://qrcode-ai.com/vi-VN/tao-ma-qr">Tạo mã QR</a></li>
+<li><a href="https://qrcode-ai.com/vi-VN/tao-ma-vach">Tạo mã vạch</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">Hướng dẫn</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/vi-VN/quet-ma-qr/integrations">Công cụ quét mã QR cho website và phần mềm của bạn</a></li>
+<li><a href="https://qrcode-ai.com/vi-VN/quet-ma-vach/integrations">Công cụ quét mã vạch cho website và phần mềm của bạn</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">Lon nước, thư viện, hộp thuốc và vé trượt tuyết trong video là hư cấu, được tạo ra để minh họa. Tiện ích này không liên kết với Microsoft và không được Microsoft chứng thực.</p>
+</main>
+<footer>
+<p>Trình quét mã QR và mã vạch là phần mềm mã nguồn mở. Mã nguồn nằm trong <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.vi.md">kho GitHub</a>, và trang web này được tạo từ thư mục <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>Văn bản pháp lý chỉ có bằng tiếng Anh: <a href="/terms/" hreflang="en">Giấy phép</a> · <a href="/privacy/" hreflang="en">Quyền riêng tư</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/vi-VN">qrcode-ai.com</a>. Trình phát trên trang này là của YouTube và chạy tập lệnh riêng của nó.</p>
+</footer>
+</body>
+</html>
