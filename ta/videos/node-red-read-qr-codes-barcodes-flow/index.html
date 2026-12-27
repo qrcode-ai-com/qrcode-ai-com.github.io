@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Node-RED: படத்தின் QR கோடு, பார்கோடு படிக்க · QR Code AI</title>
+<meta name="description" content="Node-RED flow-இல் QR கோடு, பார்கோடு படியுங்கள்: படம் உள்ளே போகும், உரை செய்தியாக வெளியே வரும். Node-RED இயங்கும் கணினியிலேயே படிக்கும். பதிவேற்றம், API key, கணக்கு வேண்டாம்.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/ta/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/node-red-lees-qr-kodes-strepieskodes/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/node-red-baca-qr-code-barcode/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/node-red-baca-kod-qr-kod-bar/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/node-red-llegir-codis-qr-barres/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/node-red-cteni-qr-kodu-carovych-kodu/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/node-red-laes-qr-koder-stregkoder/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/node-red-qr-codes-barcodes-auslesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/node-red-leer-codigos-qr-y-de-barras/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/node-red-lire-qr-codes-codes-barres/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/node-red-lesa-qr-koda-strikamerki/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/node-red-leggere-qr-code-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/node-red-qr-bruksniniu-kodu-nuskaitymas/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/node-red-qr-kod-vonalkod-beolvasas/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/node-red-qr-codes-barcodes-lezen/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/node-red-les-qr-koder-strekkoder/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/node-red-odczyt-kodow-qr-kreskowych/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/node-red-ler-qr-code-codigo-de-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/node-red-ler-qr-codes-codigos-de-barras/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/node-red-citire-coduri-qr-coduri-de-bare/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/node-red-citanie-qr-kodov-ciarovych-kodov/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/node-red-branje-qr-kod-crtnih-kod/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/node-red-citanje-qr-kodova-bar-kodova/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/node-red-lue-qr-koodit-viivakoodit/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/node-red-las-qr-koder-streckkoder/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/node-red-doc-ma-qr-ma-vach/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/node-red-qr-kod-barkod-okuma/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/node-red-anagnosi-qr-code-barcode/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/node-red-chetene-qr-kodove-barkodove/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/node-red-chtenie-qr-kodov-shtrikhkodov/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/node-red-chytannia-qr-kodiv-shtrykhkodiv/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/node-red-read-qr-codes-barcodes-flow/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="ta_IN">
+<meta property="og:title" content="Node-RED: படத்தின் QR கோடு, பார்கோடு படிக்க">
+<meta property="og:description" content="Node-RED flow-இல் QR கோடு, பார்கோடு படியுங்கள்: படம் உள்ளே போகும், உரை செய்தியாக வெளியே வரும். Node-RED இயங்கும் கணினியிலேயே படிக்கும். பதிவேற்றம், API key, கணக்கு வேண்டாம்.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/ta/videos/node-red-read-qr-codes-barcodes-flow/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-nodered.jpg">
+<meta property="og:image:alt" content="அட்டைப் பெட்டியில் உள்ள QR கோட்டின் ஓடுகள் புரண்டு ஒளிரும் மஞ்சள் எழுத்துகளாகின்றன, CLAY BOX. இடப்பக்கம் Red, Red, Read; கடைசியது பச்சை.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Node-RED: படத்தின் QR கோடு, பார்கோடு படிக்க">
+<meta name="twitter:description" content="Node-RED flow-இல் QR கோடு, பார்கோடு படியுங்கள்: படம் உள்ளே போகும், உரை செய்தியாக வெளியே வரும். Node-RED இயங்கும் கணினியிலேயே படிக்கும். பதிவேற்றம், API key, கணக்கு வேண்டாம்.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-nodered.jpg">
+<meta name="twitter:image:alt" content="அட்டைப் பெட்டியில் உள்ள QR கோட்டின் ஓடுகள் புரண்டு ஒளிரும் மஞ்சள் எழுத்துகளாகின்றன, CLAY BOX. இடப்பக்கம் Red, Red, Read; கடைசியது பச்சை.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/ta/#website", "url": "https://qrcode-ai-com.github.io/ta/", "name": "QR குறியீடு மற்றும் பார்கோடு ரீடர்", "inLanguage": "ta", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/ta/videos/node-red-read-qr-codes-barcodes-flow/#page", "url": "https://qrcode-ai-com.github.io/ta/videos/node-red-read-qr-codes-barcodes-flow/", "name": "Node-RED: படத்தின் QR கோடு, பார்கோடு படிக்க", "description": "Node-RED flow-இல் QR கோடு, பார்கோடு படியுங்கள்: படம் உள்ளே போகும், உரை செய்தியாக வெளியே வரும். Node-RED இயங்கும் கணினியிலேயே படிக்கும். பதிவேற்றம், API key, கணக்கு வேண்டாம்.", "inLanguage": "ta", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/ta/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/ta/videos/node-red-read-qr-codes-barcodes-flow/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/ta/videos/node-red-read-qr-codes-barcodes-flow/#film", "name": "Node-RED: படத்தின் QR கோடு, பார்கோடு படிக்க", "description": "Node-RED flow-இல் QR கோடு, பார்கோடு படியுங்கள்: படம் உள்ளே போகும், உரை செய்தியாக வெளியே வரும். Node-RED இயங்கும் கணினியிலேயே படிக்கும். பதிவேற்றம், API key, கணக்கு வேண்டாம்.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-nodered.jpg"], "uploadDate": "2026-12-27T06:27:25Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/CBAUPMfIxvM", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QR குறியீடு மற்றும் பார்கோடு ரீடர்", "item": "https://qrcode-ai-com.github.io/ta/"}, {"@type": "ListItem", "position": 2, "name": "QR கோடு, பார்கோடு ஸ்கேனர்: எல்லா வீடியோக்களும்", "item": "https://qrcode-ai-com.github.io/ta/videos/"}, {"@type": "ListItem", "position": 3, "name": "Node-RED: படத்தின் QR கோடு, பார்கோடு படிக்க", "item": "https://qrcode-ai-com.github.io/ta/videos/node-red-read-qr-codes-barcodes-flow/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">உள்ளடக்கத்திற்குச் செல்</a>
+<header>
+<p class="brand"><a href="/ta/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR, பார்கோடு ரீடர்</span></a></p>
+<nav class="site" aria-label="தளம்">
+<ul>
+<li><a href="/ta/">முகப்பு</a></li>
+<li><a href="/ta/barcode-scanner-niruvuthal/">நிறுவுதல்</a></li>
+<li><a href="/ta/canva-qr-code-scan/">Canva வழிகாட்டி</a></li>
+<li><a href="/ta/padathil-qr-code-scan/">உதவி</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/ta/">டெமோ</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="மொழி">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">மொழி: </span>தமிழ்</summary>
+<ul>
+<li><a href="/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/node-red-lees-qr-kodes-strepieskodes/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/node-red-baca-qr-code-barcode/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/node-red-baca-kod-qr-kod-bar/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/node-red-llegir-codis-qr-barres/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/node-red-cteni-qr-kodu-carovych-kodu/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/node-red-laes-qr-koder-stregkoder/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/node-red-qr-codes-barcodes-auslesen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/node-red-leer-codigos-qr-y-de-barras/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/node-red-lire-qr-codes-codes-barres/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/node-red-lesa-qr-koda-strikamerki/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/node-red-leggere-qr-code-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/node-red-qr-bruksniniu-kodu-nuskaitymas/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/node-red-qr-kod-vonalkod-beolvasas/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/node-red-qr-codes-barcodes-lezen/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/node-red-les-qr-koder-strekkoder/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/node-red-odczyt-kodow-qr-kreskowych/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/node-red-ler-qr-code-codigo-de-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/node-red-ler-qr-codes-codigos-de-barras/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/node-red-citire-coduri-qr-coduri-de-bare/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/node-red-citanie-qr-kodov-ciarovych-kodov/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/node-red-branje-qr-kod-crtnih-kod/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/node-red-citanje-qr-kodova-bar-kodova/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/node-red-lue-qr-koodit-viivakoodit/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/node-red-las-qr-koder-streckkoder/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/node-red-doc-ma-qr-ma-vach/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/node-red-qr-kod-barkod-okuma/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/node-red-anagnosi-qr-code-barcode/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/node-red-chetene-qr-kodove-barkodove/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/node-red-chtenie-qr-kodov-shtrikhkodov/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/node-red-chytannia-qr-kodiv-shtrykhkodiv/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="ta" lang="ta" aria-current="true">தமிழ்</a></li>
+<li><a href="/th/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>Node-RED flow-இல் QR கோடு, பார்கோடு படிப்பது எப்படி (இலவச node, API key வேண்டாம்)</h1>
+<p class="lead">Node-RED flow-க்குள் படம் அனுப்பி, அதிலுள்ள QR கோடு, பார்கோடு உரையைச் செய்தியாகப் பெறுங்கள். QR Code &amp; Barcode Scanner, Node-RED 4, 5-க்கான இலவச node.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1" title="Node-RED: படத்தின் QR கோடு, பார்கோடு படிக்க" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">இது YouTube-இன் பிளேயர். இந்தப் பக்கம் திறந்ததும் உங்கள் உலாவி YouTube உடன் இணைகிறது. <a href="https://www.youtube.com/watch?v=CBAUPMfIxvM">வீடியோவை YouTube-இலும் பார்க்கலாம்</a>.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">வீடியோ, வரி வரியாக</h2>
+<p>ஒரு வரியைத் தேர்ந்தெடுத்தால் வீடியோ அங்கிருந்து தொடங்கும். இசை உண்டு, குரல் இல்லை. திரையில் உள்ள சொற்கள் ஆங்கிலத்தில் உள்ளன; வசனங்கள் தமிழில் வரும்.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>சிவப்பு. சிவப்பு. சிவப்பு.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=3&amp;autoplay=1" target="film"><span class="film-time">0:03</span> <span>எங்கும் சிவப்பு. கடைசியில் ஒரு விளக்கு: இன்னும் எதுவும் படிக்கப்படவில்லை.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>படித்தாயிற்று: கோடு படிக்கப்பட்டது, விளக்கு பச்சையாகிறது.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=10&amp;autoplay=1" target="film"><span class="film-time">0:10</span> <span>ஒரு பெட்டியின் படம் flow-க்குள் வருகிறது.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=11&amp;autoplay=1" target="film"><span class="film-time">0:11</span> <span>அது ஒரே node-க்குச் செல்கிறது: “qr &amp; barcode scan”.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=13&amp;autoplay=1" target="film"><span class="film-time">0:13</span> <span>பெட்டியின் கோடு அதன் உரையாகிறது: CLAY BOX 0427.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>உரை ஒரு செய்தி. debug பலகம் அதைக் காட்டுகிறது.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=19&amp;autoplay=1" target="film"><span class="film-time">0:19</span> <span>இன்றைய பட்டியலில் உள்ளதா? ஆம்: விளக்கு பச்சையாகிறது.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>ஷட்டர் மேலே, பெட்டி உள்ளே.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=23&amp;autoplay=1" target="film"><span class="film-time">0:23</span> <span>ஒரு படம், ஒன்பது கோடுகள்.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=24&amp;autoplay=1" target="film"><span class="film-time">0:24</span> <span>இல்லாதது: HINGES (கீல்கள்).</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>பசுமைக்குடிலில், எவ்வளவு நீர் எனக் கோடு சொல்கிறது: 200 ml.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>144 தோட்டக் குள்ளர்கள்: பட்டியலில் இல்லை. விளக்கு சிவப்பாகவே உள்ளது.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=30&amp;autoplay=1" target="film"><span class="film-time">0:30</span> <span>படம் இங்கேயே. உரை தொடர்கிறது. பதிவேற்றம் இல்லை. API key இல்லை.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=ta&amp;cc_lang_pref=ta&amp;cc_load_policy=1&amp;start=32&amp;autoplay=1" target="film"><span class="film-time">0:32</span> <span>QR Code &amp; Barcode Scanner. Node-RED-க்கு.</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">படிப்படியாக</h2>
+<ol class="guide-steps">
+<li>Node-RED எடிட்டரில் மெனு, பிறகு “Manage palette”, பிறகு “Install”. qrcode-barcode-scanner தேடி <a href="https://flows.nodered.org/node/@qrcode-ai-com/node-red-qrcode-barcode-scanner" hreflang="en">@qrcode-ai-com/node-red-qrcode-barcode-scanner</a> நிறுவுங்கள்.</li>
+<li>படம் தரும் node-க்குப் பின் “qr &amp; barcode scan” node-ஐ இணையுங்கள்: HTTP, கோப்பு, கேமரா அல்லது MQTT.</li>
+<li>Deploy செய்து படம் அனுப்புங்கள். msg.texts-இல் உரை, msg.codes-இல் வகை இருக்கும்.</li>
+<li>அடுத்ததை இணையுங்கள்: பட்டியல் சோதனை, விளக்கு, தரவுத்தளம், செய்தி.</li>
+</ol>
+<div>
+<p>ஒரே படத்தில் பல கோடுகள் இருக்கலாம்: வீடியோவில் ஒரு அலமாரிப் படம் ஒன்பது தரும் (QR, Code 128, Data Matrix, Aztec).</p>
+<ul>
+<li><a href="https://qrcode-ai.com/ta-IN/qr-%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%81-%E0%AE%B8%E0%AF%8D%E0%AE%95%E0%AF%87%E0%AE%A9%E0%AE%B0%E0%AF%8D/integrations/node-red">வழிகாட்டி</a></li>
+</ul>
+<p>Node-RED இயங்கும் கணினியிலேயே படிக்கும். பதிவேற்றம், API key, கணக்கு வேண்டாம். இலவசம், திறந்த மூலம்.</p>
+<p><a class="guide-action" href="https://flows.nodered.org/node/@qrcode-ai-com/node-red-qrcode-barcode-scanner" hreflang="en">இலவசமாக நிறுவுங்கள்</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">மேலும் வீடியோக்கள்</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-rust-small.webp" width="720" height="405" loading="lazy" alt="சிறிய வண்ணக் கட்டங்களால் ஆன QR கோட்டின் மீது ஒரு துளி செர்ரி சாறு தெறிக்கிறது; சில கட்டங்களில் எழுத்துகள். இடப்பக்கம் Scan codes in Rust.">
+<h3><a href="/ta/videos/rust-read-qr-codes-barcodes-image/">Rust: படத்திலிருந்து QR கோடு, பார்கோடு படிக்க</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-http-small.webp" width="720" height="405" loading="lazy" alt="மாதுளைப் பெட்டியின் புகைப்படம் பித்தளைத் துளைக்குள் செல்கிறது; அதன் QR கோடு உரை CRATE-0427 சிவப்புப் பட்டையில் வெளிவருகிறது.">
+<h3><a href="/ta/videos/self-hosted-qr-code-scanner-api-docker/">Docker: உங்கள் சர்வரில் QR கோடு ஸ்கேனர் API அமைக்க</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="இருண்ட குறிப்பில் நான்கு புத்தகங்களின் புகைப்படம்: QR கோடுகள், பார்கோடின் நிறங்கள் பறந்து உரை வரிகளாக மாறுகின்றன.">
+<h3><a href="/ta/videos/scan-qr-code-from-image-obsidian/">Obsidian: படத்திலிருந்து QR கோடு ஸ்கேன் செய்யும் முறை</a></h3>
+<p class="film-time">0:36</p>
+</li>
+</ul>
+<p class="films-all"><a href="/ta/videos/">எல்லா வீடியோக்களும்</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">குறியீடு படிக்க, உருவாக்க</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ta-IN/qr-%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%81-%E0%AE%B8%E0%AF%8D%E0%AE%95%E0%AF%87%E0%AE%A9%E0%AE%B0%E0%AF%8D">ஆன்லைன் QR கோடு ஸ்கேனர்</a></li>
+<li><a href="https://qrcode-ai.com/ta-IN/%E0%AE%AA%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%81-%E0%AE%B8%E0%AF%8D%E0%AE%95%E0%AF%87%E0%AE%A9%E0%AE%B0%E0%AF%8D">ஆன்லைன் பார்கோடு ஸ்கேனர்</a></li>
+<li><a href="https://qrcode-ai.com/ta-IN/qr-%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%81-%E0%AE%B8%E0%AF%8D%E0%AE%95%E0%AF%87%E0%AE%A9%E0%AE%B0%E0%AF%8D/app">QR கோடு ஸ்கேனர் செயலி</a></li>
+<li><a href="https://qrcode-ai.com/ta-IN/%E0%AE%AA%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%81-%E0%AE%B8%E0%AF%8D%E0%AE%95%E0%AF%87%E0%AE%A9%E0%AE%B0%E0%AF%8D/app">பார்கோடு ஸ்கேனர் செயலி</a></li>
+<li><a href="https://qrcode-ai.com/ta-IN/qr-code-generator">QR கோடு ஜெனரேட்டர்</a></li>
+<li><a href="https://qrcode-ai.com/ta-IN/%E0%AE%AA%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%81-%E0%AE%9C%E0%AF%86%E0%AE%A9%E0%AE%B0%E0%AF%87%E0%AE%9F%E0%AF%8D%E0%AE%9F%E0%AE%B0%E0%AF%8D">பார்கோடு ஜெனரேட்டர்</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">வழிகாட்டிகள்</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ta-IN/qr-%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%81-%E0%AE%B8%E0%AF%8D%E0%AE%95%E0%AF%87%E0%AE%A9%E0%AE%B0%E0%AF%8D/integrations">தளத்துக்கும் கருவிகளுக்கும் QR கோடு ஸ்கேனர்</a></li>
+<li><a href="https://qrcode-ai.com/ta-IN/%E0%AE%AA%E0%AE%BE%E0%AE%B0%E0%AF%8D%E0%AE%95%E0%AF%8B%E0%AE%9F%E0%AF%81-%E0%AE%B8%E0%AF%8D%E0%AE%95%E0%AF%87%E0%AE%A9%E0%AE%B0%E0%AF%8D/integrations">தளத்துக்கும் கருவிகளுக்கும் பார்கோடு ஸ்கேனர்</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">பெட்டி, அலமாரி, பசுமைக்குடில், குள்ளர் டெமோ படங்கள்; கோடுகள் நாங்கள் வரைந்தவை. Node-கள், உரைகள் Node-RED 5.0.12-இல் பதிப்பு 0.1.8-இன் உண்மையான இயக்கங்கள்; விளக்கு, ஷட்டர், மணி, நீர் வரையப்பட்டவை. Node-RED, OpenJS Foundation உடன் தொடர்போ அங்கீகாரமோ இல்லை.</p>
+</main>
+<footer>
+<p>QR குறியீடு மற்றும் பார்கோடு ரீடர் ஒரு திறந்த மூல மென்பொருள். அதன் நிரல் <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.ta.md">GitHub களஞ்சியத்தில்</a> உள்ளது. இந்தத் தளம் <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a> கோப்புறையிலிருந்து உருவாக்கப்படுகிறது.</p>
+<p>சட்ட உரைகள் ஆங்கிலத்தில் மட்டுமே உள்ளன: <a href="/terms/" hreflang="en">உரிமங்கள்</a> · <a href="/privacy/" hreflang="en">தனியுரிமை</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/ta-IN">qrcode-ai.com</a>. இந்தப் பக்கத்தில் உள்ள பிளேயர் YouTube-இன் பிளேயர்; அது தன் சொந்த ஸ்கிரிப்ட்களை இயக்குகிறது.</p>
+</footer>
+</body>
+</html>

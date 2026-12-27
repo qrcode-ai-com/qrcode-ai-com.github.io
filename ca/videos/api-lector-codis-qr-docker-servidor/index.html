@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>API per llegir codis QR al teu servidor: Docker · QR Code AI</title>
+<meta name="description" content="Llegeix codis QR i de barres al teu propi servidor amb Docker: envies una foto i en reps el text en JSON. Gratuït i de codi obert. Amb subtítols.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/ca/videos/api-lector-codis-qr-docker-servidor/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/eie-qr-kode-skandeerder-api-docker/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/api-pembaca-qr-code-docker-server-sendiri/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/api-pembaca-kod-qr-docker-pelayan-sendiri/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/api-lector-codis-qr-docker-servidor/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/api-ctecka-qr-kodu-docker-vlastni-server/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/qr-kodescanner-api-docker-egen-server/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/qr-code-scanner-api-docker-selbst-hosten/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/api-lector-codigos-qr-docker-servidor/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/api-lecture-qr-code-docker-auto-hebergee/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/qr-kodaskanni-api-docker-eigin-thjonn/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/api-lettore-qr-code-docker-server/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/qr-kodu-skaitytuvo-api-docker-serveryje/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/qr-kod-olvaso-api-docker-sajat-szerver/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/qr-code-scanner-api-docker-zelf-hosten/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/qr-kodeskanner-api-docker-egen-server/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/api-skaner-kodow-qr-docker-wlasny-serwer/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/api-leitor-qr-code-docker-servidor/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/api-ler-qr-code-docker-no-seu-servidor/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/api-citire-coduri-qr-docker-server/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/api-citacka-qr-kodov-docker-vlastny-server/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/api-bralnik-kod-qr-docker-streznik/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/api-citac-qr-kodova-docker-server/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/qr-koodinlukija-api-docker-oma-palvelin/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/qr-kodlasare-api-docker-egen-server/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/api-doc-ma-qr-docker-may-chu-rieng/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/docker-qr-kod-okuyucu-api-sunucu/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/api-anagnosis-qr-code-docker-server/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/api-chetene-qr-kodove-docker-sarvar/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/api-chteniya-qr-kodov-docker-svoy-server/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/api-chytannya-qr-kodiv-docker-sviy-server/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/self-hosted-qr-code-scanner-api-docker/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="ca_ES">
+<meta property="og:title" content="API per llegir codis QR al teu servidor: Docker">
+<meta property="og:description" content="Llegeix codis QR i de barres al teu propi servidor amb Docker: envies una foto i en reps el text en JSON. Gratuït i de codi obert. Amb subtítols.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/ca/videos/api-lector-codis-qr-docker-servidor/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-http.jpg">
+<meta property="og:image:alt" content="Una foto d’una caixa de magranes entra per una ranura de llautó, i CRATE-0427, el text del seu codi QR, surt en una tira vermella.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="API per llegir codis QR al teu servidor: Docker">
+<meta name="twitter:description" content="Llegeix codis QR i de barres al teu propi servidor amb Docker: envies una foto i en reps el text en JSON. Gratuït i de codi obert. Amb subtítols.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-http.jpg">
+<meta name="twitter:image:alt" content="Una foto d’una caixa de magranes entra per una ranura de llautó, i CRATE-0427, el text del seu codi QR, surt en una tira vermella.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/ca/#website", "url": "https://qrcode-ai-com.github.io/ca/", "name": "Lector de codis QR i de barres", "inLanguage": "ca", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/ca/videos/api-lector-codis-qr-docker-servidor/#page", "url": "https://qrcode-ai-com.github.io/ca/videos/api-lector-codis-qr-docker-servidor/", "name": "API per llegir codis QR al teu servidor: Docker", "description": "Llegeix codis QR i de barres al teu propi servidor amb Docker: envies una foto i en reps el text en JSON. Gratuït i de codi obert. Amb subtítols.", "inLanguage": "ca", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/ca/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/ca/videos/api-lector-codis-qr-docker-servidor/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/ca/videos/api-lector-codis-qr-docker-servidor/#film", "name": "API per llegir codis QR al teu servidor: Docker", "description": "Llegeix codis QR i de barres al teu propi servidor amb Docker: envies una foto i en reps el text en JSON. Gratuït i de codi obert. Amb subtítols.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-http.jpg"], "uploadDate": "2026-12-27T05:58:02Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/OU9zu_WBAfg", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Lector de codis QR i de barres", "item": "https://qrcode-ai-com.github.io/ca/"}, {"@type": "ListItem", "position": 2, "name": "Escàner de codis QR i de barres: els vídeos", "item": "https://qrcode-ai-com.github.io/ca/videos/"}, {"@type": "ListItem", "position": 3, "name": "API per llegir codis QR al teu servidor: Docker", "item": "https://qrcode-ai-com.github.io/ca/videos/api-lector-codis-qr-docker-servidor/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">Ves al contingut</a>
+<header>
+<p class="brand"><a href="/ca/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>Lector de codis QR i de barres</span></a></p>
+<nav class="site" aria-label="Lloc web">
+<ul>
+<li><a href="/ca/">Inici</a></li>
+<li><a href="/ca/installar-lector-codis-de-barres/">Instal·lació</a></li>
+<li><a href="/ca/escanejar-codi-qr-canva/">Guia de Canva</a></li>
+<li><a href="/ca/escanejar-codi-qr-imatge/">Ajuda</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/ca/">Demo</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Idioma">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Idioma: </span>Català</summary>
+<ul>
+<li><a href="/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/eie-qr-kode-skandeerder-api-docker/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/api-pembaca-qr-code-docker-server-sendiri/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/api-pembaca-kod-qr-docker-pelayan-sendiri/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/api-lector-codis-qr-docker-servidor/" hreflang="ca" lang="ca" aria-current="true">Català</a></li>
+<li><a href="/cs/videa/api-ctecka-qr-kodu-docker-vlastni-server/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/qr-kodescanner-api-docker-egen-server/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/qr-code-scanner-api-docker-selbst-hosten/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/api-lector-codigos-qr-docker-servidor/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/api-lecture-qr-code-docker-auto-hebergee/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/qr-kodaskanni-api-docker-eigin-thjonn/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/api-lettore-qr-code-docker-server/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/qr-kodu-skaitytuvo-api-docker-serveryje/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/qr-kod-olvaso-api-docker-sajat-szerver/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/qr-code-scanner-api-docker-zelf-hosten/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/qr-kodeskanner-api-docker-egen-server/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/api-skaner-kodow-qr-docker-wlasny-serwer/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/api-leitor-qr-code-docker-servidor/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/api-ler-qr-code-docker-no-seu-servidor/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/api-citire-coduri-qr-docker-server/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/api-citacka-qr-kodov-docker-vlastny-server/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/api-bralnik-kod-qr-docker-streznik/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/api-citac-qr-kodova-docker-server/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/qr-koodinlukija-api-docker-oma-palvelin/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/qr-kodlasare-api-docker-egen-server/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/api-doc-ma-qr-docker-may-chu-rieng/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/docker-qr-kod-okuyucu-api-sunucu/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/api-anagnosis-qr-code-docker-server/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/api-chetene-qr-kodove-docker-sarvar/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/api-chteniya-qr-kodov-docker-svoy-server/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/api-chytannya-qr-kodiv-docker-sviy-server/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>API per llegir codis QR i de barres al teu servidor amb Docker (contenidor gratuït)</h1>
+<p class="lead">Envia una foto al teu propi servidor i rep el text dels seus codis QR i de barres, en JSON. QR Code &amp; Barcode Scanner és un contenidor gratuït amb una API HTTP.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=ca&amp;cc_lang_pref=ca&amp;cc_load_policy=1" title="API per llegir codis QR al teu servidor: Docker" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">El reproductor és de YouTube. El teu navegador es connecta a YouTube quan s’obre aquesta pàgina. També pots <a href="https://www.youtube.com/watch?v=OU9zu_WBAfg">veure el vídeo a YouTube</a>.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">El vídeo, línia a línia</h2>
+<p>Tria una línia perquè el vídeo comenci allà. Hi ha música i cap veu. Les paraules de la pantalla són en anglès, amb subtítols en català.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=ca&amp;cc_lang_pref=ca&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>Una cosa entra.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=ca&amp;cc_lang_pref=ca&amp;cc_load_policy=1&amp;start=1&amp;autoplay=1" target="film"><span class="film-time">0:01</span> <span>Una altra surt.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=ca&amp;cc_lang_pref=ca&amp;cc_load_policy=1&amp;start=2&amp;autoplay=1" target="film"><span class="film-time">0:02</span> <span>Entra blat, surt farina. Entra un rodet, surt una foto.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=ca&amp;cc_lang_pref=ca&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>Entra una foto, surt el seu text, en JSON.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=ca&amp;cc_lang_pref=ca&amp;cc_load_policy=1&amp;start=10&amp;autoplay=1" target="film"><span class="film-time">0:10</span> <span>Una sola ordre engega l’escàner en un contenidor, al teu propi ordinador.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=ca&amp;cc_lang_pref=ca&amp;cc_load_policy=1&amp;start=13&amp;autoplay=1" target="film"><span class="film-time">0:13</span> <span>Ja està a punt.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=ca&amp;cc_lang_pref=ca&amp;cc_load_policy=1&amp;start=14&amp;autoplay=1" target="film"><span class="film-time">0:14</span> <span>Envia una foto amb curl.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=ca&amp;cc_lang_pref=ca&amp;cc_load_policy=1&amp;start=16&amp;autoplay=1" target="film"><span class="film-time">0:16</span> <span>CRATE-0427: el text del seu codi QR.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=ca&amp;cc_lang_pref=ca&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>Vuit fotos de mercaderia rebuda, vuit files en una taula.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=ca&amp;cc_lang_pref=ca&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>Sis factures: cadascuna rep el número escrit al seu propi codi.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=ca&amp;cc_lang_pref=ca&amp;cc_load_policy=1&amp;start=24&amp;autoplay=1" target="film"><span class="film-time">0:24</span> <span>Entra una foto. Surten sis respostes.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=ca&amp;cc_lang_pref=ca&amp;cc_load_policy=1&amp;start=29&amp;autoplay=1" target="film"><span class="film-time">0:29</span> <span>No guarda cap imatge.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=ca&amp;cc_lang_pref=ca&amp;cc_load_policy=1&amp;start=30&amp;autoplay=1" target="film"><span class="film-time">0:30</span> <span>No contacta amb ningú.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=ca&amp;cc_lang_pref=ca&amp;cc_load_policy=1&amp;start=32&amp;autoplay=1" target="film"><span class="film-time">0:32</span> <span>QR Code &amp; Barcode Scanner, en un contenidor. Gratuït i de codi obert.</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">Pas a pas</h2>
+<ol class="guide-steps">
+<li>Engega’l: <a href="https://qrcode-ai.com/ca-ES/esc%C3%A0ner-codis-qr/docker">docker run</a> --rm --read-only --cap-drop ALL --security-opt no-new-privileges --publish 127.0.0.1:8080:8080 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http" hreflang="en">ghcr.io/qrcode-ai-com/qrcode-barcode-scanner-http:0.1.10</a></li>
+<li>Envia una imatge: curl -F image=@photo.jpg http://localhost:8080/scan</li>
+<li>Llegeix la resposta JSON: el format, el text exacte i la posició de cada codi trobat a la foto.</li>
+</ol>
+<div>
+<p>Llegeix 20 formats, entre ells codis QR, EAN-13 als productes, Code 128 a les etiquetes, Data Matrix, Aztec i PDF417. Fes-lo servir per omplir una taula d’entrades de mercaderia, posar nom a les factures o revisar una pàgina de codis abans d’imprimir-la.</p>
+<ul>
+<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/distribution/http/README.md" hreflang="en">Totes les opcions i els límits</a></li>
+</ul>
+<p>El contenidor no guarda cap imatge i no fa cap petició cap a fora. No té compte ni clau, així que mantén-lo en una xarxa privada o darrere del teu propi control d’accés. Gratuït i de codi obert.</p>
+<p><a class="guide-action" href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http" hreflang="en">Instal·la-la gratis</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">Més vídeos</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-rust-small.webp" width="720" height="405" loading="lazy" alt="Una gota de suc de cirera esquitxa un codi QR fet de blocs petits de colors, alguns amb lletres. A l’esquerra, les paraules Scan codes in Rust.">
+<h3><a href="/ca/videos/rust-llegir-codis-qr-barres-imatge/">Rust: llegir codis QR i barres d’una imatge</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-nodered-small.webp" width="720" height="405" loading="lazy" alt="Les rajoles d’un codi QR en una caixa de cartró giren i formen lletres grogues que brillen, CLAY BOX. A l’esquerra, Red, Red i Read, l’última en verd.">
+<h3><a href="/ca/videos/node-red-llegir-codis-qr-barres/">Node-RED: llegir codis QR i codis de barres</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="Una foto de quatre llibres en una nota fosca: els colors dels codis QR i del codi de barres volen i es tornen línies de text.">
+<h3><a href="/ca/videos/escanejar-codi-qr-imatge-obsidian/">Escanejar un codi QR d’una imatge a Obsidian</a></h3>
+<p class="film-time">0:36</p>
+</li>
+</ul>
+<p class="films-all"><a href="/ca/videos/">Tots els vídeos</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">Llegir i crear codis</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ca-ES/esc%C3%A0ner-codis-qr">Escàner de codis QR en línia</a></li>
+<li><a href="https://qrcode-ai.com/ca-ES/lector-codis-barres">Lector de codis de barres en línia</a></li>
+<li><a href="https://qrcode-ai.com/ca-ES/esc%C3%A0ner-codis-qr/app">Aplicació per escanejar codis QR</a></li>
+<li><a href="https://qrcode-ai.com/ca-ES/lector-codis-barres/app">Aplicació per escanejar codis de barres</a></li>
+<li><a href="https://qrcode-ai.com/ca-ES/crear-codi-qr">Generador de codis QR</a></li>
+<li><a href="https://qrcode-ai.com/ca-ES/generador-codis-barres">Generador de codis de barres</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">Guies</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ca-ES/esc%C3%A0ner-codis-qr/integrations">Escàner de codis QR per al teu web i les teves eines</a></li>
+<li><a href="https://qrcode-ai.com/ca-ES/lector-codis-barres/integrations">Lector de codis de barres per al teu web i les teves eines</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">Les entrades de mercaderia, les factures i la taula amb productes d’aquest vídeo són exemples creats per a la demostració. Les ordres i les respostes venen d’una execució real de la versió 0.1.10. Aquest projecte no està afiliat a Docker, Inc. ni en té l’aval.</p>
+</main>
+<footer>
+<p>Lector de codis QR i de barres és de codi obert. El codi és al <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.ca.md">repositori de GitHub</a>, i aquest lloc web es genera a partir de la carpeta <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>Els textos legals només són en anglès: <a href="/terms/" hreflang="en">Llicències</a> · <a href="/privacy/" hreflang="en">Privadesa</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/ca-ES">qrcode-ai.com</a>. El reproductor d’aquesta pàgina és de YouTube i executa els seus propis scripts.</p>
+</footer>
+</body>
+</html>

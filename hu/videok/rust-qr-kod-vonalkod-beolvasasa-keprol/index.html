@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Rust: QR-kód és vonalkód beolvasása képről · QR Code AI</title>
+<meta name="description" content="Olvasson QR-kódokat és vonalkódokat képről Rustban, egyetlen cargo add paranccsal. Egy beolvasás lassítva. Ingyenes és nyílt forráskódú. Felirattal.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/hu/videok/rust-qr-kod-vonalkod-beolvasasa-keprol/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/rust-lees-qr-kodes-strepieskodes/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/rust-baca-qr-code-barcode-gambar/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/rust-baca-kod-qr-kod-bar-imej/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/rust-llegir-codis-qr-barres-imatge/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/rust-qr-kody-carove-kody-z-obrazku/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/rust-laes-qr-koder-stregkoder-billede/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/rust-qr-codes-barcodes-aus-bild-lesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/rust-leer-codigos-qr-y-de-barras-imagen/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/rust-lire-qr-codes-codes-barres-image/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/rust-lesa-qr-koda-strikamerki-mynd/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/rust-leggere-qr-code-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/rust-qr-bruksniniai-kodai-is-nuotraukos/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/rust-qr-kod-vonalkod-beolvasasa-keprol/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/rust-qr-codes-barcodes-uit-afbeelding/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/rust-les-qr-koder-strekkoder-bilde/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/rust-odczyt-kodow-qr-kreskowych-obraz/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/rust-ler-qr-code-codigo-de-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/rust-ler-qr-codes-codigos-de-barras-imagem/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/rust-coduri-qr-coduri-de-bare-imagine/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/rust-qr-kody-ciarove-kody-z-obrazka/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/rust-branje-qr-kod-crtnih-kod-slika/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/rust-citanje-qr-kodova-bar-kodova-slika/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/rust-lue-qr-koodit-viivakoodit-kuvasta/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/rust-las-qr-koder-streckkoder-bild/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/rust-doc-ma-qr-ma-vach-tu-anh/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/rust-gorselden-qr-kod-barkod-okuma/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/rust-anagnosi-qr-code-barcode-eikona/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/rust-chetene-qr-kod-barkod-ot-snimka/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/rust-chtenie-qr-kodov-shtrikhkodov-foto/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/rust-chytannia-qr-kodiv-shtrykhkodiv-foto/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/rust-read-qr-codes-barcodes-image/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="hu_HU">
+<meta property="og:title" content="Rust: QR-kód és vonalkód beolvasása képről">
+<meta property="og:description" content="Olvasson QR-kódokat és vonalkódokat képről Rustban, egyetlen cargo add paranccsal. Egy beolvasás lassítva. Ingyenes és nyílt forráskódú. Felirattal.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/hu/videok/rust-qr-kod-vonalkod-beolvasasa-keprol/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-rust.jpg">
+<meta property="og:image:alt" content="Egy csepp cseresznyelé fröccsen egy QR-kódra, amely apró színes kockákból áll, némelyiken betű van. Balra a Scan codes in Rust szavak.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rust: QR-kód és vonalkód beolvasása képről">
+<meta name="twitter:description" content="Olvasson QR-kódokat és vonalkódokat képről Rustban, egyetlen cargo add paranccsal. Egy beolvasás lassítva. Ingyenes és nyílt forráskódú. Felirattal.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-rust.jpg">
+<meta name="twitter:image:alt" content="Egy csepp cseresznyelé fröccsen egy QR-kódra, amely apró színes kockákból áll, némelyiken betű van. Balra a Scan codes in Rust szavak.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/hu/#website", "url": "https://qrcode-ai-com.github.io/hu/", "name": "QR-kód- és vonalkódolvasó", "inLanguage": "hu", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/hu/videok/rust-qr-kod-vonalkod-beolvasasa-keprol/#page", "url": "https://qrcode-ai-com.github.io/hu/videok/rust-qr-kod-vonalkod-beolvasasa-keprol/", "name": "Rust: QR-kód és vonalkód beolvasása képről", "description": "Olvasson QR-kódokat és vonalkódokat képről Rustban, egyetlen cargo add paranccsal. Egy beolvasás lassítva. Ingyenes és nyílt forráskódú. Felirattal.", "inLanguage": "hu", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/hu/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/hu/videok/rust-qr-kod-vonalkod-beolvasasa-keprol/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/hu/videok/rust-qr-kod-vonalkod-beolvasasa-keprol/#film", "name": "Rust: QR-kód és vonalkód beolvasása képről", "description": "Olvasson QR-kódokat és vonalkódokat képről Rustban, egyetlen cargo add paranccsal. Egy beolvasás lassítva. Ingyenes és nyílt forráskódú. Felirattal.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-rust.jpg"], "uploadDate": "2026-12-27T06:48:54Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QR-kód- és vonalkódolvasó", "item": "https://qrcode-ai-com.github.io/hu/"}, {"@type": "ListItem", "position": 2, "name": "QR-kód- és vonalkódolvasó: az összes videó", "item": "https://qrcode-ai-com.github.io/hu/videok/"}, {"@type": "ListItem", "position": 3, "name": "Rust: QR-kód és vonalkód beolvasása képről", "item": "https://qrcode-ai-com.github.io/hu/videok/rust-qr-kod-vonalkod-beolvasasa-keprol/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">Ugrás a tartalomra</a>
+<header>
+<p class="brand"><a href="/hu/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR-kód- és vonalkódolvasó</span></a></p>
+<nav class="site" aria-label="Webhely">
+<ul>
+<li><a href="/hu/">Kezdőlap</a></li>
+<li><a href="/hu/qr-kod-olvaso-telepitese/">Telepítés</a></li>
+<li><a href="/hu/qr-kod-beolvasasa-canva/">Canva-útmutató</a></li>
+<li><a href="/hu/qr-kod-beolvasas-segitseg/">Segítség</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/hu/">Demó</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Nyelv">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Nyelv: </span>Magyar</summary>
+<ul>
+<li><a href="/videos/rust-read-qr-codes-barcodes-image/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/rust-lees-qr-kodes-strepieskodes/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/rust-baca-qr-code-barcode-gambar/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/rust-baca-kod-qr-kod-bar-imej/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/rust-llegir-codis-qr-barres-imatge/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/rust-qr-kody-carove-kody-z-obrazku/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/rust-laes-qr-koder-stregkoder-billede/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/rust-qr-codes-barcodes-aus-bild-lesen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/rust-leer-codigos-qr-y-de-barras-imagen/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/rust-lire-qr-codes-codes-barres-image/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/rust-lesa-qr-koda-strikamerki-mynd/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/rust-leggere-qr-code-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/rust-qr-bruksniniai-kodai-is-nuotraukos/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/rust-qr-kod-vonalkod-beolvasasa-keprol/" hreflang="hu" lang="hu" aria-current="true">Magyar</a></li>
+<li><a href="/nl/videos/rust-qr-codes-barcodes-uit-afbeelding/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/rust-les-qr-koder-strekkoder-bilde/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/rust-odczyt-kodow-qr-kreskowych-obraz/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/rust-ler-qr-code-codigo-de-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/rust-ler-qr-codes-codigos-de-barras-imagem/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/rust-coduri-qr-coduri-de-bare-imagine/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/rust-qr-kody-ciarove-kody-z-obrazka/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/rust-branje-qr-kod-crtnih-kod-slika/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/rust-citanje-qr-kodova-bar-kodova-slika/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/rust-lue-qr-koodit-viivakoodit-kuvasta/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/rust-las-qr-koder-streckkoder-bild/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/rust-doc-ma-qr-ma-vach-tu-anh/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/rust-gorselden-qr-kod-barkod-okuma/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/rust-anagnosi-qr-code-barcode-eikona/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/rust-chetene-qr-kod-barkod-ot-snimka/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/rust-chtenie-qr-kodov-shtrikhkodov-foto/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/rust-chytannia-qr-kodiv-shtrykhkodiv-foto/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/rust-read-qr-codes-barcodes-image/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/rust-read-qr-codes-barcodes-image/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/rust-read-qr-codes-barcodes-image/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/rust-read-qr-codes-barcodes-image/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/rust-read-qr-codes-barcodes-image/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/rust-read-qr-codes-barcodes-image/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/rust-read-qr-codes-barcodes-image/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/rust-read-qr-codes-barcodes-image/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/rust-read-qr-codes-barcodes-image/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>QR-kód és vonalkód beolvasása képről Rustban (egyetlen cargo add)</h1>
+<p class="lead">Olvassa be egy fotó QR-kódjait és vonalkódjait néhány sor Rusttal. A QR Code &amp; Barcode Scanner ingyenes crate a crates.io oldalon. Ez a videó lassan bemegy egyetlen beolvasás belsejébe: a négyzetek, a sarkok, a betűk, és hogy mi történik, amikor cseresznyelé csöppen a kódra.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=hu&amp;cc_lang_pref=hu&amp;cc_load_policy=1" title="Rust: QR-kód és vonalkód beolvasása képről" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">A lejátszó a YouTube-é. Böngészője az oldal megnyitásakor kapcsolódik a YouTube-hoz. A videót <a href="https://www.youtube.com/watch?v=QmjS2ZhX_DE">a YouTube-on is megnézheti</a>.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">A videó sorról sorra</h2>
+<p>Válasszon egy sort, és a videó onnan indul. Zene szól benne, beszéd nincs. A képernyőn látható szavak angolul vannak, magyar felirattal.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=hu&amp;cc_lang_pref=hu&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>Pislantson.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=hu&amp;cc_lang_pref=hu&amp;cc_load_policy=1&amp;start=1&amp;autoplay=1" target="film"><span class="film-time">0:01</span> <span>Lemaradt róla.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=hu&amp;cc_lang_pref=hu&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>Négy kód egy piaci asztalon.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=hu&amp;cc_lang_pref=hu&amp;cc_load_policy=1&amp;start=9&amp;autoplay=1" target="film"><span class="film-time">0:09</span> <span>Egy fotó, egy scan hívás, egy ciklus.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=hu&amp;cc_lang_pref=hu&amp;cc_load_policy=1&amp;start=12&amp;autoplay=1" target="film"><span class="film-time">0:12</span> <span>cargo run --release: négy kód, szöveggel és hellyel.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=hu&amp;cc_lang_pref=hu&amp;cc_load_policy=1&amp;start=14&amp;autoplay=1" target="film"><span class="film-time">0:14</span> <span>Lassabban.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=hu&amp;cc_lang_pref=hu&amp;cc_load_policy=1&amp;start=15&amp;autoplay=1" target="film"><span class="film-time">0:15</span> <span>Minden négyzet sötét vagy világos. Három sarok ad támpontot.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=hu&amp;cc_lang_pref=hu&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>25-ször 25 négyzet.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=hu&amp;cc_lang_pref=hu&amp;cc_load_policy=1&amp;start=18&amp;autoplay=1" target="film"><span class="film-time">0:18</span> <span>Nyolc négyzet egy betű. A többi tartalék, javításra.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=hu&amp;cc_lang_pref=hu&amp;cc_load_policy=1&amp;start=22&amp;autoplay=1" target="film"><span class="film-time">0:22</span> <span>Cseresznyelé: 6 bájt elveszett, 6 bájt visszajött.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=hu&amp;cc_lang_pref=hu&amp;cc_load_policy=1&amp;start=24&amp;autoplay=1" target="film"><span class="film-time">0:24</span> <span>Nehezebb: kisebb, homályos, halvány, döntött, elforgatott, rossz fényű.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=hu&amp;cc_lang_pref=hu&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>A pontszám 69, és megmondja, miért.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=hu&amp;cc_lang_pref=hu&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>Egy motor: böngészőben, telefonon, szerveren, Jupyterben.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=hu&amp;cc_lang_pref=hu&amp;cc_load_policy=1&amp;start=29&amp;autoplay=1" target="film"><span class="film-time">0:29</span> <span>Rust-kód az Ön programjában. Nincs hálózati kérés.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=hu&amp;cc_lang_pref=hu&amp;cc_load_policy=1&amp;start=32&amp;autoplay=1" target="film"><span class="film-time">0:32</span> <span>QR Code &amp; Barcode Scanner Rusthoz. cargo add qrcode-barcode-scanner</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">Lépésről lépésre</h2>
+<ol class="guide-steps">
+<li>Adja hozzá a projektjéhez: <a href="https://crates.io/crates/qrcode-barcode-scanner" hreflang="en">cargo add qrcode-barcode-scanner</a> (Rust 1.95 vagy újabb), majd a main.rs fájlban: use qrcode_barcode_scanner::{ImageInput, Scanner};</li>
+<li>Olvasson be egy fotót: let image = std::fs::read("photo.jpg")?;</li>
+<li>Szkennelje be: let report = Scanner::default().scan(ImageInput::encoded(&amp;image))?;</li>
+<li>Menjen végig a report.detections elemein: minden kód a szövegével, a formátumával és a helyével érkezik. Futtatás: cargo run --release.</li>
+</ol>
+<div>
+<p>Olvassa többek között ezeket: QR Code, Data Matrix, PDF417, EAN-13, UPC-A, Code 128. A report.score azt becsli 0 és 100 között, mennyire jól lesz beolvasható egy QR-kód. A nagyon kicsi, nagyon elmosódott vagy rosszul megvilágított kód olvasatlan maradhat.</p>
+<ul>
+<li><a href="https://qrcode-ai.com/hu-HU/qr-k%C3%B3d-olvas%C3%B3/sdk/rust">Rust-útmutató</a></li>
+<li><a href="https://docs.rs/qrcode-barcode-scanner" hreflang="en">Dokumentáció</a></li>
+</ul>
+<p>A dekóder Rust-kód az Ön programjában, és nem indít hálózati kérést. Ingyenes és nyílt forráskódú.</p>
+<p><a class="guide-action" href="https://crates.io/crates/qrcode-barcode-scanner" hreflang="en">Ingyenes telepítés</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">További videók</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-nodered-small.webp" width="720" height="405" loading="lazy" alt="Egy kartondobozon lévő QR-kód lapkái átfordulnak, és izzó sárga betűk lesznek belőlük: CLAY BOX. Balra a Red, Red és Read szavak, az utolsó zölden.">
+<h3><a href="/hu/videok/node-red-qr-kod-vonalkod-beolvasas/">Node-RED: QR-kódok és vonalkódok beolvasása</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-http-small.webp" width="720" height="405" loading="lazy" alt="Egy láda gránátalma fotója bemegy egy sárgaréz nyílásba, és a QR-kód szövege, a CRATE-0427, piros szalagon jön ki.">
+<h3><a href="/hu/videok/qr-kod-olvaso-api-docker-sajat-szerver/">QR-kód-olvasó API saját szerveren, Dockerrel</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="Négy könyv fotója egy sötét jegyzetben: a QR-kódok és a vonalkód színei elszállnak, és szövegsorokká válnak.">
+<h3><a href="/hu/videok/qr-kod-beolvasasa-keprol-obsidian/">QR-kód beolvasása képről az Obsidianban</a></h3>
+<p class="film-time">0:36</p>
+</li>
+</ul>
+<p class="films-all"><a href="/hu/videok/">Az összes videó</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">Kódok beolvasása és készítése</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/hu-HU/qr-k%C3%B3d-olvas%C3%B3">Online QR-kód-olvasó</a></li>
+<li><a href="https://qrcode-ai.com/hu-HU/vonalk%C3%B3d-olvas%C3%B3">Online vonalkódolvasó</a></li>
+<li><a href="https://qrcode-ai.com/hu-HU/qr-k%C3%B3d-olvas%C3%B3/app">QR-kód-olvasó alkalmazás</a></li>
+<li><a href="https://qrcode-ai.com/hu-HU/vonalk%C3%B3d-olvas%C3%B3/app">Vonalkódolvasó alkalmazás</a></li>
+<li><a href="https://qrcode-ai.com/hu-HU/qr-k%C3%B3d-gener%C3%A1tor">QR-kód-generátor</a></li>
+<li><a href="https://qrcode-ai.com/hu-HU/vonalk%C3%B3d-gener%C3%A1tor">Vonalkód-generátor</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">Útmutatók</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/hu-HU/qr-k%C3%B3d-olvas%C3%B3/integrations">QR-kód-olvasó a webhelyéhez és az eszközeihez</a></li>
+<li><a href="https://qrcode-ai.com/hu-HU/vonalk%C3%B3d-olvas%C3%B3/integrations">Vonalkódolvasó a webhelyéhez és az eszközeihez</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">A léggömb, a többi megdermedt pillanat és a piaci asztal ehhez a videóhoz készült kép. A képernyőn látható válaszok a 0.15.0 verzió valódi futtatásaiból származnak: a program egy terminálban, egy weboldal, a parancssor és a JupyterLab. Az oldalt a magunk módján filmeztük: a kamera, a fény és a mozgó kockák a mieink. A foltos címkét valóban beolvastuk, 6 hibás bájttal. Ez a crate nem áll kapcsolatban a Rust Foundation és a Project Jupyter szervezettel, és azok nem hagyták jóvá.</p>
+</main>
+<footer>
+<p>A QR-kód- és vonalkódolvasó nyílt forráskódú. A forráskód a <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.hu.md">GitHub-tárolóban</a> található, ez a webhely pedig a <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a> mappából készül.</p>
+<p>A jogi szövegek csak angolul érhetők el: <a href="/terms/" hreflang="en">Licencek</a> · <a href="/privacy/" hreflang="en">Adatvédelem</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/hu-HU">qrcode-ai.com</a>. Az oldalon lévő lejátszó a YouTube-é, és saját szkripteket futtat.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>用 Docker 自行架設 QR Code 辨識 API 的方法 · QR Code AI</title>
+<meta name="description" content="用 Docker 在自己的伺服器上讀取 QR Code 和條碼：傳送一張照片，文字以 JSON 傳回。它沒有帳號，也沒有金鑰，所以請放在私人網路內，或放在你自己的存取控制之後。">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/zh-tw/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/eie-qr-kode-skandeerder-api-docker/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/api-pembaca-qr-code-docker-server-sendiri/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/api-pembaca-kod-qr-docker-pelayan-sendiri/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/api-lector-codis-qr-docker-servidor/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/api-ctecka-qr-kodu-docker-vlastni-server/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/qr-kodescanner-api-docker-egen-server/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/qr-code-scanner-api-docker-selbst-hosten/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/api-lector-codigos-qr-docker-servidor/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/api-lecture-qr-code-docker-auto-hebergee/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/qr-kodaskanni-api-docker-eigin-thjonn/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/api-lettore-qr-code-docker-server/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/qr-kodu-skaitytuvo-api-docker-serveryje/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/qr-kod-olvaso-api-docker-sajat-szerver/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/qr-code-scanner-api-docker-zelf-hosten/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/qr-kodeskanner-api-docker-egen-server/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/api-skaner-kodow-qr-docker-wlasny-serwer/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/api-leitor-qr-code-docker-servidor/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/api-ler-qr-code-docker-no-seu-servidor/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/api-citire-coduri-qr-docker-server/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/api-citacka-qr-kodov-docker-vlastny-server/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/api-bralnik-kod-qr-docker-streznik/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/api-citac-qr-kodova-docker-server/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/qr-koodinlukija-api-docker-oma-palvelin/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/qr-kodlasare-api-docker-egen-server/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/api-doc-ma-qr-docker-may-chu-rieng/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/docker-qr-kod-okuyucu-api-sunucu/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/api-anagnosis-qr-code-docker-server/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/api-chetene-qr-kodove-docker-sarvar/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/api-chteniya-qr-kodov-docker-svoy-server/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/api-chytannya-qr-kodiv-docker-sviy-server/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/self-hosted-qr-code-scanner-api-docker/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="用 Docker 自行架設 QR Code 辨識 API 的方法">
+<meta property="og:description" content="用 Docker 在自己的伺服器上讀取 QR Code 和條碼：傳送一張照片，文字以 JSON 傳回。它沒有帳號，也沒有金鑰，所以請放在私人網路內，或放在你自己的存取控制之後。">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/zh-tw/videos/self-hosted-qr-code-scanner-api-docker/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-http.jpg">
+<meta property="og:image:alt" content="一箱石榴的照片進入黃銅投入口，QR Code 中的文字 CRATE-0427 印在紅色長條上出來。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="用 Docker 自行架設 QR Code 辨識 API 的方法">
+<meta name="twitter:description" content="用 Docker 在自己的伺服器上讀取 QR Code 和條碼：傳送一張照片，文字以 JSON 傳回。它沒有帳號，也沒有金鑰，所以請放在私人網路內，或放在你自己的存取控制之後。">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-http.jpg">
+<meta name="twitter:image:alt" content="一箱石榴的照片進入黃銅投入口，QR Code 中的文字 CRATE-0427 印在紅色長條上出來。">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/zh-tw/#website", "url": "https://qrcode-ai-com.github.io/zh-tw/", "name": "QR Code 與條碼掃描器", "inLanguage": "zh-TW", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/zh-tw/videos/self-hosted-qr-code-scanner-api-docker/#page", "url": "https://qrcode-ai-com.github.io/zh-tw/videos/self-hosted-qr-code-scanner-api-docker/", "name": "用 Docker 自行架設 QR Code 辨識 API 的方法", "description": "用 Docker 在自己的伺服器上讀取 QR Code 和條碼：傳送一張照片，文字以 JSON 傳回。它沒有帳號，也沒有金鑰，所以請放在私人網路內，或放在你自己的存取控制之後。", "inLanguage": "zh-TW", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/zh-tw/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/zh-tw/videos/self-hosted-qr-code-scanner-api-docker/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/zh-tw/videos/self-hosted-qr-code-scanner-api-docker/#film", "name": "用 Docker 自行架設 QR Code 辨識 API 的方法", "description": "用 Docker 在自己的伺服器上讀取 QR Code 和條碼：傳送一張照片，文字以 JSON 傳回。它沒有帳號，也沒有金鑰，所以請放在私人網路內，或放在你自己的存取控制之後。", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-http.jpg"], "uploadDate": "2026-12-27T05:58:02Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/OU9zu_WBAfg", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QR Code 與條碼掃描器", "item": "https://qrcode-ai-com.github.io/zh-tw/"}, {"@type": "ListItem", "position": 2, "name": "QR Code 與條碼掃描器：從圖片讀取的影片", "item": "https://qrcode-ai-com.github.io/zh-tw/videos/"}, {"@type": "ListItem", "position": 3, "name": "用 Docker 自行架設 QR Code 辨識 API 的方法", "item": "https://qrcode-ai-com.github.io/zh-tw/videos/self-hosted-qr-code-scanner-api-docker/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">跳至內容</a>
+<header>
+<p class="brand"><a href="/zh-tw/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR Code 條碼掃描</span></a></p>
+<nav class="site" aria-label="網站">
+<ul>
+<li><a href="/zh-tw/">首頁</a></li>
+<li><a href="/zh-tw/install-qr-code-scanner/">安裝</a></li>
+<li><a href="/zh-tw/canva-qr-code-scanner/">Canva 教學</a></li>
+<li><a href="/zh-tw/scan-qr-code-help/">說明</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/zh-tw/">試用</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="語言">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">語言: </span>繁體中文</summary>
+<ul>
+<li><a href="/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/eie-qr-kode-skandeerder-api-docker/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/api-pembaca-qr-code-docker-server-sendiri/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/api-pembaca-kod-qr-docker-pelayan-sendiri/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/api-lector-codis-qr-docker-servidor/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/api-ctecka-qr-kodu-docker-vlastni-server/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/qr-kodescanner-api-docker-egen-server/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/qr-code-scanner-api-docker-selbst-hosten/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/api-lector-codigos-qr-docker-servidor/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/api-lecture-qr-code-docker-auto-hebergee/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/qr-kodaskanni-api-docker-eigin-thjonn/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/api-lettore-qr-code-docker-server/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/qr-kodu-skaitytuvo-api-docker-serveryje/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/qr-kod-olvaso-api-docker-sajat-szerver/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/qr-code-scanner-api-docker-zelf-hosten/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/qr-kodeskanner-api-docker-egen-server/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/api-skaner-kodow-qr-docker-wlasny-serwer/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/api-leitor-qr-code-docker-servidor/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/api-ler-qr-code-docker-no-seu-servidor/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/api-citire-coduri-qr-docker-server/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/api-citacka-qr-kodov-docker-vlastny-server/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/api-bralnik-kod-qr-docker-streznik/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/api-citac-qr-kodova-docker-server/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/qr-koodinlukija-api-docker-oma-palvelin/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/qr-kodlasare-api-docker-egen-server/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/api-doc-ma-qr-docker-may-chu-rieng/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/docker-qr-kod-okuyucu-api-sunucu/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/api-anagnosis-qr-code-docker-server/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/api-chetene-qr-kodove-docker-sarvar/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/api-chteniya-qr-kodov-docker-svoy-server/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/api-chytannya-qr-kodiv-docker-sviy-server/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="zh-TW" lang="zh-TW" aria-current="true">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>用 Docker 自行架設 QR Code 與條碼辨識 API（免費容器）</h1>
+<p class="lead">把照片傳到你自己的伺服器，就能以 JSON 取回其中 QR Code 和條碼的文字。QR Code &amp; Barcode Scanner 是具備 HTTP API 的免費容器。</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1" title="用 Docker 自行架設 QR Code 辨識 API 的方法" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">播放器來自 YouTube。開啟本頁時，你的瀏覽器會連線到 YouTube。你也可以<a href="https://www.youtube.com/watch?v=OU9zu_WBAfg">在 YouTube 上觀看影片</a>。</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">影片逐行內容</h2>
+<p>選擇一行，影片就從那裡開始。影片有音樂，沒有旁白。畫面文字是英文，附中文字幕。</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>有東西進去。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=1&amp;autoplay=1" target="film"><span class="film-time">0:01</span> <span>有東西出來。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=2&amp;autoplay=1" target="film"><span class="film-time">0:02</span> <span>小麥進，麵粉出。底片進，照片出。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>照片進，文字出，格式是 JSON。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=10&amp;autoplay=1" target="film"><span class="film-time">0:10</span> <span>一道指令，就能在你自己的電腦上用容器啟動掃描器。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=13&amp;autoplay=1" target="film"><span class="film-time">0:13</span> <span>準備就緒。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=14&amp;autoplay=1" target="film"><span class="film-time">0:14</span> <span>用 curl 傳送一張照片。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=16&amp;autoplay=1" target="film"><span class="film-time">0:16</span> <span>CRATE-0427：QR Code 裡的文字。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>八張到貨照片，表格裡八列資料。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>六張發票：每張都得到自己碼中所寫的編號。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=24&amp;autoplay=1" target="film"><span class="film-time">0:24</span> <span>一張照片進。六個結果出。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=29&amp;autoplay=1" target="film"><span class="film-time">0:29</span> <span>它不保存圖片。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=30&amp;autoplay=1" target="film"><span class="film-time">0:30</span> <span>它不對外連線。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=32&amp;autoplay=1" target="film"><span class="film-time">0:32</span> <span>QR Code &amp; Barcode Scanner 容器版。免費、開放原始碼。</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">操作步驟</h2>
+<ol class="guide-steps">
+<li>啟動容器：<a href="https://qrcode-ai.com/zh-TW/qr-code-%E6%8E%83%E6%8F%8F%E5%99%A8/docker">docker run</a> --rm --read-only --cap-drop ALL --security-opt no-new-privileges --publish 127.0.0.1:8080:8080 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http" hreflang="en">ghcr.io/qrcode-ai-com/qrcode-barcode-scanner-http:0.1.10</a></li>
+<li>傳送圖片：curl -F image=@photo.jpg http://localhost:8080/scan</li>
+<li>查看 JSON 結果：照片中找到的每個碼的格式、準確文字和位置。</li>
+</ol>
+<div>
+<p>可讀取 20 種格式，包括 QR Code、商品上的 EAN-13、標籤上的 Code 128、Data Matrix、Aztec 和 PDF417。可以用它填寫到貨表格、為發票命名，或在列印前檢查一整頁的碼。</p>
+<ul>
+<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/distribution/http/README.md" hreflang="en">所有設定與限制</a></li>
+</ul>
+<p>容器不保存任何圖片，也不向外發送請求。它沒有帳號，也沒有金鑰，所以請放在私人網路內，或放在你自己的存取控制之後。免費、開放原始碼。</p>
+<p><a class="guide-action" href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http" hreflang="en">免費安裝</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">更多影片</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-rust-small.webp" width="720" height="405" loading="lazy" alt="一滴櫻桃汁濺在由彩色小方塊拼成的 QR Code 上，有些方塊帶有字母。左側寫著 Scan codes in Rust。">
+<h3><a href="/zh-tw/videos/rust-read-qr-codes-barcodes-image/">用 Rust 從圖片讀取 QR Code 和條碼的方法</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-nodered-small.webp" width="720" height="405" loading="lazy" alt="紙箱上 QR Code 的方塊翻轉成發光的黃色字母 CLAY BOX。左側是 Red、Red 和 Read 三個詞，最後一個是綠色。">
+<h3><a href="/zh-tw/videos/node-red-read-qr-codes-barcodes-flow/">如何在 Node-RED 流程中讀取 QR Code 和條碼</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="深色筆記中的一張照片，上面有四本書：QR Code 和條碼的顏色飛散開來，變成一行行文字。">
+<h3><a href="/zh-tw/videos/scan-qr-code-from-image-obsidian/">在 Obsidian 讀取圖片中的 QR Code：操作方法</a></h3>
+<p class="film-time">0:36</p>
+</li>
+</ul>
+<p class="films-all"><a href="/zh-tw/videos/">全部影片</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">掃描與製作 QR Code、條碼</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/zh-TW/qr-code-%E6%8E%83%E6%8F%8F%E5%99%A8">線上 QR Code 掃描</a></li>
+<li><a href="https://qrcode-ai.com/zh-TW/%E6%A2%9D%E7%A2%BC%E6%8E%83%E6%8F%8F%E5%99%A8">線上條碼掃描器</a></li>
+<li><a href="https://qrcode-ai.com/zh-TW/qr-code-%E6%8E%83%E6%8F%8F%E5%99%A8/app">QR Code 掃描 App</a></li>
+<li><a href="https://qrcode-ai.com/zh-TW/%E6%A2%9D%E7%A2%BC%E6%8E%83%E6%8F%8F%E5%99%A8/app">條碼掃描 App</a></li>
+<li><a href="https://qrcode-ai.com/zh-TW/QR-Code%E7%94%A2%E7%94%9F%E5%99%A8">QR Code 產生器</a></li>
+<li><a href="https://qrcode-ai.com/zh-TW/%E6%A2%9D%E7%A2%BC%E7%94%A2%E7%94%9F%E5%99%A8">條碼產生器</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">指南</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/zh-TW/qr-code-%E6%8E%83%E6%8F%8F%E5%99%A8/integrations">適用於網站和工具的 QR Code 掃描器</a></li>
+<li><a href="https://qrcode-ai.com/zh-TW/%E6%A2%9D%E7%A2%BC%E6%8E%83%E6%8F%8F%E5%99%A8/integrations">適用於網站和工具的條碼掃描器</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">影片中的到貨商品、發票和擺放商品的桌面都是為了示範而製作的範例。指令和結果來自 0.1.10 版的真實執行。本專案與 Docker, Inc. 沒有關聯，也未獲得其認可。</p>
+</main>
+<footer>
+<p>QR Code 與條碼掃描器是開放原始碼軟體。原始碼放在 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.zh-TW.md">GitHub 儲存庫</a>，本網站則由 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a> 資料夾產生。</p>
+<p>法律文件僅提供英文版：<a href="/terms/" hreflang="en">授權條款</a> · <a href="/privacy/" hreflang="en">隱私權</a></p>
+<p>QR Code AI：<a href="https://qrcode-ai.com/zh-TW">qrcode-ai.com</a>。本頁的播放器來自 YouTube，會執行它自己的指令碼。</p>
+</footer>
+</body>
+</html>

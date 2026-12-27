@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="is">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Rust: lesa QR-kóða og strikamerki úr mynd · QR Code AI</title>
+<meta name="description" content="Lestu QR-kóða og strikamerki úr mynd í Rust með einni cargo add skipun. Hæg sýn inn í eina skönnun. Ókeypis og opinn hugbúnaður. Með íslenskum texta.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/is/myndbond/rust-lesa-qr-koda-strikamerki-mynd/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/rust-lees-qr-kodes-strepieskodes/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/rust-baca-qr-code-barcode-gambar/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/rust-baca-kod-qr-kod-bar-imej/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/rust-llegir-codis-qr-barres-imatge/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/rust-qr-kody-carove-kody-z-obrazku/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/rust-laes-qr-koder-stregkoder-billede/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/rust-qr-codes-barcodes-aus-bild-lesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/rust-leer-codigos-qr-y-de-barras-imagen/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/rust-lire-qr-codes-codes-barres-image/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/rust-lesa-qr-koda-strikamerki-mynd/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/rust-leggere-qr-code-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/rust-qr-bruksniniai-kodai-is-nuotraukos/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/rust-qr-kod-vonalkod-beolvasasa-keprol/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/rust-qr-codes-barcodes-uit-afbeelding/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/rust-les-qr-koder-strekkoder-bilde/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/rust-odczyt-kodow-qr-kreskowych-obraz/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/rust-ler-qr-code-codigo-de-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/rust-ler-qr-codes-codigos-de-barras-imagem/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/rust-coduri-qr-coduri-de-bare-imagine/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/rust-qr-kody-ciarove-kody-z-obrazka/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/rust-branje-qr-kod-crtnih-kod-slika/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/rust-citanje-qr-kodova-bar-kodova-slika/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/rust-lue-qr-koodit-viivakoodit-kuvasta/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/rust-las-qr-koder-streckkoder-bild/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/rust-doc-ma-qr-ma-vach-tu-anh/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/rust-gorselden-qr-kod-barkod-okuma/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/rust-anagnosi-qr-code-barcode-eikona/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/rust-chetene-qr-kod-barkod-ot-snimka/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/rust-chtenie-qr-kodov-shtrikhkodov-foto/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/rust-chytannia-qr-kodiv-shtrykhkodiv-foto/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/rust-read-qr-codes-barcodes-image/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="is_IS">
+<meta property="og:title" content="Rust: lesa QR-kóða og strikamerki úr mynd">
+<meta property="og:description" content="Lestu QR-kóða og strikamerki úr mynd í Rust með einni cargo add skipun. Hæg sýn inn í eina skönnun. Ókeypis og opinn hugbúnaður. Með íslenskum texta.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/is/myndbond/rust-lesa-qr-koda-strikamerki-mynd/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-rust.jpg">
+<meta property="og:image:alt" content="Dropi af kirsuberjasafa skvettist á QR-kóða úr litlum lituðum kubbum, sumir bera bókstafi. Til vinstri standa orðin Scan codes in Rust.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rust: lesa QR-kóða og strikamerki úr mynd">
+<meta name="twitter:description" content="Lestu QR-kóða og strikamerki úr mynd í Rust með einni cargo add skipun. Hæg sýn inn í eina skönnun. Ókeypis og opinn hugbúnaður. Með íslenskum texta.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-rust.jpg">
+<meta name="twitter:image:alt" content="Dropi af kirsuberjasafa skvettist á QR-kóða úr litlum lituðum kubbum, sumir bera bókstafi. Til vinstri standa orðin Scan codes in Rust.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/is/#website", "url": "https://qrcode-ai-com.github.io/is/", "name": "QR- og strikamerkjalesari", "inLanguage": "is", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/is/myndbond/rust-lesa-qr-koda-strikamerki-mynd/#page", "url": "https://qrcode-ai-com.github.io/is/myndbond/rust-lesa-qr-koda-strikamerki-mynd/", "name": "Rust: lesa QR-kóða og strikamerki úr mynd", "description": "Lestu QR-kóða og strikamerki úr mynd í Rust með einni cargo add skipun. Hæg sýn inn í eina skönnun. Ókeypis og opinn hugbúnaður. Með íslenskum texta.", "inLanguage": "is", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/is/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/is/myndbond/rust-lesa-qr-koda-strikamerki-mynd/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/is/myndbond/rust-lesa-qr-koda-strikamerki-mynd/#film", "name": "Rust: lesa QR-kóða og strikamerki úr mynd", "description": "Lestu QR-kóða og strikamerki úr mynd í Rust með einni cargo add skipun. Hæg sýn inn í eina skönnun. Ókeypis og opinn hugbúnaður. Með íslenskum texta.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-rust.jpg"], "uploadDate": "2026-12-27T06:48:54Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QR- og strikamerkjalesari", "item": "https://qrcode-ai-com.github.io/is/"}, {"@type": "ListItem", "position": 2, "name": "QR-kóða- og strikamerkjaskanni: myndbönd", "item": "https://qrcode-ai-com.github.io/is/myndbond/"}, {"@type": "ListItem", "position": 3, "name": "Rust: lesa QR-kóða og strikamerki úr mynd", "item": "https://qrcode-ai-com.github.io/is/myndbond/rust-lesa-qr-koda-strikamerki-mynd/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">Beint í efnið</a>
+<header>
+<p class="brand"><a href="/is/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR- og strikamerkjalesari</span></a></p>
+<nav class="site" aria-label="Vefur">
+<ul>
+<li><a href="/is/">Forsíða</a></li>
+<li><a href="/is/setja-upp-strikamerkjalesara/">Uppsetning</a></li>
+<li><a href="/is/skanna-qr-koda-canva/">Canva-hjálp</a></li>
+<li><a href="/is/skanna-qr-koda-af-mynd/">Hjálp</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/is/">Prufa</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Tungumál">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Tungumál: </span>Íslenska</summary>
+<ul>
+<li><a href="/videos/rust-read-qr-codes-barcodes-image/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/rust-lees-qr-kodes-strepieskodes/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/rust-baca-qr-code-barcode-gambar/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/rust-baca-kod-qr-kod-bar-imej/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/rust-llegir-codis-qr-barres-imatge/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/rust-qr-kody-carove-kody-z-obrazku/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/rust-laes-qr-koder-stregkoder-billede/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/rust-qr-codes-barcodes-aus-bild-lesen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/rust-leer-codigos-qr-y-de-barras-imagen/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/rust-lire-qr-codes-codes-barres-image/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/rust-lesa-qr-koda-strikamerki-mynd/" hreflang="is" lang="is" aria-current="true">Íslenska</a></li>
+<li><a href="/it/video/rust-leggere-qr-code-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/rust-qr-bruksniniai-kodai-is-nuotraukos/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/rust-qr-kod-vonalkod-beolvasasa-keprol/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/rust-qr-codes-barcodes-uit-afbeelding/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/rust-les-qr-koder-strekkoder-bilde/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/rust-odczyt-kodow-qr-kreskowych-obraz/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/rust-ler-qr-code-codigo-de-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/rust-ler-qr-codes-codigos-de-barras-imagem/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/rust-coduri-qr-coduri-de-bare-imagine/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/rust-qr-kody-ciarove-kody-z-obrazka/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/rust-branje-qr-kod-crtnih-kod-slika/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/rust-citanje-qr-kodova-bar-kodova-slika/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/rust-lue-qr-koodit-viivakoodit-kuvasta/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/rust-las-qr-koder-streckkoder-bild/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/rust-doc-ma-qr-ma-vach-tu-anh/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/rust-gorselden-qr-kod-barkod-okuma/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/rust-anagnosi-qr-code-barcode-eikona/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/rust-chetene-qr-kod-barkod-ot-snimka/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/rust-chtenie-qr-kodov-shtrikhkodov-foto/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/rust-chytannia-qr-kodiv-shtrykhkodiv-foto/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/rust-read-qr-codes-barcodes-image/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/rust-read-qr-codes-barcodes-image/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/rust-read-qr-codes-barcodes-image/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/rust-read-qr-codes-barcodes-image/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/rust-read-qr-codes-barcodes-image/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/rust-read-qr-codes-barcodes-image/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/rust-read-qr-codes-barcodes-image/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/rust-read-qr-codes-barcodes-image/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/rust-read-qr-codes-barcodes-image/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>Lestu QR-kóða og strikamerki úr mynd í Rust (aðeins ein cargo add skipun)</h1>
+<p class="lead">Lestu QR-kóðana og strikamerkin á ljósmynd með fáeinum línum af Rust. QR Code &amp; Barcode Scanner er ókeypis crate á crates.io. Myndbandið fer hægt inn í eina skönnun: ferningarnir, hornin, stafirnir og hvað gerist þegar kirsuberjasafi lekur á kóðann.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=is&amp;cc_lang_pref=is&amp;cc_load_policy=1" title="Rust: lesa QR-kóða og strikamerki úr mynd" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">Spilarinn er frá YouTube. Vafrinn þinn tengist YouTube þegar þessi síða opnast. Þú getur líka <a href="https://www.youtube.com/watch?v=QmjS2ZhX_DE">horft á myndbandið á YouTube</a>.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">Myndbandið línu fyrir línu</h2>
+<p>Veldu línu til að byrja myndbandið þar. Í því er tónlist en ekkert tal. Orðin á skjánum eru á ensku, með íslenskum texta.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=is&amp;cc_lang_pref=is&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>Blikkaðu augunum.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=is&amp;cc_lang_pref=is&amp;cc_load_policy=1&amp;start=1&amp;autoplay=1" target="film"><span class="film-time">0:01</span> <span>Þú misstir af því.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=is&amp;cc_lang_pref=is&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>Fjórir kóðar á markaðsborði.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=is&amp;cc_lang_pref=is&amp;cc_load_policy=1&amp;start=9&amp;autoplay=1" target="film"><span class="film-time">0:09</span> <span>Ein mynd, eitt kall á scan, ein lykkja.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=is&amp;cc_lang_pref=is&amp;cc_load_policy=1&amp;start=12&amp;autoplay=1" target="film"><span class="film-time">0:12</span> <span>cargo run --release: fjórir kóðar, með texta og stað.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=is&amp;cc_lang_pref=is&amp;cc_load_policy=1&amp;start=14&amp;autoplay=1" target="film"><span class="film-time">0:14</span> <span>Hægar.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=is&amp;cc_lang_pref=is&amp;cc_load_policy=1&amp;start=15&amp;autoplay=1" target="film"><span class="film-time">0:15</span> <span>Hver ferningur er dökkur eða ljós. Þrjú horn vísa veginn.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=is&amp;cc_lang_pref=is&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>25 × 25 ferningar.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=is&amp;cc_lang_pref=is&amp;cc_load_policy=1&amp;start=18&amp;autoplay=1" target="film"><span class="film-time">0:18</span> <span>Átta ferningar eru einn stafur. Hitt er til vara, til viðgerða.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=is&amp;cc_lang_pref=is&amp;cc_load_policy=1&amp;start=22&amp;autoplay=1" target="film"><span class="film-time">0:22</span> <span>Kirsuberjasafi: 6 bæti týnd, 6 bæti aftur.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=is&amp;cc_lang_pref=is&amp;cc_load_policy=1&amp;start=24&amp;autoplay=1" target="film"><span class="film-time">0:24</span> <span>Erfiðara: minni, óskýr, fölur, hallandi, snúinn, illa lýstur.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=is&amp;cc_lang_pref=is&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>Einkunnin er 69, og hún segir af hverju.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=is&amp;cc_lang_pref=is&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>Ein vél: í vafra, í síma, á þjóni, í Jupyter.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=is&amp;cc_lang_pref=is&amp;cc_load_policy=1&amp;start=29&amp;autoplay=1" target="film"><span class="film-time">0:29</span> <span>Rust-kóði inni í forritinu þínu. Engar beiðnir út á netið.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=is&amp;cc_lang_pref=is&amp;cc_load_policy=1&amp;start=32&amp;autoplay=1" target="film"><span class="film-time">0:32</span> <span>QR Code &amp; Barcode Scanner fyrir Rust. cargo add qrcode-barcode-scanner</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">Skref fyrir skref</h2>
+<ol class="guide-steps">
+<li>Bættu honum við verkefnið þitt: <a href="https://crates.io/crates/qrcode-barcode-scanner" hreflang="en">cargo add qrcode-barcode-scanner</a> (Rust 1.95 eða nýrra), og svo í main.rs: use qrcode_barcode_scanner::{ImageInput, Scanner};</li>
+<li>Lestu ljósmynd: let image = std::fs::read("photo.jpg")?;</li>
+<li>Skannaðu hana: let report = Scanner::default().scan(ImageInput::encoded(&amp;image))?;</li>
+<li>Farðu í gegnum report.detections: hver kóði kemur með textanum sínum, sniði og staðsetningu. Keyrðu með cargo run --release.</li>
+</ol>
+<div>
+<p>Hann les QR Code, Data Matrix, PDF417, EAN-13, UPC-A, Code 128 og fleira. report.score metur hversu vel QR-kóði skannast, frá 0 upp í 100. Mjög lítill, mjög óskýr eða illa lýstur kóði getur verið ólesinn áfram.</p>
+<ul>
+<li><a href="https://qrcode-ai.com/is-IS/qr-k%C3%B3%C3%B0askanni/sdk/rust">Rust-leiðbeiningar</a></li>
+<li><a href="https://docs.rs/qrcode-barcode-scanner" hreflang="en">Skjölun</a></li>
+</ul>
+<p>Afkóðarinn er Rust-kóði inni í forritinu þínu og sendir engar beiðnir út á netið. Ókeypis og opinn hugbúnaður.</p>
+<p><a class="guide-action" href="https://crates.io/crates/qrcode-barcode-scanner" hreflang="en">Setja upp ókeypis</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">Fleiri myndbönd</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-nodered-small.webp" width="720" height="405" loading="lazy" alt="Flísar QR-kóða á pappakassa snúast og verða að glóandi gulum stöfum, CLAY BOX. Til vinstri standa orðin Red, Red og Read, það síðasta í grænu.">
+<h3><a href="/is/myndbond/node-red-lesa-qr-koda-strikamerki/">Node-RED: lesa QR-kóða og strikamerki í flæði</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-http-small.webp" width="720" height="405" loading="lazy" alt="Mynd af kassa með granateplum fer inn um látúnsrauf og CRATE-0427, textinn í QR-kóðanum, kemur út á rauðum borða.">
+<h3><a href="/is/myndbond/qr-kodaskanni-api-docker-eigin-thjonn/">QR-kóðaskanna-API á eigin þjóni með Docker</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="Mynd af fjórum bókum í dökkri glósu: litirnir úr QR-kóðunum og strikamerkinu fljúga af og verða að textalínum.">
+<h3><a href="/is/myndbond/skanna-qr-koda-af-mynd-i-obsidian/">Skanna QR-kóða af mynd í Obsidian: svona</a></h3>
+<p class="film-time">0:36</p>
+</li>
+</ul>
+<p class="films-all"><a href="/is/myndbond/">Öll myndbönd</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">Lesa og búa til kóða</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/is-IS/qr-k%C3%B3%C3%B0askanni">QR-kóðaskanni á vefnum</a></li>
+<li><a href="https://qrcode-ai.com/is-IS/strikamerkjaskanni">Strikamerkjaskanni á vefnum</a></li>
+<li><a href="https://qrcode-ai.com/is-IS/qr-k%C3%B3%C3%B0askanni/app">App sem skannar QR-kóða</a></li>
+<li><a href="https://qrcode-ai.com/is-IS/strikamerkjaskanni/app">App sem skannar strikamerki</a></li>
+<li><a href="https://qrcode-ai.com/is-IS/qr-code-generator">Búa til QR-kóða</a></li>
+<li><a href="https://qrcode-ai.com/is-IS/b%C3%BAa-til-strikamerki">Búa til strikamerki</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">Leiðarvísar</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/is-IS/qr-k%C3%B3%C3%B0askanni/integrations">QR-kóðaskanni fyrir vefinn þinn og verkfærin þín</a></li>
+<li><a href="https://qrcode-ai.com/is-IS/strikamerkjaskanni/integrations">Strikamerkjaskanni fyrir vefinn þinn og verkfærin þín</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">Blaðran, hin frosnu augnablikin og markaðsborðið eru myndir sem voru búnar til fyrir þetta myndband. Svörin á skjánum koma úr raunverulegum keyrslum á útgáfu 0.15.0: forritið í skipanaglugga, vefsíða, skipanalínan og JupyterLab. Síðan er kvikmynduð á okkar hátt: myndavélin, ljósið og kubbarnir sem hreyfast eru okkar. Bletturinn er raunverulega skannaður, með 6 röng bæti. Þessi crate tengist ekki Rust Foundation eða Project Jupyter og er ekki samþykktur af þeim.</p>
+</main>
+<footer>
+<p>QR- og strikamerkjalesari er opinn hugbúnaður. Kóðinn er í <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.is.md">kóðasafninu á GitHub</a> og þessi vefur er búinn til úr möppunni <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>Lagalegir textar eru aðeins til á ensku: <a href="/terms/" hreflang="en">Leyfi</a> · <a href="/privacy/" hreflang="en">Persónuvernd</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/is-IS">qrcode-ai.com</a>. Spilarinn á þessari síðu er frá YouTube og keyrir eigin skriftur.</p>
+</footer>
+</body>
+</html>

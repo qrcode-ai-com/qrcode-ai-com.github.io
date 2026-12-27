@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>如何在 Node-RED 流程中识别二维码和条形码 · QR Code AI</title>
+<meta name="description" content="在 Node-RED 流程中识别二维码和条形码：照片进去，码中的文本以消息形式出来。节点在运行 Node-RED 的机器上读取图片。不上传，不需要 API 密钥，也不用注册账号。">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/zh-cn/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/node-red-lees-qr-kodes-strepieskodes/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/node-red-baca-qr-code-barcode/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/node-red-baca-kod-qr-kod-bar/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/node-red-llegir-codis-qr-barres/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/node-red-cteni-qr-kodu-carovych-kodu/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/node-red-laes-qr-koder-stregkoder/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/node-red-qr-codes-barcodes-auslesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/node-red-leer-codigos-qr-y-de-barras/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/node-red-lire-qr-codes-codes-barres/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/node-red-lesa-qr-koda-strikamerki/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/node-red-leggere-qr-code-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/node-red-qr-bruksniniu-kodu-nuskaitymas/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/node-red-qr-kod-vonalkod-beolvasas/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/node-red-qr-codes-barcodes-lezen/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/node-red-les-qr-koder-strekkoder/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/node-red-odczyt-kodow-qr-kreskowych/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/node-red-ler-qr-code-codigo-de-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/node-red-ler-qr-codes-codigos-de-barras/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/node-red-citire-coduri-qr-coduri-de-bare/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/node-red-citanie-qr-kodov-ciarovych-kodov/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/node-red-branje-qr-kod-crtnih-kod/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/node-red-citanje-qr-kodova-bar-kodova/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/node-red-lue-qr-koodit-viivakoodit/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/node-red-las-qr-koder-streckkoder/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/node-red-doc-ma-qr-ma-vach/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/node-red-qr-kod-barkod-okuma/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/node-red-anagnosi-qr-code-barcode/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/node-red-chetene-qr-kodove-barkodove/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/node-red-chtenie-qr-kodov-shtrikhkodov/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/node-red-chytannia-qr-kodiv-shtrykhkodiv/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/node-red-read-qr-codes-barcodes-flow/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="如何在 Node-RED 流程中识别二维码和条形码">
+<meta property="og:description" content="在 Node-RED 流程中识别二维码和条形码：照片进去，码中的文本以消息形式出来。节点在运行 Node-RED 的机器上读取图片。不上传，不需要 API 密钥，也不用注册账号。">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/zh-cn/videos/node-red-read-qr-codes-barcodes-flow/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-nodered.jpg">
+<meta property="og:image:alt" content="纸箱上二维码的方块翻转成发光的黄色字母 CLAY BOX。左侧是 Red、Red 和 Read 三个词，最后一个是绿色。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="如何在 Node-RED 流程中识别二维码和条形码">
+<meta name="twitter:description" content="在 Node-RED 流程中识别二维码和条形码：照片进去，码中的文本以消息形式出来。节点在运行 Node-RED 的机器上读取图片。不上传，不需要 API 密钥，也不用注册账号。">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-nodered.jpg">
+<meta name="twitter:image:alt" content="纸箱上二维码的方块翻转成发光的黄色字母 CLAY BOX。左侧是 Red、Red 和 Read 三个词，最后一个是绿色。">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/zh-cn/#website", "url": "https://qrcode-ai-com.github.io/zh-cn/", "name": "二维码与条形码扫描器", "inLanguage": "zh-CN", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/zh-cn/videos/node-red-read-qr-codes-barcodes-flow/#page", "url": "https://qrcode-ai-com.github.io/zh-cn/videos/node-red-read-qr-codes-barcodes-flow/", "name": "如何在 Node-RED 流程中识别二维码和条形码", "description": "在 Node-RED 流程中识别二维码和条形码：照片进去，码中的文本以消息形式出来。节点在运行 Node-RED 的机器上读取图片。不上传，不需要 API 密钥，也不用注册账号。", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/zh-cn/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/zh-cn/videos/node-red-read-qr-codes-barcodes-flow/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/zh-cn/videos/node-red-read-qr-codes-barcodes-flow/#film", "name": "如何在 Node-RED 流程中识别二维码和条形码", "description": "在 Node-RED 流程中识别二维码和条形码：照片进去，码中的文本以消息形式出来。节点在运行 Node-RED 的机器上读取图片。不上传，不需要 API 密钥，也不用注册账号。", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-nodered.jpg"], "uploadDate": "2026-12-27T06:27:25Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/CBAUPMfIxvM", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "二维码与条形码扫描器", "item": "https://qrcode-ai-com.github.io/zh-cn/"}, {"@type": "ListItem", "position": 2, "name": "二维码和条形码扫描器：从图片识别的视频", "item": "https://qrcode-ai-com.github.io/zh-cn/videos/"}, {"@type": "ListItem", "position": 3, "name": "如何在 Node-RED 流程中识别二维码和条形码", "item": "https://qrcode-ai-com.github.io/zh-cn/videos/node-red-read-qr-codes-barcodes-flow/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">跳到正文</a>
+<header>
+<p class="brand"><a href="/zh-cn/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>二维码条形码扫描</span></a></p>
+<nav class="site" aria-label="网站">
+<ul>
+<li><a href="/zh-cn/">首页</a></li>
+<li><a href="/zh-cn/install-qr-code-scanner/">安装</a></li>
+<li><a href="/zh-cn/canva-qr-code-scanner/">Canva 教程</a></li>
+<li><a href="/zh-cn/scan-qr-code-help/">帮助</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/zh-cn/">试用</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="语言">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">语言: </span>简体中文</summary>
+<ul>
+<li><a href="/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/node-red-lees-qr-kodes-strepieskodes/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/node-red-baca-qr-code-barcode/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/node-red-baca-kod-qr-kod-bar/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/node-red-llegir-codis-qr-barres/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/node-red-cteni-qr-kodu-carovych-kodu/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/node-red-laes-qr-koder-stregkoder/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/node-red-qr-codes-barcodes-auslesen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/node-red-leer-codigos-qr-y-de-barras/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/node-red-lire-qr-codes-codes-barres/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/node-red-lesa-qr-koda-strikamerki/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/node-red-leggere-qr-code-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/node-red-qr-bruksniniu-kodu-nuskaitymas/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/node-red-qr-kod-vonalkod-beolvasas/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/node-red-qr-codes-barcodes-lezen/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/node-red-les-qr-koder-strekkoder/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/node-red-odczyt-kodow-qr-kreskowych/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/node-red-ler-qr-code-codigo-de-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/node-red-ler-qr-codes-codigos-de-barras/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/node-red-citire-coduri-qr-coduri-de-bare/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/node-red-citanie-qr-kodov-ciarovych-kodov/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/node-red-branje-qr-kod-crtnih-kod/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/node-red-citanje-qr-kodova-bar-kodova/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/node-red-lue-qr-koodit-viivakoodit/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/node-red-las-qr-koder-streckkoder/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/node-red-doc-ma-qr-ma-vach/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/node-red-qr-kod-barkod-okuma/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/node-red-anagnosi-qr-code-barcode/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/node-red-chetene-qr-kodove-barkodove/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/node-red-chtenie-qr-kodov-shtrikhkodov/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/node-red-chytannia-qr-kodiv-shtrykhkodiv/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="zh-CN" lang="zh-CN" aria-current="true">简体中文</a></li>
+<li><a href="/zh-tw/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>在 Node-RED 流程中识别二维码和条形码（免费节点，无需 API 密钥）</h1>
+<p class="lead">把照片发送到 Node-RED 流程，就能以消息形式得到其中二维码和条形码的文本。QR Code &amp; Barcode Scanner 是适用于 Node-RED 4 和 5 的免费节点。</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1" title="如何在 Node-RED 流程中识别二维码和条形码" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">播放器来自 YouTube。打开本页时，你的浏览器会连接 YouTube。你也可以<a href="https://www.youtube.com/watch?v=CBAUPMfIxvM">在 YouTube 上观看视频</a>。</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">视频逐行内容</h2>
+<p>选择一行，视频就从那里开始。视频有音乐，没有解说。画面文字是英文，配有中文字幕。</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>红。红。红。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=3&amp;autoplay=1" target="film"><span class="film-time">0:03</span> <span>到处都是红色。最后是一盏灯：还什么都没读到。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>已读取：码已读出，灯变成绿色。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=10&amp;autoplay=1" target="film"><span class="film-time">0:10</span> <span>一张箱子的照片进入流程。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=11&amp;autoplay=1" target="film"><span class="film-time">0:11</span> <span>它只经过一个节点：“qr &amp; barcode scan”。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=13&amp;autoplay=1" target="film"><span class="film-time">0:13</span> <span>箱子上的码变成文本：CLAY BOX 0427。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>文本就是一条消息，调试窗口会显示它。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=19&amp;autoplay=1" target="film"><span class="film-time">0:19</span> <span>在今天的清单上吗？在：灯变成绿色。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>卷帘升起，箱子进去。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=23&amp;autoplay=1" target="film"><span class="film-time">0:23</span> <span>一张照片，九个码。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=24&amp;autoplay=1" target="film"><span class="film-time">0:24</span> <span>缺少：HINGES（铰链）。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>在温室里，码告诉你需要多少水：200 ml。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>144 个花园小矮人：不在清单上。灯仍然是红色。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=30&amp;autoplay=1" target="film"><span class="film-time">0:30</span> <span>照片留下，文本继续传递。不上传。不需要 API 密钥。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=32&amp;autoplay=1" target="film"><span class="film-time">0:32</span> <span>QR Code &amp; Barcode Scanner。适用于 Node-RED。</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">操作步骤</h2>
+<ol class="guide-steps">
+<li>在 Node-RED 编辑器中打开菜单，选择“节点管理”（Manage palette），再打开“安装”选项卡。搜索 qrcode-barcode-scanner，安装 <a href="https://flows.nodered.org/node/@qrcode-ai-com/node-red-qrcode-barcode-scanner" hreflang="en">@qrcode-ai-com/node-red-qrcode-barcode-scanner</a>。</li>
+<li>把“qr &amp; barcode scan”节点接在能输出图片的节点之后：HTTP 请求、文件、摄像头或 MQTT 主题。</li>
+<li>点击“部署”，发送一张图片。msg.texts 是每个码的文本，msg.codes 是它的格式。</li>
+<li>接上后续步骤：核对清单、灯、数据库或消息。</li>
+</ol>
+<div>
+<p>一张照片可以包含多个码：视频中，一张货架图片给出九个码，共四种格式（QR、Code 128、Data Matrix 和 Aztec）。</p>
+<ul>
+<li><a href="https://qrcode-ai.com/zh-CN/er-wei-ma-sao-miao-qi/integrations/node-red">分步指南</a></li>
+</ul>
+<p>节点在运行 Node-RED 的机器上读取图片。不上传，不需要 API 密钥，也不用注册账号。免费、开源。</p>
+<p><a class="guide-action" href="https://flows.nodered.org/node/@qrcode-ai-com/node-red-qrcode-barcode-scanner" hreflang="en">免费安装</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">更多视频</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-rust-small.webp" width="720" height="405" loading="lazy" alt="一滴樱桃汁溅在由彩色小方块拼成的二维码上，有些方块带有字母。左侧写着 Scan codes in Rust。">
+<h3><a href="/zh-cn/videos/rust-read-qr-codes-barcodes-image/">用 Rust 从图片中识别二维码和条形码的方法</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-http-small.webp" width="720" height="405" loading="lazy" alt="一箱石榴的照片进入黄铜投入口，二维码中的文本 CRATE-0427 印在红色长条上出来。">
+<h3><a href="/zh-cn/videos/self-hosted-qr-code-scanner-api-docker/">用 Docker 自托管二维码识别 API：部署方法</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="深色笔记中的一张照片，上面有四本书：二维码和条形码的颜色飞散开来，变成一行行文字。">
+<h3><a href="/zh-cn/videos/scan-qr-code-from-image-obsidian/">在 Obsidian 中识别图片里的二维码：操作方法</a></h3>
+<p class="film-time">0:36</p>
+</li>
+</ul>
+<p class="films-all"><a href="/zh-cn/videos/">全部视频</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">扫描和制作二维码、条形码</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/zh-CN/er-wei-ma-sao-miao-qi">在线二维码扫描</a></li>
+<li><a href="https://qrcode-ai.com/zh-CN/tiao-xing-ma-sao-miao-qi">在线条形码扫描</a></li>
+<li><a href="https://qrcode-ai.com/zh-CN/er-wei-ma-sao-miao-qi/app">二维码扫描应用</a></li>
+<li><a href="https://qrcode-ai.com/zh-CN/tiao-xing-ma-sao-miao-qi/app">条形码扫描应用</a></li>
+<li><a href="https://qrcode-ai.com/zh-CN/%E4%BA%8C%E7%BB%B4%E7%A0%81%E7%94%9F%E6%88%90%E5%99%A8">二维码生成器</a></li>
+<li><a href="https://qrcode-ai.com/zh-CN/tiao-xing-ma-sheng-cheng-qi">条形码生成器</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">指南</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/zh-CN/er-wei-ma-sao-miao-qi/integrations">用于网站和工具的二维码扫描器</a></li>
+<li><a href="https://qrcode-ai.com/zh-CN/tiao-xing-ma-sao-miao-qi/integrations">用于网站和工具的条形码扫描器</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">视频中的箱子、货架、温室和小矮人都是为演示制作的图片，上面的码由我们自己绘制。节点、状态和文本截取自 0.1.8 版本在 Node-RED 5.0.12 中的真实运行；灯、卷帘、玻璃珠和水是绘制的。本节点与 Node-RED 和 OpenJS Foundation 没有关联，也未获得其认可。</p>
+</main>
+<footer>
+<p>二维码与条形码扫描器是开源软件。源代码在 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.zh-CN.md">GitHub 仓库</a>，本网站由 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a> 文件夹生成。</p>
+<p>法律文本仅有英文版：<a href="/terms/" hreflang="en">许可证</a> · <a href="/privacy/" hreflang="en">隐私</a></p>
+<p>QR Code AI：<a href="https://qrcode-ai.com/zh-CN">qrcode-ai.com</a>。本页的播放器来自 YouTube，会运行它自己的脚本。</p>
+</footer>
+</body>
+</html>

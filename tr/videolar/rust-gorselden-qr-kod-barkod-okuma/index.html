@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Rust ile görselden QR kod ve barkod okuma · QR Code AI</title>
+<meta name="description" content="Rust ile bir görselden QR kod ve barkod okuyun, tek bir cargo add yeter. Bir taramanın içine yavaş bir bakış. Ücretsiz ve açık kaynaklı. Türkçe altyazılı.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/tr/videolar/rust-gorselden-qr-kod-barkod-okuma/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/rust-lees-qr-kodes-strepieskodes/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/rust-baca-qr-code-barcode-gambar/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/rust-baca-kod-qr-kod-bar-imej/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/rust-llegir-codis-qr-barres-imatge/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/rust-qr-kody-carove-kody-z-obrazku/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/rust-laes-qr-koder-stregkoder-billede/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/rust-qr-codes-barcodes-aus-bild-lesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/rust-leer-codigos-qr-y-de-barras-imagen/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/rust-lire-qr-codes-codes-barres-image/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/rust-lesa-qr-koda-strikamerki-mynd/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/rust-leggere-qr-code-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/rust-qr-bruksniniai-kodai-is-nuotraukos/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/rust-qr-kod-vonalkod-beolvasasa-keprol/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/rust-qr-codes-barcodes-uit-afbeelding/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/rust-les-qr-koder-strekkoder-bilde/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/rust-odczyt-kodow-qr-kreskowych-obraz/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/rust-ler-qr-code-codigo-de-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/rust-ler-qr-codes-codigos-de-barras-imagem/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/rust-coduri-qr-coduri-de-bare-imagine/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/rust-qr-kody-ciarove-kody-z-obrazka/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/rust-branje-qr-kod-crtnih-kod-slika/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/rust-citanje-qr-kodova-bar-kodova-slika/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/rust-lue-qr-koodit-viivakoodit-kuvasta/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/rust-las-qr-koder-streckkoder-bild/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/rust-doc-ma-qr-ma-vach-tu-anh/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/rust-gorselden-qr-kod-barkod-okuma/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/rust-anagnosi-qr-code-barcode-eikona/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/rust-chetene-qr-kod-barkod-ot-snimka/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/rust-chtenie-qr-kodov-shtrikhkodov-foto/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/rust-chytannia-qr-kodiv-shtrykhkodiv-foto/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/rust-read-qr-codes-barcodes-image/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Rust ile görselden QR kod ve barkod okuma">
+<meta property="og:description" content="Rust ile bir görselden QR kod ve barkod okuyun, tek bir cargo add yeter. Bir taramanın içine yavaş bir bakış. Ücretsiz ve açık kaynaklı. Türkçe altyazılı.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/tr/videolar/rust-gorselden-qr-kod-barkod-okuma/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-rust.jpg">
+<meta property="og:image:alt" content="Bir damla vişne suyu, küçük renkli bloklardan yapılmış bir QR koda sıçrıyor; bazı bloklarda harf var. Solda Scan codes in Rust yazıyor.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rust ile görselden QR kod ve barkod okuma">
+<meta name="twitter:description" content="Rust ile bir görselden QR kod ve barkod okuyun, tek bir cargo add yeter. Bir taramanın içine yavaş bir bakış. Ücretsiz ve açık kaynaklı. Türkçe altyazılı.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-rust.jpg">
+<meta name="twitter:image:alt" content="Bir damla vişne suyu, küçük renkli bloklardan yapılmış bir QR koda sıçrıyor; bazı bloklarda harf var. Solda Scan codes in Rust yazıyor.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/tr/#website", "url": "https://qrcode-ai-com.github.io/tr/", "name": "QR Kod ve Barkod Okuyucu", "inLanguage": "tr", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/tr/videolar/rust-gorselden-qr-kod-barkod-okuma/#page", "url": "https://qrcode-ai-com.github.io/tr/videolar/rust-gorselden-qr-kod-barkod-okuma/", "name": "Rust ile görselden QR kod ve barkod okuma", "description": "Rust ile bir görselden QR kod ve barkod okuyun, tek bir cargo add yeter. Bir taramanın içine yavaş bir bakış. Ücretsiz ve açık kaynaklı. Türkçe altyazılı.", "inLanguage": "tr", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/tr/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/tr/videolar/rust-gorselden-qr-kod-barkod-okuma/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/tr/videolar/rust-gorselden-qr-kod-barkod-okuma/#film", "name": "Rust ile görselden QR kod ve barkod okuma", "description": "Rust ile bir görselden QR kod ve barkod okuyun, tek bir cargo add yeter. Bir taramanın içine yavaş bir bakış. Ücretsiz ve açık kaynaklı. Türkçe altyazılı.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-rust.jpg"], "uploadDate": "2026-12-27T06:48:54Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QR Kod ve Barkod Okuyucu", "item": "https://qrcode-ai-com.github.io/tr/"}, {"@type": "ListItem", "position": 2, "name": "QR kod (karekod) ve barkod okuyucu videoları", "item": "https://qrcode-ai-com.github.io/tr/videolar/"}, {"@type": "ListItem", "position": 3, "name": "Rust ile görselden QR kod ve barkod okuma", "item": "https://qrcode-ai-com.github.io/tr/videolar/rust-gorselden-qr-kod-barkod-okuma/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">İçeriğe geç</a>
+<header>
+<p class="brand"><a href="/tr/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR Kod ve Barkod Okuyucu</span></a></p>
+<nav class="site" aria-label="Site">
+<ul>
+<li><a href="/tr/">Ana sayfa</a></li>
+<li><a href="/tr/barkod-okuyucu-kurulumu/">Kurulum</a></li>
+<li><a href="/tr/canva-qr-kod-okutma/">Canva kılavuzu</a></li>
+<li><a href="/tr/qr-kod-okutma-yardim/">Yardım</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/tr/">Demo</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Dil">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Dil: </span>Türkçe</summary>
+<ul>
+<li><a href="/videos/rust-read-qr-codes-barcodes-image/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/rust-lees-qr-kodes-strepieskodes/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/rust-baca-qr-code-barcode-gambar/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/rust-baca-kod-qr-kod-bar-imej/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/rust-llegir-codis-qr-barres-imatge/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/rust-qr-kody-carove-kody-z-obrazku/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/rust-laes-qr-koder-stregkoder-billede/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/rust-qr-codes-barcodes-aus-bild-lesen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/rust-leer-codigos-qr-y-de-barras-imagen/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/rust-lire-qr-codes-codes-barres-image/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/rust-lesa-qr-koda-strikamerki-mynd/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/rust-leggere-qr-code-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/rust-qr-bruksniniai-kodai-is-nuotraukos/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/rust-qr-kod-vonalkod-beolvasasa-keprol/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/rust-qr-codes-barcodes-uit-afbeelding/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/rust-les-qr-koder-strekkoder-bilde/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/rust-odczyt-kodow-qr-kreskowych-obraz/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/rust-ler-qr-code-codigo-de-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/rust-ler-qr-codes-codigos-de-barras-imagem/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/rust-coduri-qr-coduri-de-bare-imagine/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/rust-qr-kody-ciarove-kody-z-obrazka/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/rust-branje-qr-kod-crtnih-kod-slika/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/rust-citanje-qr-kodova-bar-kodova-slika/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/rust-lue-qr-koodit-viivakoodit-kuvasta/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/rust-las-qr-koder-streckkoder-bild/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/rust-doc-ma-qr-ma-vach-tu-anh/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/rust-gorselden-qr-kod-barkod-okuma/" hreflang="tr" lang="tr" aria-current="true">Türkçe</a></li>
+<li><a href="/el/vinteo/rust-anagnosi-qr-code-barcode-eikona/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/rust-chetene-qr-kod-barkod-ot-snimka/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/rust-chtenie-qr-kodov-shtrikhkodov-foto/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/rust-chytannia-qr-kodiv-shtrykhkodiv-foto/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/rust-read-qr-codes-barcodes-image/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/rust-read-qr-codes-barcodes-image/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/rust-read-qr-codes-barcodes-image/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/rust-read-qr-codes-barcodes-image/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/rust-read-qr-codes-barcodes-image/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/rust-read-qr-codes-barcodes-image/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/rust-read-qr-codes-barcodes-image/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/rust-read-qr-codes-barcodes-image/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/rust-read-qr-codes-barcodes-image/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>Rust ile bir görselden QR kod ve barkod okuma (tek bir cargo add)</h1>
+<p class="lead">Bir fotoğraftaki QR kodları ve barkodları birkaç satır Rust ile okuyun. QR Code &amp; Barcode Scanner, crates.io’da bulunan ücretsiz bir crate. Bu video tek bir taramanın içine yavaşça girer: kareler, köşeler, harfler ve kodun üstüne vişne suyu damlayınca olanlar.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=tr&amp;cc_lang_pref=tr&amp;cc_load_policy=1" title="Rust ile görselden QR kod ve barkod okuma" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">Oynatıcı YouTube’undur. Bu sayfa açılınca tarayıcınız YouTube’a bağlanır. <a href="https://www.youtube.com/watch?v=QmjS2ZhX_DE">Videoyu YouTube’da da izleyebilirsiniz</a>.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">Satır satır video</h2>
+<p>Videoyu oradan başlatmak için bir satır seçin. Müzik var, konuşma yok. Ekrandaki sözcükler İngilizcedir, altyazılar Türkçedir.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=tr&amp;cc_lang_pref=tr&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>Gözünüzü kırpın.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=tr&amp;cc_lang_pref=tr&amp;cc_load_policy=1&amp;start=1&amp;autoplay=1" target="film"><span class="film-time">0:01</span> <span>Kaçırdınız.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=tr&amp;cc_lang_pref=tr&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>Pazar tezgâhında dört kod.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=tr&amp;cc_lang_pref=tr&amp;cc_load_policy=1&amp;start=9&amp;autoplay=1" target="film"><span class="film-time">0:09</span> <span>Bir fotoğraf, bir scan çağrısı, bir döngü.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=tr&amp;cc_lang_pref=tr&amp;cc_load_policy=1&amp;start=12&amp;autoplay=1" target="film"><span class="film-time">0:12</span> <span>cargo run --release: dört kod, metin ve konumlarıyla.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=tr&amp;cc_lang_pref=tr&amp;cc_load_policy=1&amp;start=14&amp;autoplay=1" target="film"><span class="film-time">0:14</span> <span>Daha yavaş.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=tr&amp;cc_lang_pref=tr&amp;cc_load_policy=1&amp;start=15&amp;autoplay=1" target="film"><span class="film-time">0:15</span> <span>Her kare ya koyu ya açık. Üç köşe yol gösterir.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=tr&amp;cc_lang_pref=tr&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>25’e 25 kare.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=tr&amp;cc_lang_pref=tr&amp;cc_load_policy=1&amp;start=18&amp;autoplay=1" target="film"><span class="film-time">0:18</span> <span>Sekiz kare bir harf eder. Gerisi yedek, onarım için.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=tr&amp;cc_lang_pref=tr&amp;cc_load_policy=1&amp;start=22&amp;autoplay=1" target="film"><span class="film-time">0:22</span> <span>Vişne suyu: 6 bayt gitti, 6 bayt geri geldi.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=tr&amp;cc_lang_pref=tr&amp;cc_load_policy=1&amp;start=24&amp;autoplay=1" target="film"><span class="film-time">0:24</span> <span>Daha zor: küçük, bulanık, soluk, eğik, dönük, kötü ışıklı.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=tr&amp;cc_lang_pref=tr&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>Puan 69 ve nedenini söylüyor.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=tr&amp;cc_lang_pref=tr&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>Tek motor: tarayıcıda, telefonda, sunucuda, Jupyter’de.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=tr&amp;cc_lang_pref=tr&amp;cc_load_policy=1&amp;start=29&amp;autoplay=1" target="film"><span class="film-time">0:29</span> <span>Programınızın içinde Rust kodu. Ağ isteği yok.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=tr&amp;cc_lang_pref=tr&amp;cc_load_policy=1&amp;start=32&amp;autoplay=1" target="film"><span class="film-time">0:32</span> <span>Rust için QR Code &amp; Barcode Scanner. cargo add qrcode-barcode-scanner</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">Adım adım</h2>
+<ol class="guide-steps">
+<li>Projenize ekleyin: <a href="https://crates.io/crates/qrcode-barcode-scanner" hreflang="en">cargo add qrcode-barcode-scanner</a> (Rust 1.95 veya üstü), sonra main.rs içinde: use qrcode_barcode_scanner::{ImageInput, Scanner};</li>
+<li>Bir fotoğraf okuyun: let image = std::fs::read("photo.jpg")?;</li>
+<li>Tarayın: let report = Scanner::default().scan(ImageInput::encoded(&amp;image))?;</li>
+<li>report.detections içinde gezinin: her kod metni, biçimi ve konumuyla gelir. Şununla çalıştırın: cargo run --release</li>
+</ol>
+<div>
+<p>QR Code, Data Matrix, PDF417, EAN-13, UPC-A, Code 128 ve daha fazlasını okur. report.score, bir QR kodun ne kadar iyi taranacağını 0 ile 100 arasında tahmin eder. Çok küçük, çok bulanık veya kötü aydınlatılmış bir kod okunmadan kalabilir.</p>
+<ul>
+<li><a href="https://qrcode-ai.com/tr-TR/qr-kod-okuyucu/sdk/rust">Rust rehberi</a></li>
+<li><a href="https://docs.rs/qrcode-barcode-scanner" hreflang="en">Belgeler</a></li>
+</ul>
+<p>Kod çözücü, programınızın içinde çalışan Rust kodudur ve hiçbir ağ isteği yapmaz. Ücretsiz ve açık kaynaklı.</p>
+<p><a class="guide-action" href="https://crates.io/crates/qrcode-barcode-scanner" hreflang="en">Ücretsiz yükleyin</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">Diğer videolar</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-nodered-small.webp" width="720" height="405" loading="lazy" alt="Karton kutudaki QR kodun karoları dönüp parlayan sarı harflere dönüşüyor: CLAY BOX. Solda Red, Red ve Read sözcükleri var, sonuncusu yeşil.">
+<h3><a href="/tr/videolar/node-red-qr-kod-barkod-okuma/">Node-RED: akışta QR kod ve barkod okuma</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-http-small.webp" width="720" height="405" loading="lazy" alt="Bir kasa narın fotoğrafı pirinç bir yarığa giriyor, QR kodunun metni CRATE-0427 kırmızı bir şerit üzerinde çıkıyor.">
+<h3><a href="/tr/videolar/docker-qr-kod-okuyucu-api-sunucu/">Kendi sunucunuzda QR kod okuyucu API: Docker</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="Koyu renkli bir notta dört kitabın fotoğrafı: QR kodlarının ve barkodun renkleri uçuşup metin satırlarına dönüşüyor.">
+<h3><a href="/tr/videolar/obsidian-gorselden-qr-kod-tarama/">Obsidian’da görselden QR kod nasıl taranır</a></h3>
+<p class="film-time">0:36</p>
+</li>
+</ul>
+<p class="films-all"><a href="/tr/videolar/">Tüm videolar</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">Kod okuma ve oluşturma</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/tr-TR/qr-kod-okuyucu">Çevrim içi QR kod okuyucu</a></li>
+<li><a href="https://qrcode-ai.com/tr-TR/barkod-okuyucu">Çevrim içi barkod okuyucu</a></li>
+<li><a href="https://qrcode-ai.com/tr-TR/qr-kod-okuyucu/app">Karekod okuyucu uygulaması</a></li>
+<li><a href="https://qrcode-ai.com/tr-TR/barkod-okuyucu/app">Barkod okuyucu uygulaması</a></li>
+<li><a href="https://qrcode-ai.com/tr-TR/qr-kod-olu%C5%9Fturma">QR kod oluşturucu</a></li>
+<li><a href="https://qrcode-ai.com/tr-TR/barkod-olu%C5%9Fturma">Barkod oluşturucu</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">Rehberler</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/tr-TR/qr-kod-okuyucu/integrations">Siteniz ve araçlarınız için QR kod okuyucu</a></li>
+<li><a href="https://qrcode-ai.com/tr-TR/barkod-okuyucu/integrations">Siteniz ve araçlarınız için barkod okuyucu</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">Balon, diğer donmuş anlar ve pazar tezgâhı bu video için hazırlanmış görsellerdir. Ekrandaki yanıtlar 0.15.0 sürümünün gerçek çalıştırmalarından gelir: terminaldeki program, bir web sayfası, komut satırı ve JupyterLab. Sayfayı kendi tarzımızda filme aldık: kamera, ışık ve hareket eden bloklar bize aittir. Lekeli etiket gerçekten tarandı; 6 baytı yanlıştı. Bu crate’in Rust Foundation veya Project Jupyter ile bir bağlantısı yoktur ve onların onayını taşımaz.</p>
+</main>
+<footer>
+<p>QR Kod ve Barkod Okuyucu açık kaynaklıdır. Kaynak kodu <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.tr.md">GitHub deposunda</a> bulunur; bu site de <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a> klasöründen üretilir.</p>
+<p>Yasal metinler yalnızca İngilizcedir: <a href="/terms/" hreflang="en">Lisanslar</a> · <a href="/privacy/" hreflang="en">Gizlilik</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/tr-TR">qrcode-ai.com</a>. Bu sayfadaki oynatıcı YouTube’undur ve kendi betiklerini çalıştırır.</p>
+</footer>
+</body>
+</html>
