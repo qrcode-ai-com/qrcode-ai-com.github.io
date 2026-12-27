@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Python: QR kodovi i bar-kodovi iz fascikle · QR Code AI</title>
+<meta name="description" content="Pročitajte QR kodove i bar-kodove sa jedne fotografije ili iz cele fascikle, uz nekoliko redova Python koda. Besplatan paket otvorenog koda. Uz srpski titl.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/sr/video/python-qr-kodovi-bar-kodovi-fascikla/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/python-read-qr-codes-barcodes-folder/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/python-lees-qr-kodes-strepieskodes-leergids/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/python-baca-qr-code-barcode-folder/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/python-baca-kod-qr-kod-bar-folder/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/python-llegir-codis-qr-barres-carpeta/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/python-qr-kody-carove-kody-slozka/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/python-laes-qr-koder-stregkoder-mappe/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/python-qr-codes-barcodes-ordner-auslesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/python-leer-qr-codigos-de-barras-en-lote/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/python-lire-qr-codes-codes-barres-dossier/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/python-lesa-qr-koda-strikamerki-mappa/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/python-leggere-qr-code-barcode-cartella/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/python-qr-bruksniniai-kodai-is-aplanko/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/python-qr-kodok-vonalkodok-mappabol/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/python-qr-codes-barcodes-lezen-map/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/python-les-qr-koder-strekkoder-mappe/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/python-odczyt-kodow-qr-kreskowych-folder/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/python-ler-qr-code-codigo-de-barras-em-lote/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/python-ler-qr-codes-codigos-de-barras-pasta/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/python-coduri-qr-coduri-de-bare-dosar/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/python-qr-kody-ciarove-kody-priecinok/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/python-qr-kode-crtne-kode-mapa/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/python-qr-kodovi-bar-kodovi-fascikla/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/python-lue-qr-koodit-viivakoodit-kansiosta/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/python-las-qr-koder-streckkoder-mapp/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/python-doc-ma-qr-ma-vach-thu-muc-anh/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/python-klasordeki-qr-kod-barkod-okuma/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/python-qr-code-barcode-fakelos/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/python-qr-kodove-barkodove-papka/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/python-raspoznavanie-qr-shtrikhkodov-v-papke/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/python-rozpiznavannia-qr-shtrykhkodiv-teka/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/python-read-qr-codes-barcodes-folder/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/python-read-qr-codes-barcodes-folder/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/python-read-qr-codes-barcodes-folder/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/python-read-qr-codes-barcodes-folder/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/python-read-qr-codes-barcodes-folder/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/python-read-qr-codes-barcodes-folder/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/python-read-qr-codes-barcodes-folder/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/python-read-qr-codes-barcodes-folder/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/python-read-qr-codes-barcodes-folder/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/python-read-qr-codes-barcodes-folder/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="sr_RS">
+<meta property="og:title" content="Python: QR kodovi i bar-kodovi iz fascikle">
+<meta property="og:description" content="Pročitajte QR kodove i bar-kodove sa jedne fotografije ili iz cele fascikle, uz nekoliko redova Python koda. Besplatan paket otvorenog koda. Uz srpski titl.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/sr/video/python-qr-kodovi-bar-kodovi-fascikla/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-python.jpg">
+<meta property="og:image:alt" content="Tri svetleće narandžaste strelice na betonskom zidu i koncertni plakat sa QR kodom.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Python: QR kodovi i bar-kodovi iz fascikle">
+<meta name="twitter:description" content="Pročitajte QR kodove i bar-kodove sa jedne fotografije ili iz cele fascikle, uz nekoliko redova Python koda. Besplatan paket otvorenog koda. Uz srpski titl.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-python.jpg">
+<meta name="twitter:image:alt" content="Tri svetleće narandžaste strelice na betonskom zidu i koncertni plakat sa QR kodom.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/sr/#website", "url": "https://qrcode-ai-com.github.io/sr/", "name": "Čitač QR kodova i bar-kodova", "inLanguage": "sr", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/sr/video/python-qr-kodovi-bar-kodovi-fascikla/#page", "url": "https://qrcode-ai-com.github.io/sr/video/python-qr-kodovi-bar-kodovi-fascikla/", "name": "Python: QR kodovi i bar-kodovi iz fascikle", "description": "Pročitajte QR kodove i bar-kodove sa jedne fotografije ili iz cele fascikle, uz nekoliko redova Python koda. Besplatan paket otvorenog koda. Uz srpski titl.", "inLanguage": "sr", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/sr/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/sr/video/python-qr-kodovi-bar-kodovi-fascikla/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/sr/video/python-qr-kodovi-bar-kodovi-fascikla/#film", "name": "Python: QR kodovi i bar-kodovi iz fascikle", "description": "Pročitajte QR kodove i bar-kodove sa jedne fotografije ili iz cele fascikle, uz nekoliko redova Python koda. Besplatan paket otvorenog koda. Uz srpski titl.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-python.jpg"], "uploadDate": "2026-12-27T04:15:00Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/-jW8lIWXmTo", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Čitač QR kodova i bar-kodova", "item": "https://qrcode-ai-com.github.io/sr/"}, {"@type": "ListItem", "position": 2, "name": "Skener QR kodova i bar kodova: video snimci", "item": "https://qrcode-ai-com.github.io/sr/video/"}, {"@type": "ListItem", "position": 3, "name": "Python: QR kodovi i bar-kodovi iz fascikle", "item": "https://qrcode-ai-com.github.io/sr/video/python-qr-kodovi-bar-kodovi-fascikla/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">Pređi na sadržaj</a>
+<header>
+<p class="brand"><a href="/sr/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>Čitač QR kodova i bar-kodova</span></a></p>
+<nav class="site" aria-label="Sajt">
+<ul>
+<li><a href="/sr/">Početna</a></li>
+<li><a href="/sr/instalacija-bar-kod-citaca/">Instalacija</a></li>
+<li><a href="/sr/skeniranje-qr-koda-canva/">Vodič za Canvu</a></li>
+<li><a href="/sr/skeniranje-qr-koda-sa-slike/">Pomoć</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/sr/">Demo</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Jezik">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Jezik: </span>Srpski</summary>
+<ul>
+<li><a href="/videos/python-read-qr-codes-barcodes-folder/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/python-lees-qr-kodes-strepieskodes-leergids/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/python-baca-qr-code-barcode-folder/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/python-baca-kod-qr-kod-bar-folder/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/python-llegir-codis-qr-barres-carpeta/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/python-qr-kody-carove-kody-slozka/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/python-laes-qr-koder-stregkoder-mappe/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/python-qr-codes-barcodes-ordner-auslesen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/python-leer-qr-codigos-de-barras-en-lote/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/python-lire-qr-codes-codes-barres-dossier/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/python-lesa-qr-koda-strikamerki-mappa/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/python-leggere-qr-code-barcode-cartella/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/python-qr-bruksniniai-kodai-is-aplanko/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/python-qr-kodok-vonalkodok-mappabol/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/python-qr-codes-barcodes-lezen-map/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/python-les-qr-koder-strekkoder-mappe/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/python-odczyt-kodow-qr-kreskowych-folder/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/python-ler-qr-code-codigo-de-barras-em-lote/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/python-ler-qr-codes-codigos-de-barras-pasta/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/python-coduri-qr-coduri-de-bare-dosar/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/python-qr-kody-ciarove-kody-priecinok/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/python-qr-kode-crtne-kode-mapa/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/python-qr-kodovi-bar-kodovi-fascikla/" hreflang="sr" lang="sr" aria-current="true">Srpski</a></li>
+<li><a href="/fi/videot/python-lue-qr-koodit-viivakoodit-kansiosta/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/python-las-qr-koder-streckkoder-mapp/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/python-doc-ma-qr-ma-vach-thu-muc-anh/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/python-klasordeki-qr-kod-barkod-okuma/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/python-qr-code-barcode-fakelos/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/python-qr-kodove-barkodove-papka/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/python-raspoznavanie-qr-shtrikhkodov-v-papke/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/python-rozpiznavannia-qr-shtrykhkodiv-teka/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/python-read-qr-codes-barcodes-folder/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/python-read-qr-codes-barcodes-folder/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/python-read-qr-codes-barcodes-folder/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/python-read-qr-codes-barcodes-folder/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/python-read-qr-codes-barcodes-folder/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/python-read-qr-codes-barcodes-folder/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/python-read-qr-codes-barcodes-folder/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/python-read-qr-codes-barcodes-folder/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/python-read-qr-codes-barcodes-folder/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>Kako pročitati QR kodove i bar-kodove sa slike u Python-u (samo jedan pip install)</h1>
+<p class="lead">Pročitajte QR kodove i bar-kodove sa jedne fotografije ili iz cele fascikle, uz nekoliko redova Python koda. QR Code &amp; Barcode Scanner je besplatan paket na PyPI-ju, sa celim dekoderom u sebi, napisanim u jeziku Rust.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/-jW8lIWXmTo?hl=sr&amp;cc_lang_pref=sr&amp;cc_load_policy=1" title="Python: QR kodovi i bar-kodovi iz fascikle" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">Plejer pripada YouTube-u. Vaš pregledač se povezuje sa YouTube-om čim se ova stranica otvori. Možete i da <a href="https://www.youtube.com/watch?v=-jW8lIWXmTo">pogledate video na YouTube-u</a>.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">Video red po red</h2>
+<p>Izaberite red i video će početi odatle. U njemu ima muzike, ali nema govora. Reči na ekranu su na engleskom, uz srpski titl.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/-jW8lIWXmTo?hl=sr&amp;cc_lang_pref=sr&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>Pratite strelice.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/-jW8lIWXmTo?hl=sr&amp;cc_lang_pref=sr&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>Vi ste na redu.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/-jW8lIWXmTo?hl=sr&amp;cc_lang_pref=sr&amp;cc_load_policy=1&amp;start=8&amp;autoplay=1" target="film"><span class="film-time">0:08</span> <span>Unesite pip install qrcode-barcode-scanner</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/-jW8lIWXmTo?hl=sr&amp;cc_lang_pref=sr&amp;cc_load_policy=1&amp;start=9&amp;autoplay=1" target="film"><span class="film-time">0:09</span> <span>Uvezite ga i otvorite fotografiju.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/-jW8lIWXmTo?hl=sr&amp;cc_lang_pref=sr&amp;cc_load_policy=1&amp;start=11&amp;autoplay=1" target="film"><span class="film-time">0:11</span> <span>Jedan poziv skenira fotografiju.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/-jW8lIWXmTo?hl=sr&amp;cc_lang_pref=sr&amp;cc_load_policy=1&amp;start=13&amp;autoplay=1" target="film"><span class="film-time">0:13</span> <span>Kod sa plakata postaje tekst.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/-jW8lIWXmTo?hl=sr&amp;cc_lang_pref=sr&amp;cc_load_policy=1&amp;start=15&amp;autoplay=1" target="film"><span class="film-time">0:15</span> <span>Cela fascikla: deset fotografija, jedanaest kodova, jedna tabela.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/-jW8lIWXmTo?hl=sr&amp;cc_lang_pref=sr&amp;cc_load_policy=1&amp;start=19&amp;autoplay=1" target="film"><span class="film-time">0:19</span> <span>Svaki red ima svoj format i tekst.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/-jW8lIWXmTo?hl=sr&amp;cc_lang_pref=sr&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>Teže: pocepan plakat, snimljen sa strane.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/-jW8lIWXmTo?hl=sr&amp;cc_lang_pref=sr&amp;cc_load_policy=1&amp;start=23&amp;autoplay=1" target="film"><span class="film-time">0:23</span> <span>Profil fast ne nalazi ništa. Profil full čita kod.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/-jW8lIWXmTo?hl=sr&amp;cc_lang_pref=sr&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>Sunce izbledi plakat i ocena njegovog koda pada: 75, 57, 51, 19.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/-jW8lIWXmTo?hl=sr&amp;cc_lang_pref=sr&amp;cc_load_policy=1&amp;start=30&amp;autoplay=1" target="film"><span class="film-time">0:30</span> <span>Nula zavisnosti. Nijedna slika ne napušta vaš računar.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/-jW8lIWXmTo?hl=sr&amp;cc_lang_pref=sr&amp;cc_load_policy=1&amp;start=32&amp;autoplay=1" target="film"><span class="film-time">0:32</span> <span>QR Code &amp; Barcode Scanner za Python. pip install qrcode-barcode-scanner</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">Korak po korak</h2>
+<ol class="guide-steps">
+<li>Instalirajte ga: pip install <a href="https://pypi.org/project/qrcode-barcode-scanner/" hreflang="en">qrcode-barcode-scanner</a> (Python 3.9 ili noviji).</li>
+<li>Uvezite ga: import qrcode_barcode_scanner as qr</li>
+<li>Skenirajte fotografiju: report = qr.scan(open("photo.jpg", "rb").read())</li>
+<li>Pročitajte report["detections"]: svaki kod stiže sa svojim tekstom, formatom i mestom.</li>
+</ol>
+<div>
+<p>Čita QR Code, Data Matrix, PDF417, Aztec, Code 128, UPC-A i druge. Podrazumevano mu za tešku fotografiju treba do 4 sekunde; profile="fast" staje ranije i može da propusti oštećen kod. report["score"] procenjuje koliko će se dobro QR kod skenirati, od 0 do 100.</p>
+<ul>
+<li><a href="https://qrcode-ai.com/sr-RS/skener-qr-koda/sdk/python">Vodič za Python</a></li>
+<li><a href="https://qrcode-barcode-scanner.readthedocs.io/en/latest/" hreflang="en">Dokumentacija</a></li>
+</ul>
+<p>Nema sistemske biblioteke za instaliranje i nijedna slika ne napušta vaš računar. Besplatan je i otvorenog koda.</p>
+<p><a class="guide-action" href="https://pypi.org/project/qrcode-barcode-scanner/" hreflang="en">Instalirajte besplatno</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">Još video snimaka</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="Fotografija četiri knjige u tamnoj belešci: boje njihovih QR kodova i bar-koda odlaze i postaju redovi teksta.">
+<h3><a href="/sr/video/skeniranje-qr-koda-sa-slike-obsidian/">Skeniranje QR koda sa slike u Obsidianu</a></h3>
+<p class="film-time">0:36</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-action-small.webp" width="720" height="405" loading="lazy" alt="Tabak istih plavih menija sa limunom i QR kodom: na svakom zelena kvačica, a na jednom veliki crveni krst.">
+<h3><a href="/sr/video/provera-qr-kodova-bar-kodova-github-actions/">Provera QR kodova i bar-kodova: GitHub Actions</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-web-small.webp" width="720" height="405" loading="lazy" alt="Narandžasto oko sove i okrugla slika kamere na veb-stranici sa QR kodom na etiketi biljke.">
+<h3><a href="/sr/video/citac-bar-kodova-qr-kodova-javascript/">Čitač bar-kodova i QR kodova za JavaScript</a></h3>
+<p class="film-time">0:36</p>
+</li>
+</ul>
+<p class="films-all"><a href="/sr/video/">Svi video snimci</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">Čitanje i pravljenje kodova</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/sr-RS/skener-qr-koda">QR skener na internetu</a></li>
+<li><a href="https://qrcode-ai.com/sr-RS/barkod-skener">Bar kod čitač na internetu</a></li>
+<li><a href="https://qrcode-ai.com/sr-RS/skener-qr-koda/app">Aplikacija za skeniranje QR koda</a></li>
+<li><a href="https://qrcode-ai.com/sr-RS/barkod-skener/app">Aplikacija za skeniranje bar koda</a></li>
+<li><a href="https://qrcode-ai.com/sr-RS/napravite-qr-kod">Generator QR kodova</a></li>
+<li><a href="https://qrcode-ai.com/sr-RS/generator-barkodova">Generator bar kodova</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">Vodiči</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/sr-RS/skener-qr-koda/integrations">QR skener za vaš sajt i vaše alate</a></li>
+<li><a href="https://qrcode-ai.com/sr-RS/barkod-skener/integrations">Bar kod čitač za vaš sajt i vaše alate</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">Plakati, bedž, karte i proizvodi u ovom videu su primeri napravljeni za demo. Odgovori potiču iz pravih pokretanja verzije 0.15.0 u Jupyter svesci, koja za tabelu i slike koristi i pandas i Pillow. Stranica je snimljena na naš način: kamera, svetlo i leteći kvadratići su naši. Ovaj paket nije povezan sa Python Software Foundation ni sa Project Jupyter, niti su ga oni odobrili.</p>
+</main>
+<footer>
+<p>Čitač QR kodova i bar-kodova ima otvoren kod. Kod je u <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.sr.md">repozitorijumu na GitHubu</a>, a ovaj sajt nastaje iz foldera <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>Pravni tekstovi su samo na engleskom: <a href="/terms/" hreflang="en">Licence</a> · <a href="/privacy/" hreflang="en">Privatnost</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/sr-RS">qrcode-ai.com</a>. Plejer na ovoj stranici pripada YouTube-u i pokreće sopstvene skripte.</p>
+</footer>
+</body>
+</html>

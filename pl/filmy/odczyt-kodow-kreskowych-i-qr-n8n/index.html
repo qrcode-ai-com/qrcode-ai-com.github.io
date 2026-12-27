@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Odczyt kodów kreskowych i QR w workflow n8n · QR Code AI</title>
+<meta name="description" content="Odczytuj kody kreskowe i kody QR ze zdjęć w workflow n8n i przekazuj dane do następnego kroku. Darmowy i open source (MIT). Z polskimi napisami.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/pl/filmy/odczyt-kodow-kreskowych-i-qr-n8n/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/strepieskodes-en-qr-kodes-lees-n8n/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/cara-baca-barcode-qr-code-n8n/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/cara-baca-kod-bar-dan-kod-qr-n8n/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/llegir-codis-de-barres-i-qr-n8n/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/cteni-carovych-kodu-a-qr-kodu-n8n/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/laes-stregkoder-og-qr-koder-n8n/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/barcodes-und-qr-codes-auslesen-n8n/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/leer-codigos-de-barras-y-qr-n8n/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/lire-codes-barres-qr-codes-n8n/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/lesa-strikamerki-og-qr-koda-n8n/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/leggere-codici-a-barre-qr-code-n8n/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/bruksniniu-ir-qr-kodu-nuskaitymas-n8n/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/vonalkod-es-qr-kod-beolvasasa-n8n/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/barcodes-en-qr-codes-lezen-n8n/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/les-strekkoder-og-qr-koder-n8n/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/odczyt-kodow-kreskowych-i-qr-n8n/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/ler-codigo-de-barras-e-qr-code-n8n/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/ler-codigos-de-barras-e-qr-codes-n8n/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/citire-coduri-de-bare-si-qr-n8n/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/citanie-ciarovych-kodov-a-qr-kodov-n8n/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/branje-crtnih-kod-in-qr-kod-n8n/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/citanje-bar-kodova-i-qr-kodova-n8n/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/viivakoodit-ja-qr-koodit-n8n/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/las-streckkoder-och-qr-koder-n8n/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/doc-ma-vach-va-ma-qr-trong-n8n/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/barkod-ve-qr-kod-okuma-n8n/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/anagnosi-barcode-kai-qr-code-n8n/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/chetene-na-barkod-i-qr-kod-n8n/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/schitat-shtrikh-kod-i-qr-kod-n8n/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/zchytaty-shtrykh-kod-i-qr-kod-n8n/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/read-barcodes-qr-codes-n8n-workflow/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:title" content="Odczyt kodów kreskowych i QR w workflow n8n">
+<meta property="og:description" content="Odczytuj kody kreskowe i kody QR ze zdjęć w workflow n8n i przekazuj dane do następnego kroku. Darmowy i open source (MIT). Z polskimi napisami.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/pl/filmy/odczyt-kodow-kreskowych-i-qr-n8n/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-n8n.jpg">
+<meta property="og:image:alt" content="Pudełko leku w workflow n8n i tabela z numerem produktu, serią i datą ważności.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Odczyt kodów kreskowych i QR w workflow n8n">
+<meta name="twitter:description" content="Odczytuj kody kreskowe i kody QR ze zdjęć w workflow n8n i przekazuj dane do następnego kroku. Darmowy i open source (MIT). Z polskimi napisami.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-n8n.jpg">
+<meta name="twitter:image:alt" content="Pudełko leku w workflow n8n i tabela z numerem produktu, serią i datą ważności.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/pl/#website", "url": "https://qrcode-ai-com.github.io/pl/", "name": "Skaner kodów QR i kodów kreskowych", "inLanguage": "pl", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/pl/filmy/odczyt-kodow-kreskowych-i-qr-n8n/#page", "url": "https://qrcode-ai-com.github.io/pl/filmy/odczyt-kodow-kreskowych-i-qr-n8n/", "name": "Odczyt kodów kreskowych i QR w workflow n8n", "description": "Odczytuj kody kreskowe i kody QR ze zdjęć w workflow n8n i przekazuj dane do następnego kroku. Darmowy i open source (MIT). Z polskimi napisami.", "inLanguage": "pl", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/pl/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/pl/filmy/odczyt-kodow-kreskowych-i-qr-n8n/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/pl/filmy/odczyt-kodow-kreskowych-i-qr-n8n/#film", "name": "Odczyt kodów kreskowych i QR w workflow n8n", "description": "Odczytuj kody kreskowe i kody QR ze zdjęć w workflow n8n i przekazuj dane do następnego kroku. Darmowy i open source (MIT). Z polskimi napisami.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-n8n.jpg"], "uploadDate": "2026-12-27T02:51:26Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/IadBN76VTu4", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Skaner kodów QR i kodów kreskowych", "item": "https://qrcode-ai-com.github.io/pl/"}, {"@type": "ListItem", "position": 2, "name": "Skaner kodów QR i kreskowych: wszystkie filmy", "item": "https://qrcode-ai-com.github.io/pl/filmy/"}, {"@type": "ListItem", "position": 3, "name": "Odczyt kodów kreskowych i QR w workflow n8n", "item": "https://qrcode-ai-com.github.io/pl/filmy/odczyt-kodow-kreskowych-i-qr-n8n/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">Przejdź do treści</a>
+<header>
+<p class="brand"><a href="/pl/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>Skaner QR i kodów kreskowych</span></a></p>
+<nav class="site" aria-label="Strona">
+<ul>
+<li><a href="/pl/">Start</a></li>
+<li><a href="/pl/instalacja-skanera-qr/">Instalacja</a></li>
+<li><a href="/pl/skanowanie-kodu-qr-canva/">Poradnik Canva</a></li>
+<li><a href="/pl/jak-zeskanowac-kod-qr/">Pomoc</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/pl/">Demo</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Język">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Język: </span>Polski</summary>
+<ul>
+<li><a href="/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/strepieskodes-en-qr-kodes-lees-n8n/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/cara-baca-barcode-qr-code-n8n/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/cara-baca-kod-bar-dan-kod-qr-n8n/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/llegir-codis-de-barres-i-qr-n8n/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/cteni-carovych-kodu-a-qr-kodu-n8n/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/laes-stregkoder-og-qr-koder-n8n/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/barcodes-und-qr-codes-auslesen-n8n/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/leer-codigos-de-barras-y-qr-n8n/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/lire-codes-barres-qr-codes-n8n/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/lesa-strikamerki-og-qr-koda-n8n/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/leggere-codici-a-barre-qr-code-n8n/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/bruksniniu-ir-qr-kodu-nuskaitymas-n8n/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/vonalkod-es-qr-kod-beolvasasa-n8n/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/barcodes-en-qr-codes-lezen-n8n/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/les-strekkoder-og-qr-koder-n8n/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/odczyt-kodow-kreskowych-i-qr-n8n/" hreflang="pl" lang="pl" aria-current="true">Polski</a></li>
+<li><a href="/pt-br/videos/ler-codigo-de-barras-e-qr-code-n8n/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/ler-codigos-de-barras-e-qr-codes-n8n/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/citire-coduri-de-bare-si-qr-n8n/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/citanie-ciarovych-kodov-a-qr-kodov-n8n/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/branje-crtnih-kod-in-qr-kod-n8n/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/citanje-bar-kodova-i-qr-kodova-n8n/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/viivakoodit-ja-qr-koodit-n8n/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/las-streckkoder-och-qr-koder-n8n/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/doc-ma-vach-va-ma-qr-trong-n8n/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/barkod-ve-qr-kod-okuma-n8n/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/anagnosi-barcode-kai-qr-code-n8n/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/chetene-na-barkod-i-qr-kod-n8n/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/schitat-shtrikh-kod-i-qr-kod-n8n/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/zchytaty-shtrykh-kod-i-qr-kod-n8n/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>Odczyt kodów kreskowych i kodów QR w workflow n8n (darmowy community node)</h1>
+<p class="lead">Odczytuj kody kreskowe i kody QR ze zdjęć w workflow n8n i przekazuj dane do następnego kroku. QR Code &amp; Barcode Scanner to darmowy węzeł społeczności (community node) do n8n, dostępny w npm jako @qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=pl&amp;cc_lang_pref=pl&amp;cc_load_policy=1" title="Odczyt kodów kreskowych i QR w workflow n8n" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">Odtwarzacz należy do YouTube. Przeglądarka łączy się z YouTube po otwarciu tej strony. Możesz też <a href="https://www.youtube.com/watch?v=IadBN76VTu4">obejrzeć film w YouTube</a>.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">Film wiersz po wierszu</h2>
+<p>Wybierz wiersz, a film zacznie się od niego. Jest muzyka, nie ma lektora. Słowa na ekranie są po angielsku, z polskimi napisami.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=pl&amp;cc_lang_pref=pl&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>Jedno prowadzi do drugiego.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=pl&amp;cc_lang_pref=pl&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>Do n8n trafiają zdjęcia, a kody wychodzą jako dane.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=pl&amp;cc_lang_pref=pl&amp;cc_load_policy=1&amp;start=10&amp;autoplay=1" target="film"><span class="film-time">0:10</span> <span>Workflow działa.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=pl&amp;cc_lang_pref=pl&amp;cc_load_policy=1&amp;start=12&amp;autoplay=1" target="film"><span class="film-time">0:12</span> <span>Kod kreskowy z kartonu staje się tekstem.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=pl&amp;cc_lang_pref=pl&amp;cc_load_policy=1&amp;start=15&amp;autoplay=1" target="film"><span class="film-time">0:15</span> <span>Z tekstu powstają produkt, partia i numer seryjny.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=pl&amp;cc_lang_pref=pl&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>Wiadomość gotowa: „Partia 4827 dotarła. Nr seryjny 0042.”</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=pl&amp;cc_lang_pref=pl&amp;cc_load_policy=1&amp;start=19&amp;autoplay=1" target="film"><span class="film-time">0:19</span> <span>Leki: produkt, partia i data ważności (Data Matrix)</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=pl&amp;cc_lang_pref=pl&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>Bilety kolejowe (PDF417)</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=pl&amp;cc_lang_pref=pl&amp;cc_load_policy=1&amp;start=23&amp;autoplay=1" target="film"><span class="film-time">0:23</span> <span>Szesnaście etykiet, jedno zdjęcie (EAN-13)</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=pl&amp;cc_lang_pref=pl&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>Identyfikatory gości (kod QR)</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=pl&amp;cc_lang_pref=pl&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>Kody wkomponowane w ilustrację</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=pl&amp;cc_lang_pref=pl&amp;cc_load_policy=1&amp;start=30&amp;autoplay=1" target="film"><span class="film-time">0:30</span> <span>Na Twoim serwerze. Bez klucza API. Bez przesyłania.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=pl&amp;cc_lang_pref=pl&amp;cc_load_policy=1&amp;start=32&amp;autoplay=1" target="film"><span class="film-time">0:32</span> <span>QR Code &amp; Barcode Scanner. Community node do n8n.</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">Krok po kroku</h2>
+<ol class="guide-steps">
+<li>We własnym n8n otwórz Settings › Community nodes, wybierz Install i wpisz <a href="https://www.npmjs.com/package/@qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner" hreflang="en">@qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner</a>.</li>
+<li>Dodaj węzeł po dowolnym kroku, który zwraca obraz.</li>
+<li>Użyj tekstu i formatu każdego kodu w następnym węźle, na przykład w tabeli lub wiadomości.</li>
+</ol>
+<div>
+<p>Odczytuje 20 formatów. W tym filmie: kod kreskowy GS1 na kartonie, Data Matrix na leku, PDF417 na bilecie kolejowym, szesnaście etykiet EAN-13 na jednym zdjęciu, kontakt w kodzie QR i kod wkomponowany w ilustrację.</p>
+<p>Skanowanie odbywa się na Twoim własnym serwerze: bez klucza API i bez przesyłania plików. Darmowy i open source (MIT). Wymaga n8n na własnym serwerze z Node.js 22 lub nowszym. Nie da się go zainstalować w n8n Cloud.</p>
+<p><a class="guide-action" href="https://www.npmjs.com/package/@qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner" hreflang="en">Zainstaluj za darmo</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">Więcej filmów</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="Zdjęcie czterech książek w ciemnej notatce: kolory ich kodów QR i kodu kreskowego odlatują i zamieniają się w wiersze tekstu.">
+<h3><a href="/pl/filmy/skanowanie-kodu-qr-z-obrazu-obsidian/">Skanowanie kodu QR z obrazu w Obsidianie</a></h3>
+<p class="film-time">0:36</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-action-small.webp" width="720" height="405" loading="lazy" alt="Arkusz jednakowych niebieskich kart menu z cytryną i kodem QR: na każdej zielony znaczek, a na jednej duży czerwony krzyżyk.">
+<h3><a href="/pl/filmy/sprawdz-kody-qr-kreskowe-github-actions/">Sprawdź kody QR i kreskowe z GitHub Actions</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-python-small.webp" width="720" height="405" loading="lazy" alt="Trzy świecące pomarańczowe strzałki na betonowej ścianie i plakat koncertu z kodem QR.">
+<h3><a href="/pl/filmy/python-odczyt-kodow-qr-kreskowych-folder/">Python: odczyt kodów QR i kreskowych z folderu</a></h3>
+<p class="film-time">0:37</p>
+</li>
+</ul>
+<p class="films-all"><a href="/pl/filmy/">Wszystkie filmy</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">Odczytywanie i tworzenie kodów</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-qr">Skaner kodów QR online</a></li>
+<li><a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-kreskowych">Skaner kodów kreskowych online</a></li>
+<li><a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-qr/app">Aplikacja do skanowania kodów QR</a></li>
+<li><a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-kreskowych/app">Aplikacja do skanowania kodów kreskowych</a></li>
+<li><a href="https://qrcode-ai.com/pl-PL/generator-kod%C3%B3w-qr">Generator kodów QR</a></li>
+<li><a href="https://qrcode-ai.com/pl-PL/generator-kod%C3%B3w-kreskowych">Generator kodów kreskowych</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">Poradniki</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-qr/integrations">Skaner kodów QR na Twoją stronę i do Twoich narzędzi</a></li>
+<li><a href="https://qrcode-ai.com/pl-PL/skaner-kod%C3%B3w-kreskowych/integrations">Skaner kodów kreskowych na Twoją stronę i do Twoich narzędzi</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">Węzły, panele i tabele w tym filmie to nagrania prawdziwego produktu. Wędrujące litery i unoszące się kreski to animacja. Karton, lek, bilet, etykiety i identyfikator to przykłady przygotowane na potrzeby demonstracji. Ten węzeł nie jest powiązany z n8n GmbH i nie jest przez n8n GmbH rekomendowany.</p>
+</main>
+<footer>
+<p>Skaner kodów QR i kodów kreskowych to projekt open source. Kod źródłowy znajdziesz w <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.pl.md">repozytorium na GitHubie</a>, a ta strona powstaje z folderu <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>Teksty prawne są dostępne tylko po angielsku: <a href="/terms/" hreflang="en">Licencje</a> · <a href="/privacy/" hreflang="en">Prywatność</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/pl-PL">qrcode-ai.com</a>. Odtwarzacz na tej stronie należy do YouTube i uruchamia własne skrypty.</p>
+</footer>
+</body>
+</html>

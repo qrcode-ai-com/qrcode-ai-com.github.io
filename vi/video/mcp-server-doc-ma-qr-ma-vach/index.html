@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>MCP server đọc mã QR và mã vạch cho AI agent · QR Code AI</title>
+<meta name="description" content="QR Code &amp; Barcode Scanner là MCP server miễn phí, cho agent của bạn nội dung chính xác của từng mã. Không cần tài khoản, không cần khóa API.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/vi/video/mcp-server-doc-ma-qr-ma-vach/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/qr-code-barcode-mcp-server/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/mcp-bediener-qr-kode-strepieskode/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/mcp-server-qr-code-barcode/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/mcp-server-kod-qr-kod-bar/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/servidor-mcp-codis-qr-codis-de-barres/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/mcp-server-qr-kody-carove-kody/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/mcp-server-qr-koder-stregkoder/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/mcp-server-qr-codes-barcodes/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/servidor-mcp-codigos-qr-codigos-de-barras/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/serveur-mcp-qr-code-code-barres/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/mcp-thjonn-qr-kodar-strikamerki/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/server-mcp-qr-code-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/mcp-serveris-qr-bruksniniai-kodai/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/mcp-szerver-qr-kod-vonalkod/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/mcp-server-qr-codes-barcodes/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/mcp-server-qr-koder-strekkoder/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/serwer-mcp-kody-qr-kody-kreskowe/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/servidor-mcp-qr-code-codigo-de-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/servidor-mcp-qr-codes-codigos-de-barras/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/server-mcp-coduri-qr-coduri-de-bare/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/mcp-server-qr-kody-ciarove-kody/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/mcp-streznik-qr-kode-crtne-kode/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/mcp-server-qr-kodovi-bar-kodovi/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/mcp-palvelin-qr-koodit-viivakoodit/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/mcp-server-qr-koder-streckkoder/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/mcp-server-doc-ma-qr-ma-vach/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/mcp-sunucusu-qr-kod-barkod/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/mcp-server-qr-code-barcode/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/mcp-sarvar-qr-kod-barkod/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/mcp-server-qr-kody-shtrikhkody/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/mcp-server-qr-kody-shtrykhkody/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/qr-code-barcode-mcp-server/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/qr-code-barcode-mcp-server/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/qr-code-barcode-mcp-server/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/qr-code-barcode-mcp-server/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/qr-code-barcode-mcp-server/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/qr-code-barcode-mcp-server/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/qr-code-barcode-mcp-server/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/qr-code-barcode-mcp-server/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/qr-code-barcode-mcp-server/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/qr-code-barcode-mcp-server/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="MCP server đọc mã QR và mã vạch cho AI agent">
+<meta property="og:description" content="QR Code &amp; Barcode Scanner là MCP server miễn phí, cho agent của bạn nội dung chính xác của từng mã. Không cần tài khoản, không cần khóa API.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/vi/video/mcp-server-doc-ma-qr-ma-vach/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-agents.jpg">
+<meta property="og:image:alt" content="Một kiện hàng màu xanh buộc dây, và nhãn gửi đi Oslo có mã vạch.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MCP server đọc mã QR và mã vạch cho AI agent">
+<meta name="twitter:description" content="QR Code &amp; Barcode Scanner là MCP server miễn phí, cho agent của bạn nội dung chính xác của từng mã. Không cần tài khoản, không cần khóa API.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-agents.jpg">
+<meta name="twitter:image:alt" content="Một kiện hàng màu xanh buộc dây, và nhãn gửi đi Oslo có mã vạch.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/vi/#website", "url": "https://qrcode-ai-com.github.io/vi/", "name": "Trình quét mã QR và mã vạch", "inLanguage": "vi", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/vi/video/mcp-server-doc-ma-qr-ma-vach/#page", "url": "https://qrcode-ai-com.github.io/vi/video/mcp-server-doc-ma-qr-ma-vach/", "name": "MCP server đọc mã QR và mã vạch cho AI agent", "description": "QR Code & Barcode Scanner là MCP server miễn phí, cho agent của bạn nội dung chính xác của từng mã. Không cần tài khoản, không cần khóa API.", "inLanguage": "vi", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/vi/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/vi/video/mcp-server-doc-ma-qr-ma-vach/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/vi/video/mcp-server-doc-ma-qr-ma-vach/#film", "name": "MCP server đọc mã QR và mã vạch cho AI agent", "description": "QR Code & Barcode Scanner là MCP server miễn phí, cho agent của bạn nội dung chính xác của từng mã. Không cần tài khoản, không cần khóa API.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-agents.jpg"], "uploadDate": "2026-12-27T03:55:00Z", "duration": "PT36S", "embedUrl": "https://www.youtube-nocookie.com/embed/VS0ejJbG1rA", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trình quét mã QR và mã vạch", "item": "https://qrcode-ai-com.github.io/vi/"}, {"@type": "ListItem", "position": 2, "name": "Video hướng dẫn quét mã QR và mã vạch từ ảnh", "item": "https://qrcode-ai-com.github.io/vi/video/"}, {"@type": "ListItem", "position": 3, "name": "MCP server đọc mã QR và mã vạch cho AI agent", "item": "https://qrcode-ai-com.github.io/vi/video/mcp-server-doc-ma-qr-ma-vach/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">Đến phần nội dung</a>
+<header>
+<p class="brand"><a href="/vi/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>Trình quét mã QR và mã vạch</span></a></p>
+<nav class="site" aria-label="Trang web">
+<ul>
+<li><a href="/vi/">Trang chủ</a></li>
+<li><a href="/vi/cai-dat-quet-ma-qr/">Cài đặt</a></li>
+<li><a href="/vi/quet-ma-qr-canva/">Hướng dẫn Canva</a></li>
+<li><a href="/vi/tro-giup-quet-ma-qr/">Trợ giúp</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/vi/">Bản thử</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Ngôn ngữ">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Ngôn ngữ: </span>Tiếng Việt</summary>
+<ul>
+<li><a href="/videos/qr-code-barcode-mcp-server/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/mcp-bediener-qr-kode-strepieskode/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/mcp-server-qr-code-barcode/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/mcp-server-kod-qr-kod-bar/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/servidor-mcp-codis-qr-codis-de-barres/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/mcp-server-qr-kody-carove-kody/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/mcp-server-qr-koder-stregkoder/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/mcp-server-qr-codes-barcodes/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/servidor-mcp-codigos-qr-codigos-de-barras/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/serveur-mcp-qr-code-code-barres/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/mcp-thjonn-qr-kodar-strikamerki/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/server-mcp-qr-code-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/mcp-serveris-qr-bruksniniai-kodai/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/mcp-szerver-qr-kod-vonalkod/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/mcp-server-qr-codes-barcodes/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/mcp-server-qr-koder-strekkoder/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/serwer-mcp-kody-qr-kody-kreskowe/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/servidor-mcp-qr-code-codigo-de-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/servidor-mcp-qr-codes-codigos-de-barras/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/server-mcp-coduri-qr-coduri-de-bare/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/mcp-server-qr-kody-ciarove-kody/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/mcp-streznik-qr-kode-crtne-kode/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/mcp-server-qr-kodovi-bar-kodovi/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/mcp-palvelin-qr-koodit-viivakoodit/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/mcp-server-qr-koder-streckkoder/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/mcp-server-doc-ma-qr-ma-vach/" hreflang="vi" lang="vi" aria-current="true">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/mcp-sunucusu-qr-kod-barkod/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/mcp-server-qr-code-barcode/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/mcp-sarvar-qr-kod-barkod/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/mcp-server-qr-kody-shtrikhkody/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/mcp-server-qr-kody-shtrykhkody/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/qr-code-barcode-mcp-server/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/qr-code-barcode-mcp-server/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/qr-code-barcode-mcp-server/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/qr-code-barcode-mcp-server/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/qr-code-barcode-mcp-server/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/qr-code-barcode-mcp-server/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/qr-code-barcode-mcp-server/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/qr-code-barcode-mcp-server/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/qr-code-barcode-mcp-server/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>Đọc mã vạch và mã QR trong ảnh bằng AI agent của bạn (MCP server miễn phí)</h1>
+<p class="lead">Hỏi AI agent của bạn về một bức ảnh, và nó sẽ đọc các mã vạch và mã QR trong đó. QR Code &amp; Barcode Scanner là MCP server miễn phí, cho agent của bạn nội dung chính xác của từng mã.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/VS0ejJbG1rA?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1" title="MCP server đọc mã QR và mã vạch cho AI agent" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">Trình phát này là của YouTube. Trình duyệt của bạn kết nối với YouTube ngay khi trang này mở. Bạn cũng có thể <a href="https://www.youtube.com/watch?v=VS0ejJbG1rA">xem video trên YouTube</a>.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">Nội dung video từng dòng</h2>
+<p>Chọn một dòng để video bắt đầu từ đó. Video có nhạc, không có lời nói. Chữ trên màn hình là tiếng Anh, kèm phụ đề tiếng Việt.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/VS0ejJbG1rA?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>Nó chờ câu hỏi của bạn.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/VS0ejJbG1rA?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>“Đổi tên các ảnh này theo mã vạch.”</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/VS0ejJbG1rA?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=10&amp;autoplay=1" target="film"><span class="film-time">0:10</span> <span>Agent của bạn quét từng ảnh và lấy nội dung chính xác.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/VS0ejJbG1rA?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=13&amp;autoplay=1" target="film"><span class="film-time">0:13</span> <span>Mỗi tệp mang tên ghi trên nhãn của nó.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/VS0ejJbG1rA?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=16&amp;autoplay=1" target="film"><span class="film-time">0:16</span> <span>Sáu ảnh đã đổi tên và kiểm tra.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/VS0ejJbG1rA?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>“In poster.jpg được chưa? Liên kết phải khớp với brief.md.”</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/VS0ejJbG1rA?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=20&amp;autoplay=1" target="film"><span class="film-time">0:20</span> <span>Đừng in. Mã QR dẫn đến sai URL.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/VS0ejJbG1rA?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>“Có gì trong shelf.jpg? Thêm tồn kho từ stock.csv.”</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/VS0ejJbG1rA?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=23&amp;autoplay=1" target="film"><span class="film-time">0:23</span> <span>Bốn sản phẩm, tồn kho 47 đơn vị.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/VS0ejJbG1rA?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>“Sao volpina.jpg không quét được?”</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/VS0ejJbG1rA?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>Trình quét đọc được, nhưng điểm là 0: logo che quá nhiều.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/VS0ejJbG1rA?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=29&amp;autoplay=1" target="film"><span class="film-time">0:29</span> <span>Agent của bạn nhận nội dung. Ảnh vẫn nằm trong thư mục.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/VS0ejJbG1rA?hl=vi&amp;cc_lang_pref=vi&amp;cc_load_policy=1&amp;start=31&amp;autoplay=1" target="film"><span class="film-time">0:31</span> <span>QR Code &amp; Barcode Scanner cho AI agent. MCP server và skill.</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">Từng bước một</h2>
+<ol class="guide-steps">
+<li>Thêm server vào agent của bạn: npx -y <a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner-mcp" hreflang="en">@qrcode-ai-com/qrcode-barcode-scanner-mcp</a> (Node.js 22.19 trở lên trong nhánh 22, hoặc từ 24 trở lên).</li>
+<li>Mở thư mục chứa ảnh của bạn và yêu cầu bằng lời của chính bạn: “Đổi tên các ảnh này theo mã vạch.”</li>
+<li>Agent gọi scan_file rồi dùng kết quả để làm việc: đổi tên tệp, kiểm tra liên kết trước khi in, hoặc thêm số tồn kho từ một bảng.</li>
+</ol>
+<div>
+<p>Server đọc được 20 định dạng, từ mã QR và Data Matrix đến mã vạch trên sản phẩm và kiện hàng, và chấm điểm cho từng mã QR. Nhãn đồ uống ở cuối video đọc được, nhưng điểm là 0: logo che quá nhiều phần của mã đối với điện thoại.</p>
+<ul>
+<li><a href="https://qrcode-ai.com/vi-VN/quet-ma-qr/mcp">Hướng dẫn từng bước</a></li>
+<li><a href="https://registry.modelcontextprotocol.io/?q=qrcode-barcode-scanner" hreflang="en">MCP Registry</a></li>
+<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-plugin" hreflang="en">Skill và plugin</a></li>
+</ul>
+<p>Trình quét chạy trên máy của bạn và chỉ đọc dự án đang mở, hoặc các thư mục bạn chỉ định. Không cần tài khoản, không cần khóa API. Miễn phí và mã nguồn mở.</p>
+<p><a class="guide-action" href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner-mcp" hreflang="en">Cài đặt miễn phí</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">Video khác</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="Ảnh bốn cuốn sách trong một ghi chú nền tối: màu của các mã QR và mã vạch bay ra rồi thành những dòng chữ.">
+<h3><a href="/vi/video/quet-ma-qr-tu-anh-trong-obsidian/">Quét mã QR từ ảnh trong Obsidian: cách làm</a></h3>
+<p class="film-time">0:36</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-action-small.webp" width="720" height="405" loading="lazy" alt="Một tờ in nhiều thực đơn xanh giống nhau có quả chanh và mã QR: mỗi tờ một dấu tích xanh, riêng một tờ có dấu X đỏ lớn.">
+<h3><a href="/vi/video/kiem-tra-ma-qr-ma-vach-github-actions/">Kiểm tra mã QR và mã vạch bằng GitHub Actions</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-python-small.webp" width="720" height="405" loading="lazy" alt="Ba mũi tên màu cam phát sáng trên tường bê tông, và áp phích hòa nhạc có mã QR.">
+<h3><a href="/vi/video/python-doc-ma-qr-ma-vach-thu-muc-anh/">Python: đọc mã QR và mã vạch cả thư mục ảnh</a></h3>
+<p class="film-time">0:37</p>
+</li>
+</ul>
+<p class="films-all"><a href="/vi/video/">Tất cả video</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">Quét và tạo mã</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/vi-VN/quet-ma-qr">Quét mã QR online</a></li>
+<li><a href="https://qrcode-ai.com/vi-VN/quet-ma-vach">Quét mã vạch online</a></li>
+<li><a href="https://qrcode-ai.com/vi-VN/quet-ma-qr/app">Ứng dụng quét mã QR</a></li>
+<li><a href="https://qrcode-ai.com/vi-VN/quet-ma-vach/app">Ứng dụng quét mã vạch</a></li>
+<li><a href="https://qrcode-ai.com/vi-VN/tao-ma-qr">Tạo mã QR</a></li>
+<li><a href="https://qrcode-ai.com/vi-VN/tao-ma-vach">Tạo mã vạch</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">Hướng dẫn</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/vi-VN/quet-ma-qr/integrations">Công cụ quét mã QR cho website và phần mềm của bạn</a></li>
+<li><a href="https://qrcode-ai.com/vi-VN/quet-ma-vach/integrations">Công cụ quét mã vạch cho website và phần mềm của bạn</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">Các kiện hàng, tấm áp phích, kệ hàng và đồ uống trong video là mẫu được tạo ra để minh họa. Các yêu cầu và câu trả lời lấy từ những lần chạy thật, được rút ngắn bằng cách bỏ bớt dòng. Cửa sổ trò chuyện do chúng tôi tự vẽ. Server này hoạt động với các agent hỗ trợ MCP. Nó không liên kết với agent nào và không được agent nào chứng thực.</p>
+</main>
+<footer>
+<p>Trình quét mã QR và mã vạch là phần mềm mã nguồn mở. Mã nguồn nằm trong <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.vi.md">kho GitHub</a>, và trang web này được tạo từ thư mục <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>Văn bản pháp lý chỉ có bằng tiếng Anh: <a href="/terms/" hreflang="en">Giấy phép</a> · <a href="/privacy/" hreflang="en">Quyền riêng tư</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/vi-VN">qrcode-ai.com</a>. Trình phát trên trang này là của YouTube và chạy tập lệnh riêng của nó.</p>
+</footer>
+</body>
+</html>

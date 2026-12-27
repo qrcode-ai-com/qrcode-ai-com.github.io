@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>JavaScriptでバーコード・QRコードを読み取り · QR Code AI</title>
+<meta name="description" content="自分のWebページで、JavaScriptを使ってカメラや画像からQRコードとバーコードを読み取れます。読み取りはブラウザーの中で行われ、画像は訪問者の端末に残ります。">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/ja/videos/javascript-barcode-scanner-qr-code-reader/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/javascript-barcode-scanner-qr-code-reader/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/strepieskode-qr-kode-skandeerder-javascript/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/barcode-scanner-javascript-qr-code/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/barcode-scanner-javascript-kod-qr/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/lector-codis-de-barres-qr-javascript/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/ctecka-carovych-kodu-qr-javascript/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/stregkodescanner-qr-scanner-javascript/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/barcode-scanner-qr-scanner-javascript/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/lector-codigo-de-barras-qr-javascript/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/lecteur-code-barres-qr-code-javascript/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/strikamerkjaskanni-qr-skanni-javascript/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/lettore-codici-a-barre-qr-javascript/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/bruksniniu-qr-kodu-skaitytuvas-javascript/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/vonalkod-qr-kod-olvaso-javascript/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/barcode-scanner-qr-scanner-javascript/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/strekkodeskanner-qr-skanner-javascript/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/skaner-kodow-kreskowych-qr-javascript/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/leitor-codigo-de-barras-qr-code-javascript/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/leitor-codigos-de-barras-qr-code-javascript/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/cititor-coduri-de-bare-qr-javascript/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/citacka-ciarovych-kodov-qr-javascript/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/bralnik-crtnih-kod-qr-kod-javascript/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/citac-bar-kodova-qr-kodova-javascript/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/viivakoodinlukija-qr-lukija-javascript/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/streckkodslasare-qr-lasare-javascript/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/quet-ma-vach-ma-qr-javascript/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/javascript-barkod-qr-kod-okuyucu/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/barcode-scanner-qr-scanner-javascript/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/barkod-skener-qr-skener-javascript/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/skaner-shtrikhkodov-qr-kodov-javascript/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/skaner-shtrykhkodiv-qr-kodiv-javascript/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/javascript-barcode-scanner-qr-code-reader/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/javascript-barcode-scanner-qr-code-reader/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/javascript-barcode-scanner-qr-code-reader/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/javascript-barcode-scanner-qr-code-reader/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/javascript-barcode-scanner-qr-code-reader/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/javascript-barcode-scanner-qr-code-reader/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/javascript-barcode-scanner-qr-code-reader/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/javascript-barcode-scanner-qr-code-reader/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/javascript-barcode-scanner-qr-code-reader/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/javascript-barcode-scanner-qr-code-reader/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="JavaScriptでバーコード・QRコードを読み取り">
+<meta property="og:description" content="自分のWebページで、JavaScriptを使ってカメラや画像からQRコードとバーコードを読み取れます。読み取りはブラウザーの中で行われ、画像は訪問者の端末に残ります。">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/ja/videos/javascript-barcode-scanner-qr-code-reader/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-web.jpg">
+<meta property="og:image:alt" content="フクロウのオレンジ色の目と、植物のラベルのQRコードを映すWebページの丸いカメラ画面。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="JavaScriptでバーコード・QRコードを読み取り">
+<meta name="twitter:description" content="自分のWebページで、JavaScriptを使ってカメラや画像からQRコードとバーコードを読み取れます。読み取りはブラウザーの中で行われ、画像は訪問者の端末に残ります。">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-web.jpg">
+<meta name="twitter:image:alt" content="フクロウのオレンジ色の目と、植物のラベルのQRコードを映すWebページの丸いカメラ画面。">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/ja/#website", "url": "https://qrcode-ai-com.github.io/ja/", "name": "QRコード読み取り・バーコードリーダー", "inLanguage": "ja", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/ja/videos/javascript-barcode-scanner-qr-code-reader/#page", "url": "https://qrcode-ai-com.github.io/ja/videos/javascript-barcode-scanner-qr-code-reader/", "name": "JavaScriptでバーコード・QRコードを読み取り", "description": "自分のWebページで、JavaScriptを使ってカメラや画像からQRコードとバーコードを読み取れます。読み取りはブラウザーの中で行われ、画像は訪問者の端末に残ります。", "inLanguage": "ja", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/ja/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/ja/videos/javascript-barcode-scanner-qr-code-reader/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/ja/videos/javascript-barcode-scanner-qr-code-reader/#film", "name": "JavaScriptでバーコード・QRコードを読み取り", "description": "自分のWebページで、JavaScriptを使ってカメラや画像からQRコードとバーコードを読み取れます。読み取りはブラウザーの中で行われ、画像は訪問者の端末に残ります。", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-web.jpg"], "uploadDate": "2026-12-27T04:02:00Z", "duration": "PT36S", "embedUrl": "https://www.youtube-nocookie.com/embed/pNo1yQArn6o", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QRコード読み取り・バーコードリーダー", "item": "https://qrcode-ai-com.github.io/ja/"}, {"@type": "ListItem", "position": 2, "name": "QRコードとバーコードを画像から読む動画一覧", "item": "https://qrcode-ai-com.github.io/ja/videos/"}, {"@type": "ListItem", "position": 3, "name": "JavaScriptでバーコード・QRコードを読み取り", "item": "https://qrcode-ai-com.github.io/ja/videos/javascript-barcode-scanner-qr-code-reader/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">本文へ移動</a>
+<header>
+<p class="brand"><a href="/ja/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR・バーコードリーダー</span></a></p>
+<nav class="site" aria-label="サイト">
+<ul>
+<li><a href="/ja/">ホーム</a></li>
+<li><a href="/ja/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB/">インストール</a></li>
+<li><a href="/ja/canva-%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/">Canvaガイド</a></li>
+<li><a href="/ja/%E4%BD%BF%E3%81%84%E6%96%B9/">ヘルプ</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/ja/">デモ</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="言語">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">言語: </span>日本語</summary>
+<ul>
+<li><a href="/videos/javascript-barcode-scanner-qr-code-reader/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/strepieskode-qr-kode-skandeerder-javascript/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/barcode-scanner-javascript-qr-code/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/barcode-scanner-javascript-kod-qr/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/lector-codis-de-barres-qr-javascript/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/ctecka-carovych-kodu-qr-javascript/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/stregkodescanner-qr-scanner-javascript/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/barcode-scanner-qr-scanner-javascript/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/lector-codigo-de-barras-qr-javascript/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/lecteur-code-barres-qr-code-javascript/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/strikamerkjaskanni-qr-skanni-javascript/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/lettore-codici-a-barre-qr-javascript/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/bruksniniu-qr-kodu-skaitytuvas-javascript/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/vonalkod-qr-kod-olvaso-javascript/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/barcode-scanner-qr-scanner-javascript/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/strekkodeskanner-qr-skanner-javascript/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/skaner-kodow-kreskowych-qr-javascript/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/leitor-codigo-de-barras-qr-code-javascript/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/leitor-codigos-de-barras-qr-code-javascript/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/cititor-coduri-de-bare-qr-javascript/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/citacka-ciarovych-kodov-qr-javascript/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/bralnik-crtnih-kod-qr-kod-javascript/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/citac-bar-kodova-qr-kodova-javascript/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/viivakoodinlukija-qr-lukija-javascript/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/streckkodslasare-qr-lasare-javascript/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/quet-ma-vach-ma-qr-javascript/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/javascript-barkod-qr-kod-okuyucu/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/barcode-scanner-qr-scanner-javascript/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/barkod-skener-qr-skener-javascript/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/skaner-shtrikhkodov-qr-kodov-javascript/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/skaner-shtrykhkodiv-qr-kodiv-javascript/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/javascript-barcode-scanner-qr-code-reader/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/javascript-barcode-scanner-qr-code-reader/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/javascript-barcode-scanner-qr-code-reader/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/javascript-barcode-scanner-qr-code-reader/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/javascript-barcode-scanner-qr-code-reader/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/javascript-barcode-scanner-qr-code-reader/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/javascript-barcode-scanner-qr-code-reader/" hreflang="ja" lang="ja" aria-current="true">日本語</a></li>
+<li><a href="/zh-cn/videos/javascript-barcode-scanner-qr-code-reader/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/javascript-barcode-scanner-qr-code-reader/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>JavaScriptでWebページにQRコード・バーコード読み取りを追加する方法（無料・オープンソース）</h1>
+<p class="lead">自分のWebページで、カメラや画像からQRコードとバーコードを読み取れます。QR Code &amp; Barcode Scannerは、TypeScriptの型定義が付いた、JavaScriptとWebAssemblyの無料パッケージです。</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/pNo1yQArn6o?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1" title="JavaScriptでバーコード・QRコードを読み取り" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">プレーヤーはYouTubeのものです。このページを開くと、ブラウザがYouTubeに接続します。<a href="https://www.youtube.com/watch?v=pNo1yQArn6o">YouTubeで動画を見る</a>こともできます。</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">動画の内容を1行ずつ</h2>
+<p>行を選ぶと、動画がそこから始まります。音楽だけで、音声の説明はありません。画面の文字は英語で、日本語字幕が付きます。</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/pNo1yQArn6o?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>輝く。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pNo1yQArn6o?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=1&amp;autoplay=1" target="film"><span class="film-time">0:01</span> <span>回る。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pNo1yQArn6o?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=2&amp;autoplay=1" target="film"><span class="film-time">0:02</span> <span>咲く。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pNo1yQArn6o?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>そして今、見る。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pNo1yQArn6o?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=8&amp;autoplay=1" target="film"><span class="film-time">0:08</span> <span>Webページのカメラが、植物のQRコードを読み取ります。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pNo1yQArn6o?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=11&amp;autoplay=1" target="film"><span class="film-time">0:11</span> <span>次の植物も、在庫の数に加わります。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pNo1yQArn6o?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=14&amp;autoplay=1" target="film"><span class="film-time">0:14</span> <span>コードでは、スキャナーを読み込み、カメラを作ります。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pNo1yQArn6o?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=16&amp;autoplay=1" target="film"><span class="film-time">0:16</span> <span>結果ごとに、ページに行が増えます。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pNo1yQArn6o?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=18&amp;autoplay=1" target="film"><span class="film-time">0:18</span> <span>カメラを起動すると、また読み取ります。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pNo1yQArn6o?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=19&amp;autoplay=1" target="film"><span class="film-time">0:19</span> <span>お茶の値段（EAN-13）</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pNo1yQArn6o?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>ゲートを開く乗船券（PDF417）</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pNo1yQArn6o?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=24&amp;autoplay=1" target="film"><span class="film-time">0:24</span> <span>小さな部品と、その引き出し（Data Matrix）</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pNo1yQArn6o?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=26&amp;autoplay=1" target="film"><span class="film-time">0:26</span> <span>イラストに溶け込んだコードを、画像から読み取り</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pNo1yQArn6o?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=29&amp;autoplay=1" target="film"><span class="film-time">0:29</span> <span>アプリは不要。ページだけ。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pNo1yQArn6o?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=31&amp;autoplay=1" target="film"><span class="film-time">0:31</span> <span>QR Code &amp; Barcode Scanner。JavaScriptとWebのために。</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">手順</h2>
+<ol class="guide-steps">
+<li>インストールします： npm install <a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner-wasm" hreflang="en">@qrcode-ai-com/qrcode-barcode-scanner-wasm</a></li>
+<li>ページにスキャナーを読み込み、カメラまたは画像を渡します。</li>
+<li>各コードの文字、形式、画像内での位置がページに届きます。</li>
+</ol>
+<div>
+<p>20種類の形式に対応しています。好きな色のQRコード、イラストに溶け込んだコード、棚札のEAN-13、乗船券のPDF417、小さな部品のData Matrixなどです。</p>
+<ul>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/sdk/javascript">手順ガイド</a></li>
+</ul>
+<p>読み取りはブラウザーの中で行われ、画像は訪問者の端末に残ります。アプリのインストールもアカウントも不要です。無料のオープンソースです。</p>
+<p><a class="guide-action" href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner-wasm" hreflang="en">無料でインストール</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">ほかの動画</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="暗い色のノートに置かれた4冊の本の写真。QRコードとバーコードの色が飛び立ち、文字の行に変わっていく。">
+<h3><a href="/ja/videos/scan-qr-code-from-image-obsidian/">Obsidianで画像のQRコードを読み取る方法</a></h3>
+<p class="film-time">0:36</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-action-small.webp" width="720" height="405" loading="lazy" alt="レモンとQRコードが入った同じ青いメニューが並ぶ印刷シート。それぞれに緑のチェック、1枚だけに大きな赤いバツ印。">
+<h3><a href="/ja/videos/check-qr-codes-barcodes-github-actions/">GitHub ActionsでQRコードをチェックする方法</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-python-small.webp" width="720" height="405" loading="lazy" alt="コンクリートの壁で光る3つのオレンジ色の矢印と、QRコードの入ったコンサートのポスター。">
+<h3><a href="/ja/videos/python-read-qr-codes-barcodes-folder/">PythonでQRコードを一括読み取り（フォルダー）</a></h3>
+<p class="film-time">0:37</p>
+</li>
+</ul>
+<p class="films-all"><a href="/ja/videos/">すべての動画</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">コードの読み取りと作成</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A">QRコード読み取り（オンライン）</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A">バーコード読み取り（オンライン）</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/app">QRコードリーダーのアプリ</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/app">バーコードリーダーのアプリ</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/QR%E3%82%B3%E3%83%BC%E3%83%89%E4%BD%9C%E6%88%90">QRコード作成</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E4%BD%9C%E6%88%90">バーコード作成</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">ガイド</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/integrations">サイトやツールに組み込むQRコード読み取り</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/integrations">サイトやツールに組み込むバーコード読み取り</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">動画に登場する植物店、お茶、フェリー、工房、種は、デモ用に作ったサンプルです。このパッケージは、Oracleおよびnpm, Inc.とは提携しておらず、承認も受けていません。JavaScriptはOracleの商標です。</p>
+</main>
+<footer>
+<p>QRコード読み取り・バーコードリーダーはオープンソースです。ソースコードは<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.ja.md">GitHubのリポジトリ</a>で公開しています。このサイトは、その中の<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>から生成しています。</p>
+<p>法的な文書は英語のみです：<a href="/terms/" hreflang="en">ライセンス</a> · <a href="/privacy/" hreflang="en">プライバシー</a></p>
+<p>QR Code AI：<a href="https://qrcode-ai.com/ja-JP">qrcode-ai.com</a>。このページのプレーヤーはYouTubeのもので、独自のスクリプトを実行します。</p>
+</footer>
+</body>
+</html>
