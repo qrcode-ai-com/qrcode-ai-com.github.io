@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>用 Node.js 從圖片讀取 QR Code 和條碼的方法 · QR Code AI</title>
+<meta name="description" content="只要幾行 JavaScript，就能讀取照片裡的 QR Code 和條碼：可用於指令碼、伺服器、監看資料夾或測試。QR Code &amp; Barcode Scanner 是適用於 Node.js 的免費 npm 套件。">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/zh-tw/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/nodejs-lees-qr-kodes-strepieskodes-prent/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/nodejs-baca-qr-code-barcode-gambar/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/nodejs-baca-kod-qr-kod-bar-imej/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/nodejs-llegir-codis-qr-barres-imatge/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/nodejs-qr-kody-carove-kody-z-obrazku/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/nodejs-laes-qr-koder-stregkoder-billede/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/nodejs-qr-code-barcode-aus-bild-lesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/nodejs-leer-codigos-qr-y-de-barras-imagen/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/nodejs-lire-qr-code-code-barres-image/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/nodejs-lesa-qr-koda-strikamerki-mynd/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/nodejs-leggere-qr-code-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/nodejs-qr-bruksniniai-kodai-nuotraukose/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/nodejs-qr-kod-vonalkod-olvasasa-keprol/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/nodejs-qr-codes-barcodes-lezen-afbeelding/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/nodejs-les-qr-koder-strekkoder-bilde/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/nodejs-odczyt-kodow-qr-kreskowych-obraz/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/nodejs-ler-qr-code-codigo-de-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/nodejs-ler-qr-codes-codigos-de-barras-imagem/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/nodejs-citire-coduri-qr-coduri-de-bare/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/nodejs-qr-kody-ciarove-kody-z-obrazka/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/nodejs-branje-qr-kod-crtnih-kod-slika/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/nodejs-citanje-qr-kodova-bar-kodova-slika/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/nodejs-lue-qr-koodit-viivakoodit-kuvasta/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/nodejs-las-qr-koder-streckkoder-bild/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/nodejs-doc-ma-qr-ma-vach-tu-anh/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/nodejs-gorselden-qr-kod-barkod-okuma/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/nodejs-anagnosi-qr-code-barcode-eikona/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/nodejs-chetene-qr-kod-barkod-ot-snimka/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/nodejs-chtenie-qr-kodov-shtrikhkodov-foto/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/nodejs-chytannia-qr-kodiv-shtrykhkodiv-foto/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/nodejs-read-qr-codes-barcodes-image/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="用 Node.js 從圖片讀取 QR Code 和條碼的方法">
+<meta property="og:description" content="只要幾行 JavaScript，就能讀取照片裡的 QR Code 和條碼：可用於指令碼、伺服器、監看資料夾或測試。QR Code &amp; Barcode Scanner 是適用於 Node.js 的免費 npm 套件。">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/zh-tw/videos/nodejs-read-qr-codes-barcodes-image/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-node.jpg">
+<meta property="og:image:alt" content="一隻橘貓躺在圓形的壽司輸送帶中間，用一隻爪子按住輸送帶，旁邊是一個大 QR Code 和 Node.js 字樣。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="用 Node.js 從圖片讀取 QR Code 和條碼的方法">
+<meta name="twitter:description" content="只要幾行 JavaScript，就能讀取照片裡的 QR Code 和條碼：可用於指令碼、伺服器、監看資料夾或測試。QR Code &amp; Barcode Scanner 是適用於 Node.js 的免費 npm 套件。">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-node.jpg">
+<meta name="twitter:image:alt" content="一隻橘貓躺在圓形的壽司輸送帶中間，用一隻爪子按住輸送帶，旁邊是一個大 QR Code 和 Node.js 字樣。">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/zh-tw/#website", "url": "https://qrcode-ai-com.github.io/zh-tw/", "name": "QR Code 與條碼掃描器", "inLanguage": "zh-TW", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/zh-tw/videos/nodejs-read-qr-codes-barcodes-image/#page", "url": "https://qrcode-ai-com.github.io/zh-tw/videos/nodejs-read-qr-codes-barcodes-image/", "name": "用 Node.js 從圖片讀取 QR Code 和條碼的方法", "description": "只要幾行 JavaScript，就能讀取照片裡的 QR Code 和條碼：可用於指令碼、伺服器、監看資料夾或測試。QR Code & Barcode Scanner 是適用於 Node.js 的免費 npm 套件。", "inLanguage": "zh-TW", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/zh-tw/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/zh-tw/videos/nodejs-read-qr-codes-barcodes-image/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/zh-tw/videos/nodejs-read-qr-codes-barcodes-image/#film", "name": "用 Node.js 從圖片讀取 QR Code 和條碼的方法", "description": "只要幾行 JavaScript，就能讀取照片裡的 QR Code 和條碼：可用於指令碼、伺服器、監看資料夾或測試。QR Code & Barcode Scanner 是適用於 Node.js 的免費 npm 套件。", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-node.jpg"], "uploadDate": "2026-12-27T08:41:04Z", "duration": "PT38S", "embedUrl": "https://www.youtube-nocookie.com/embed/pcKuvj0HXIY", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QR Code 與條碼掃描器", "item": "https://qrcode-ai-com.github.io/zh-tw/"}, {"@type": "ListItem", "position": 2, "name": "QR Code 與條碼掃描器：從圖片讀取的影片", "item": "https://qrcode-ai-com.github.io/zh-tw/videos/"}, {"@type": "ListItem", "position": 3, "name": "用 Node.js 從圖片讀取 QR Code 和條碼的方法", "item": "https://qrcode-ai-com.github.io/zh-tw/videos/nodejs-read-qr-codes-barcodes-image/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">跳至內容</a>
+<header>
+<p class="brand"><a href="/zh-tw/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR Code 條碼掃描</span></a></p>
+<nav class="site" aria-label="網站">
+<ul>
+<li><a href="/zh-tw/">首頁</a></li>
+<li><a href="/zh-tw/install-qr-code-scanner/">安裝</a></li>
+<li><a href="/zh-tw/canva-qr-code-scanner/">Canva 教學</a></li>
+<li><a href="/zh-tw/scan-qr-code-help/">說明</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/zh-tw/">試用</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="語言">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">語言: </span>繁體中文</summary>
+<ul>
+<li><a href="/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/nodejs-lees-qr-kodes-strepieskodes-prent/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/nodejs-baca-qr-code-barcode-gambar/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/nodejs-baca-kod-qr-kod-bar-imej/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/nodejs-llegir-codis-qr-barres-imatge/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/nodejs-qr-kody-carove-kody-z-obrazku/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/nodejs-laes-qr-koder-stregkoder-billede/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/nodejs-qr-code-barcode-aus-bild-lesen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/nodejs-leer-codigos-qr-y-de-barras-imagen/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/nodejs-lire-qr-code-code-barres-image/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/nodejs-lesa-qr-koda-strikamerki-mynd/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/nodejs-leggere-qr-code-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/nodejs-qr-bruksniniai-kodai-nuotraukose/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/nodejs-qr-kod-vonalkod-olvasasa-keprol/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/nodejs-qr-codes-barcodes-lezen-afbeelding/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/nodejs-les-qr-koder-strekkoder-bilde/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/nodejs-odczyt-kodow-qr-kreskowych-obraz/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/nodejs-ler-qr-code-codigo-de-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/nodejs-ler-qr-codes-codigos-de-barras-imagem/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/nodejs-citire-coduri-qr-coduri-de-bare/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/nodejs-qr-kody-ciarove-kody-z-obrazka/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/nodejs-branje-qr-kod-crtnih-kod-slika/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/nodejs-citanje-qr-kodova-bar-kodova-slika/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/nodejs-lue-qr-koodit-viivakoodit-kuvasta/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/nodejs-las-qr-koder-streckkoder-bild/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/nodejs-doc-ma-qr-ma-vach-tu-anh/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/nodejs-gorselden-qr-kod-barkod-okuma/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/nodejs-anagnosi-qr-code-barcode-eikona/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/nodejs-chetene-qr-kod-barkod-ot-snimka/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/nodejs-chtenie-qr-kodov-shtrikhkodov-foto/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/nodejs-chytannia-qr-kodiv-shtrykhkodiv-foto/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="zh-TW" lang="zh-TW" aria-current="true">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>如何用 Node.js 從圖片讀取 QR Code 和條碼（免費 npm 套件）</h1>
+<p class="lead">只要幾行 JavaScript，就能讀取照片裡的 QR Code 和條碼：可用於指令碼、伺服器、監看資料夾或測試。QR Code &amp; Barcode Scanner 是適用於 Node.js 的免費 npm 套件。</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1" title="用 Node.js 從圖片讀取 QR Code 和條碼的方法" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">播放器來自 YouTube。開啟本頁時，你的瀏覽器會連線到 YouTube。你也可以<a href="https://www.youtube.com/watch?v=pcKuvj0HXIY">在 YouTube 上觀看影片</a>。</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">影片逐行內容</h2>
+<p>選擇一行，影片就從那裡開始。影片有音樂，沒有旁白。畫面文字是英文，附中文字幕。</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>繞著貓，繞著鐘，繞著世界：一條會奏樂的輸送帶。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=3&amp;autoplay=1" target="film"><span class="film-time">0:03</span> <span>每轉一圈，就多一對琴槌加入。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=6&amp;autoplay=1" target="film"><span class="film-time">0:06</span> <span>卡住了。貓按住了輸送帶。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=8&amp;autoplay=1" target="film"><span class="film-time">0:08</span> <span>一道指令安裝套件。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=12&amp;autoplay=1" target="film"><span class="film-time">0:12</span> <span>五行 JavaScript 讀取一張照片。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>敲響車票上的條紋，條碼說：KEEP GOING。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>讀取照片時，你的伺服器繼續回應：TEDDY-17。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=24&amp;autoplay=1" target="film"><span class="film-time">0:24</span> <span>一個監看資料夾：七張照片，五種格式，七個答案。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=28&amp;autoplay=1" target="film"><span class="film-time">0:28</span> <span>測試讀取每張海報。這一張寫著 CLOSED。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=31&amp;autoplay=1" target="film"><span class="film-time">0:31</span> <span>照片留在你自己的電腦上。你的迴圈繼續轉動。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=zh-TW&amp;cc_lang_pref=zh-TW&amp;cc_load_policy=1&amp;start=33&amp;autoplay=1" target="film"><span class="film-time">0:33</span> <span>QR Code &amp; Barcode Scanner，適用於 Node.js。免費、開放原始碼。</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">操作步驟</h2>
+<ol class="guide-steps">
+<li>安裝套件（Node.js 18 或更新版本）： npm install <a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">@qrcode-ai-com/qrcode-barcode-scanner</a></li>
+<li>把照片的位元組交給它： const report = await scan(photo);</li>
+<li>逐一查看 report.detections：content.text 是碼的文字，symbology 是它的格式。</li>
+<li>照片裡沒有碼？清單是空的，不會擲回錯誤。</li>
+</ol>
+<div>
+<p>可讀取 20 種格式，包括 QR Code、Data Matrix、PDF417、Aztec、Code 128 和 EAN-13。照片在背景讀取：你的伺服器會繼續回應其他訪客。</p>
+<ul>
+<li><a href="https://qrcode-ai.com/zh-TW/qr-code-%E6%8E%83%E6%8F%8F%E5%99%A8/sdk/nodejs">Node.js 指南</a></li>
+</ul>
+<p>掃描器在您自己的程式裡執行，支援 Windows、Linux 和 macOS。不需上傳，不需 API 金鑰，不需帳號。免費、開放原始碼。</p>
+<p><a class="guide-action" href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">免費安裝</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">更多影片</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-php-small.webp" width="720" height="405" loading="lazy" alt="PHP 三個字母立在一架紅白琴鍵的鋼琴上，旁邊是一張咖啡桌的照片，桌上放著 QR Code。">
+<h3><a href="/zh-tw/videos/php-read-qr-codes-barcodes-image/">用 PHP 從圖片讀取 QR Code 和條碼的方法</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-dotnet-small.webp" width="720" height="405" loading="lazy" alt="四根綠色長條在標籤的 QR Code 周圍組成 # 符號，下方是一個條碼。左側寫著 See sharp。">
+<h3><a href="/zh-tw/videos/csharp-read-qr-codes-barcodes-image/">用 C# 從圖片讀取 QR Code 和條碼的方法</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-rust-small.webp" width="720" height="405" loading="lazy" alt="一滴櫻桃汁濺在由彩色小方塊拼成的 QR Code 上，有些方塊帶有字母。左側寫著 Scan codes in Rust。">
+<h3><a href="/zh-tw/videos/rust-read-qr-codes-barcodes-image/">用 Rust 從圖片讀取 QR Code 和條碼的方法</a></h3>
+<p class="film-time">0:37</p>
+</li>
+</ul>
+<p class="films-all"><a href="/zh-tw/videos/">全部影片</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">掃描與製作 QR Code、條碼</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/zh-TW/qr-code-%E6%8E%83%E6%8F%8F%E5%99%A8">線上 QR Code 掃描</a></li>
+<li><a href="https://qrcode-ai.com/zh-TW/%E6%A2%9D%E7%A2%BC%E6%8E%83%E6%8F%8F%E5%99%A8">線上條碼掃描器</a></li>
+<li><a href="https://qrcode-ai.com/zh-TW/qr-code-%E6%8E%83%E6%8F%8F%E5%99%A8/app">QR Code 掃描 App</a></li>
+<li><a href="https://qrcode-ai.com/zh-TW/%E6%A2%9D%E7%A2%BC%E6%8E%83%E6%8F%8F%E5%99%A8/app">條碼掃描 App</a></li>
+<li><a href="https://qrcode-ai.com/zh-TW/QR-Code%E7%94%A2%E7%94%9F%E5%99%A8">QR Code 產生器</a></li>
+<li><a href="https://qrcode-ai.com/zh-TW/%E6%A2%9D%E7%A2%BC%E7%94%A2%E7%94%9F%E5%99%A8">條碼產生器</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">指南</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/zh-TW/qr-code-%E6%8E%83%E6%8F%8F%E5%99%A8/integrations">適用於網站和工具的 QR Code 掃描器</a></li>
+<li><a href="https://qrcode-ai.com/zh-TW/%E6%A2%9D%E7%A2%BC%E6%8E%83%E6%8F%8F%E5%99%A8/integrations">適用於網站和工具的條碼掃描器</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">這支影片中的車票、照片和海報都是為示範製作的圖片，上面的碼由我們繪製。程式及其輸出來自 0.15.0 版在 Linux 上使用 Node.js 24 的真實執行。音樂專為這支影片創作，使用了 VSCO 2 Community Edition 和 VCSL (Versilian Studios, CC0) 的錄製音符、Karoryfer 的鼓 (CC0) 以及 D. Smolken 的低音提琴。本套件與 OpenJS Foundation 和 npm 均無關聯，也未獲得其認可。</p>
+</main>
+<footer>
+<p>QR Code 與條碼掃描器是開放原始碼軟體。原始碼放在 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.zh-TW.md">GitHub 儲存庫</a>，本網站則由 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a> 資料夾產生。</p>
+<p>法律文件僅提供英文版：<a href="/terms/" hreflang="en">授權條款</a> · <a href="/privacy/" hreflang="en">隱私權</a></p>
+<p>QR Code AI：<a href="https://qrcode-ai.com/zh-TW">qrcode-ai.com</a>。本頁的播放器來自 YouTube，會執行它自己的指令碼。</p>
+</footer>
+</body>
+</html>

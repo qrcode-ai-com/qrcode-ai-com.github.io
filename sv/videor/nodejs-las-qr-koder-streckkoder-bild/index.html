@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Node.js: läs QR-koder och streckkoder i bilder · QR Code AI</title>
+<meta name="description" content="QR Code &amp; Barcode Scanner är ett gratis npm-paket för Node.js. Skannern körs inne i ditt eget program, på Windows, Linux och macOS. Med undertexter.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/sv/videor/nodejs-las-qr-koder-streckkoder-bild/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/nodejs-lees-qr-kodes-strepieskodes-prent/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/nodejs-baca-qr-code-barcode-gambar/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/nodejs-baca-kod-qr-kod-bar-imej/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/nodejs-llegir-codis-qr-barres-imatge/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/nodejs-qr-kody-carove-kody-z-obrazku/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/nodejs-laes-qr-koder-stregkoder-billede/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/nodejs-qr-code-barcode-aus-bild-lesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/nodejs-leer-codigos-qr-y-de-barras-imagen/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/nodejs-lire-qr-code-code-barres-image/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/nodejs-lesa-qr-koda-strikamerki-mynd/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/nodejs-leggere-qr-code-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/nodejs-qr-bruksniniai-kodai-nuotraukose/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/nodejs-qr-kod-vonalkod-olvasasa-keprol/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/nodejs-qr-codes-barcodes-lezen-afbeelding/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/nodejs-les-qr-koder-strekkoder-bilde/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/nodejs-odczyt-kodow-qr-kreskowych-obraz/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/nodejs-ler-qr-code-codigo-de-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/nodejs-ler-qr-codes-codigos-de-barras-imagem/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/nodejs-citire-coduri-qr-coduri-de-bare/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/nodejs-qr-kody-ciarove-kody-z-obrazka/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/nodejs-branje-qr-kod-crtnih-kod-slika/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/nodejs-citanje-qr-kodova-bar-kodova-slika/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/nodejs-lue-qr-koodit-viivakoodit-kuvasta/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/nodejs-las-qr-koder-streckkoder-bild/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/nodejs-doc-ma-qr-ma-vach-tu-anh/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/nodejs-gorselden-qr-kod-barkod-okuma/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/nodejs-anagnosi-qr-code-barcode-eikona/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/nodejs-chetene-qr-kod-barkod-ot-snimka/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/nodejs-chtenie-qr-kodov-shtrikhkodov-foto/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/nodejs-chytannia-qr-kodiv-shtrykhkodiv-foto/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/nodejs-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/nodejs-read-qr-codes-barcodes-image/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:title" content="Node.js: läs QR-koder och streckkoder i bilder">
+<meta property="og:description" content="QR Code &amp; Barcode Scanner är ett gratis npm-paket för Node.js. Skannern körs inne i ditt eget program, på Windows, Linux och macOS. Med undertexter.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/sv/videor/nodejs-las-qr-koder-streckkoder-bild/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-node.jpg">
+<meta property="og:image:alt" content="En röd katt ligger inuti ett runt sushiband och håller fast det med en tass, bredvid en stor QR-kod och ordet Node.js.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Node.js: läs QR-koder och streckkoder i bilder">
+<meta name="twitter:description" content="QR Code &amp; Barcode Scanner är ett gratis npm-paket för Node.js. Skannern körs inne i ditt eget program, på Windows, Linux och macOS. Med undertexter.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-node.jpg">
+<meta name="twitter:image:alt" content="En röd katt ligger inuti ett runt sushiband och håller fast det med en tass, bredvid en stor QR-kod och ordet Node.js.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/sv/#website", "url": "https://qrcode-ai-com.github.io/sv/", "name": "Läsare för QR-koder och streckkoder", "inLanguage": "sv", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/sv/videor/nodejs-las-qr-koder-streckkoder-bild/#page", "url": "https://qrcode-ai-com.github.io/sv/videor/nodejs-las-qr-koder-streckkoder-bild/", "name": "Node.js: läs QR-koder och streckkoder i bilder", "description": "QR Code & Barcode Scanner är ett gratis npm-paket för Node.js. Skannern körs inne i ditt eget program, på Windows, Linux och macOS. Med undertexter.", "inLanguage": "sv", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/sv/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/sv/videor/nodejs-las-qr-koder-streckkoder-bild/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/sv/videor/nodejs-las-qr-koder-streckkoder-bild/#film", "name": "Node.js: läs QR-koder och streckkoder i bilder", "description": "QR Code & Barcode Scanner är ett gratis npm-paket för Node.js. Skannern körs inne i ditt eget program, på Windows, Linux och macOS. Med undertexter.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-node.jpg"], "uploadDate": "2026-12-27T08:41:04Z", "duration": "PT38S", "embedUrl": "https://www.youtube-nocookie.com/embed/pcKuvj0HXIY", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Läsare för QR-koder och streckkoder", "item": "https://qrcode-ai-com.github.io/sv/"}, {"@type": "ListItem", "position": 2, "name": "QR-kodläsare och streckkodsläsare: videor", "item": "https://qrcode-ai-com.github.io/sv/videor/"}, {"@type": "ListItem", "position": 3, "name": "Node.js: läs QR-koder och streckkoder i bilder", "item": "https://qrcode-ai-com.github.io/sv/videor/nodejs-las-qr-koder-streckkoder-bild/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">Gå till innehållet</a>
+<header>
+<p class="brand"><a href="/sv/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR- och streckkodsläsare</span></a></p>
+<nav class="site" aria-label="Webbplats">
+<ul>
+<li><a href="/sv/">Start</a></li>
+<li><a href="/sv/installera-qr-kod-lasare/">Installera</a></li>
+<li><a href="/sv/skanna-qr-kod-canva/">Canva-guide</a></li>
+<li><a href="/sv/hjalp-skanna-qr-kod/">Hjälp</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/sv/">Demo</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Språk">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Språk: </span>Svenska</summary>
+<ul>
+<li><a href="/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/nodejs-lees-qr-kodes-strepieskodes-prent/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/nodejs-baca-qr-code-barcode-gambar/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/nodejs-baca-kod-qr-kod-bar-imej/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/nodejs-llegir-codis-qr-barres-imatge/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/nodejs-qr-kody-carove-kody-z-obrazku/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/nodejs-laes-qr-koder-stregkoder-billede/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/nodejs-qr-code-barcode-aus-bild-lesen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/nodejs-leer-codigos-qr-y-de-barras-imagen/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/nodejs-lire-qr-code-code-barres-image/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/nodejs-lesa-qr-koda-strikamerki-mynd/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/nodejs-leggere-qr-code-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/nodejs-qr-bruksniniai-kodai-nuotraukose/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/nodejs-qr-kod-vonalkod-olvasasa-keprol/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/nodejs-qr-codes-barcodes-lezen-afbeelding/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/nodejs-les-qr-koder-strekkoder-bilde/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/nodejs-odczyt-kodow-qr-kreskowych-obraz/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/nodejs-ler-qr-code-codigo-de-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/nodejs-ler-qr-codes-codigos-de-barras-imagem/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/nodejs-citire-coduri-qr-coduri-de-bare/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/nodejs-qr-kody-ciarove-kody-z-obrazka/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/nodejs-branje-qr-kod-crtnih-kod-slika/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/nodejs-citanje-qr-kodova-bar-kodova-slika/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/nodejs-lue-qr-koodit-viivakoodit-kuvasta/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/nodejs-las-qr-koder-streckkoder-bild/" hreflang="sv" lang="sv" aria-current="true">Svenska</a></li>
+<li><a href="/vi/video/nodejs-doc-ma-qr-ma-vach-tu-anh/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/nodejs-gorselden-qr-kod-barkod-okuma/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/nodejs-anagnosi-qr-code-barcode-eikona/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/nodejs-chetene-qr-kod-barkod-ot-snimka/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/nodejs-chtenie-qr-kodov-shtrikhkodov-foto/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/nodejs-chytannia-qr-kodiv-shtrykhkodiv-foto/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/nodejs-read-qr-codes-barcodes-image/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>Läs en QR-kod eller streckkod från en bild i Node.js (gratis npm-paket)</h1>
+<p class="lead">Läs QR-koderna och streckkoderna i ett foto med några få rader JavaScript: i ett skript, på en server, i en bevakad mapp eller i ett test. QR Code &amp; Barcode Scanner är ett gratis npm-paket för Node.js.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=sv&amp;cc_lang_pref=sv&amp;cc_load_policy=1" title="Node.js: läs QR-koder och streckkoder i bilder" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">Spelaren är YouTubes. Din webbläsare ansluter till YouTube när den här sidan öppnas. Du kan också <a href="https://www.youtube.com/watch?v=pcKuvj0HXIY">se videon på YouTube</a>.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">Videon rad för rad</h2>
+<p>Välj en rad för att starta videon där. Den har musik och ingen röst. Orden på skärmen är på engelska, med svenska undertexter.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=sv&amp;cc_lang_pref=sv&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>Runt katten, runt klockan, runt jorden: ett band som spelar musik.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=sv&amp;cc_lang_pref=sv&amp;cc_load_policy=1&amp;start=3&amp;autoplay=1" target="film"><span class="film-time">0:03</span> <span>För varje varv kommer ett par klubbor till.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=sv&amp;cc_lang_pref=sv&amp;cc_load_policy=1&amp;start=6&amp;autoplay=1" target="film"><span class="film-time">0:06</span> <span>Blockerat. Katten håller fast bandet.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=sv&amp;cc_lang_pref=sv&amp;cc_load_policy=1&amp;start=8&amp;autoplay=1" target="film"><span class="film-time">0:08</span> <span>Ett kommando installerar paketet.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=sv&amp;cc_lang_pref=sv&amp;cc_load_policy=1&amp;start=12&amp;autoplay=1" target="film"><span class="film-time">0:12</span> <span>Fem rader JavaScript läser ett foto.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=sv&amp;cc_lang_pref=sv&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>Strecken på en biljett klingar, och streckkoden säger KEEP GOING.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=sv&amp;cc_lang_pref=sv&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>Din server fortsätter att servera medan den läser ett foto: TEDDY-17.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=sv&amp;cc_lang_pref=sv&amp;cc_load_policy=1&amp;start=24&amp;autoplay=1" target="film"><span class="film-time">0:24</span> <span>En bevakad mapp: sju foton, fem format, sju svar.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=sv&amp;cc_lang_pref=sv&amp;cc_load_policy=1&amp;start=28&amp;autoplay=1" target="film"><span class="film-time">0:28</span> <span>Ett test läser varje affisch. Den här säger CLOSED.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=sv&amp;cc_lang_pref=sv&amp;cc_load_policy=1&amp;start=31&amp;autoplay=1" target="film"><span class="film-time">0:31</span> <span>Dina foton stannar på din egen dator. Din loop rullar vidare.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/pcKuvj0HXIY?hl=sv&amp;cc_lang_pref=sv&amp;cc_load_policy=1&amp;start=33&amp;autoplay=1" target="film"><span class="film-time">0:33</span> <span>QR Code &amp; Barcode Scanner för Node.js. Gratis och med öppen källkod.</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">Steg för steg</h2>
+<ol class="guide-steps">
+<li>Installera paketet, för Node.js 18 eller senare: npm install <a href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">@qrcode-ai-com/qrcode-barcode-scanner</a></li>
+<li>Ge det ett fotos byte: const report = await scan(photo);</li>
+<li>Gå igenom report.detections: content.text är kodens text, symbology är dess format.</li>
+<li>Ingen kod i fotot? Då är listan tom, och inget fel kastas.</li>
+</ol>
+<div>
+<p>Det läser 20 format, bland annat QR Code, Data Matrix, PDF417, Aztec, Code 128 och EAN-13. Fotot läses i bakgrunden: din server fortsätter att svara de andra besökarna.</p>
+<ul>
+<li><a href="https://qrcode-ai.com/sv-SE/qr-kodl%C3%A4sare/sdk/nodejs">Node.js-guide</a></li>
+</ul>
+<p>Skannern körs inne i ditt eget program, på Windows, Linux och macOS. Ingen uppladdning, ingen API-nyckel, inget konto. Gratis och med öppen källkod.</p>
+<p><a class="guide-action" href="https://www.npmjs.com/package/@qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Installera gratis</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">Fler videor</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-php-small.webp" width="720" height="405" loading="lazy" alt="Bokstäverna PHP står på ett piano med röda och vita tangenter, bredvid ett foto av ett kafébord med en QR-kod.">
+<h3><a href="/sv/videor/php-las-qr-koder-streckkoder-bild/">PHP: läs QR-koder och streckkoder ur en bild</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-dotnet-small.webp" width="720" height="405" loading="lazy" alt="Fyra gröna stavar bildar tecknet # runt QR-koden på en etikett, ovanför en streckkod. Till vänster står orden See sharp.">
+<h3><a href="/sv/videor/csharp-las-qr-koder-streckkoder-bild/">C#: läs QR-koder och streckkoder ur en bild</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-rust-small.webp" width="720" height="405" loading="lazy" alt="En droppe körsbärssaft stänker på en QR-kod av små färgade klossar, några med bokstäver. Till vänster står orden Scan codes in Rust.">
+<h3><a href="/sv/videor/rust-las-qr-koder-streckkoder-bild/">Rust: läs QR-koder och streckkoder ur en bild</a></h3>
+<p class="film-time">0:37</p>
+</li>
+</ul>
+<p class="films-all"><a href="/sv/videor/">Alla videor</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">Läs och skapa koder</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/sv-SE/qr-kodl%C3%A4sare">QR-kodläsare online</a></li>
+<li><a href="https://qrcode-ai.com/sv-SE/streckkodsl%C3%A4sare">Streckkodsläsare online</a></li>
+<li><a href="https://qrcode-ai.com/sv-SE/qr-kodl%C3%A4sare/app">App som skannar QR-koder</a></li>
+<li><a href="https://qrcode-ai.com/sv-SE/streckkodsl%C3%A4sare/app">App som skannar streckkoder</a></li>
+<li><a href="https://qrcode-ai.com/sv-SE/skapa-qr-kod">Skapa QR-kod</a></li>
+<li><a href="https://qrcode-ai.com/sv-SE/skapa-streckkod">Skapa streckkod</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">Guider</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/sv-SE/qr-kodl%C3%A4sare/integrations">QR-kodläsare för din webbplats och dina verktyg</a></li>
+<li><a href="https://qrcode-ai.com/sv-SE/streckkodsl%C3%A4sare/integrations">Streckkodsläsare för din webbplats och dina verktyg</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">Biljetten, fotona och affischerna i filmen är bilder som har gjorts för demonstrationen, med koder som vi har ritat. Programmen och det de skriver ut kommer från riktiga körningar av version 0.15.0 med Node.js 24 på Linux. Musiken skrevs för den här filmen, med inspelade toner från VSCO 2 Community Edition och VCSL (Versilian Studios, CC0), trummor från Karoryfer (CC0) och en kontrabas av D. Smolken. Det här paketet har ingen koppling till OpenJS Foundation eller npm och är inte godkänt av dem.</p>
+</main>
+<footer>
+<p>Läsare för QR-koder och streckkoder har öppen källkod. Källkoden finns i <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.sv.md">arkivet på GitHub</a> och den här webbplatsen byggs från mappen <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>De juridiska texterna finns bara på engelska: <a href="/terms/" hreflang="en">Licenser</a> · <a href="/privacy/" hreflang="en">Integritet</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/sv-SE">qrcode-ai.com</a>. Spelaren på den här sidan är YouTubes och kör sina egna skript.</p>
+</footer>
+</body>
+</html>
