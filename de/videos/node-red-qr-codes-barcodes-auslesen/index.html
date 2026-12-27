@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Node-RED: QR-Codes und Barcodes auslesen · QR Code AI</title>
+<meta name="description" content="Lies QR-Codes und Barcodes in einem Node-RED-Flow: Ein Foto geht hinein, der Text kommt als Nachricht heraus. Kein Upload, kein API-Schlüssel, kein Konto.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/de/videos/node-red-qr-codes-barcodes-auslesen/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/node-red-lees-qr-kodes-strepieskodes/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/node-red-baca-qr-code-barcode/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/node-red-baca-kod-qr-kod-bar/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/node-red-llegir-codis-qr-barres/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/node-red-cteni-qr-kodu-carovych-kodu/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/node-red-laes-qr-koder-stregkoder/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/node-red-qr-codes-barcodes-auslesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/node-red-leer-codigos-qr-y-de-barras/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/node-red-lire-qr-codes-codes-barres/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/node-red-lesa-qr-koda-strikamerki/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/node-red-leggere-qr-code-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/node-red-qr-bruksniniu-kodu-nuskaitymas/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/node-red-qr-kod-vonalkod-beolvasas/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/node-red-qr-codes-barcodes-lezen/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/node-red-les-qr-koder-strekkoder/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/node-red-odczyt-kodow-qr-kreskowych/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/node-red-ler-qr-code-codigo-de-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/node-red-ler-qr-codes-codigos-de-barras/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/node-red-citire-coduri-qr-coduri-de-bare/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/node-red-citanie-qr-kodov-ciarovych-kodov/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/node-red-branje-qr-kod-crtnih-kod/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/node-red-citanje-qr-kodova-bar-kodova/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/node-red-lue-qr-koodit-viivakoodit/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/node-red-las-qr-koder-streckkoder/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/node-red-doc-ma-qr-ma-vach/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/node-red-qr-kod-barkod-okuma/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/node-red-anagnosi-qr-code-barcode/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/node-red-chetene-qr-kodove-barkodove/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/node-red-chtenie-qr-kodov-shtrikhkodov/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/node-red-chytannia-qr-kodiv-shtrykhkodiv/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/node-red-read-qr-codes-barcodes-flow/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/node-red-read-qr-codes-barcodes-flow/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Node-RED: QR-Codes und Barcodes auslesen">
+<meta property="og:description" content="Lies QR-Codes und Barcodes in einem Node-RED-Flow: Ein Foto geht hinein, der Text kommt als Nachricht heraus. Kein Upload, kein API-Schlüssel, kein Konto.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/de/videos/node-red-qr-codes-barcodes-auslesen/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-nodered.jpg">
+<meta property="og:image:alt" content="Die Kacheln eines QR-Codes auf einem Karton klappen um und werden zu leuchtend gelben Buchstaben, CLAY BOX. Links stehen Red, Red und Read, das letzte in Grün.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Node-RED: QR-Codes und Barcodes auslesen">
+<meta name="twitter:description" content="Lies QR-Codes und Barcodes in einem Node-RED-Flow: Ein Foto geht hinein, der Text kommt als Nachricht heraus. Kein Upload, kein API-Schlüssel, kein Konto.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-nodered.jpg">
+<meta name="twitter:image:alt" content="Die Kacheln eines QR-Codes auf einem Karton klappen um und werden zu leuchtend gelben Buchstaben, CLAY BOX. Links stehen Red, Red und Read, das letzte in Grün.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/de/#website", "url": "https://qrcode-ai-com.github.io/de/", "name": "QR-Code-Scanner & Barcode-Scanner", "inLanguage": "de", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/de/videos/node-red-qr-codes-barcodes-auslesen/#page", "url": "https://qrcode-ai-com.github.io/de/videos/node-red-qr-codes-barcodes-auslesen/", "name": "Node-RED: QR-Codes und Barcodes auslesen", "description": "Lies QR-Codes und Barcodes in einem Node-RED-Flow: Ein Foto geht hinein, der Text kommt als Nachricht heraus. Kein Upload, kein API-Schlüssel, kein Konto.", "inLanguage": "de", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/de/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/de/videos/node-red-qr-codes-barcodes-auslesen/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/de/videos/node-red-qr-codes-barcodes-auslesen/#film", "name": "Node-RED: QR-Codes und Barcodes auslesen", "description": "Lies QR-Codes und Barcodes in einem Node-RED-Flow: Ein Foto geht hinein, der Text kommt als Nachricht heraus. Kein Upload, kein API-Schlüssel, kein Konto.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-nodered.jpg"], "uploadDate": "2026-12-27T06:27:25Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/CBAUPMfIxvM", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QR-Code-Scanner & Barcode-Scanner", "item": "https://qrcode-ai-com.github.io/de/"}, {"@type": "ListItem", "position": 2, "name": "QR-Code- und Barcode-Scanner: alle Videos", "item": "https://qrcode-ai-com.github.io/de/videos/"}, {"@type": "ListItem", "position": 3, "name": "Node-RED: QR-Codes und Barcodes auslesen", "item": "https://qrcode-ai-com.github.io/de/videos/node-red-qr-codes-barcodes-auslesen/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">Zum Inhalt springen</a>
+<header>
+<p class="brand"><a href="/de/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR- &amp; Barcode-Scanner</span></a></p>
+<nav class="site" aria-label="Website">
+<ul>
+<li><a href="/de/">Start</a></li>
+<li><a href="/de/barcode-scanner-installieren/">Installation</a></li>
+<li><a href="/de/qr-code-scannen-canva/">Canva-Anleitung</a></li>
+<li><a href="/de/hilfe-qr-code-lesen/">Hilfe</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/de/">Demo</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Sprache">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Sprache: </span>Deutsch</summary>
+<ul>
+<li><a href="/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/node-red-lees-qr-kodes-strepieskodes/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/node-red-baca-qr-code-barcode/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/node-red-baca-kod-qr-kod-bar/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/node-red-llegir-codis-qr-barres/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/node-red-cteni-qr-kodu-carovych-kodu/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/node-red-laes-qr-koder-stregkoder/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/node-red-qr-codes-barcodes-auslesen/" hreflang="de" lang="de" aria-current="true">Deutsch</a></li>
+<li><a href="/es/videos/node-red-leer-codigos-qr-y-de-barras/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/node-red-lire-qr-codes-codes-barres/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/node-red-lesa-qr-koda-strikamerki/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/node-red-leggere-qr-code-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/node-red-qr-bruksniniu-kodu-nuskaitymas/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/node-red-qr-kod-vonalkod-beolvasas/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/node-red-qr-codes-barcodes-lezen/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/node-red-les-qr-koder-strekkoder/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/node-red-odczyt-kodow-qr-kreskowych/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/node-red-ler-qr-code-codigo-de-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/node-red-ler-qr-codes-codigos-de-barras/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/node-red-citire-coduri-qr-coduri-de-bare/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/node-red-citanie-qr-kodov-ciarovych-kodov/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/node-red-branje-qr-kod-crtnih-kod/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/node-red-citanje-qr-kodova-bar-kodova/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/node-red-lue-qr-koodit-viivakoodit/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/node-red-las-qr-koder-streckkoder/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/node-red-doc-ma-qr-ma-vach/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/node-red-qr-kod-barkod-okuma/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/node-red-anagnosi-qr-code-barcode/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/node-red-chetene-qr-kodove-barkodove/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/node-red-chtenie-qr-kodov-shtrikhkodov/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/node-red-chytannia-qr-kodiv-shtrykhkodiv/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/node-red-read-qr-codes-barcodes-flow/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>QR-Codes und Barcodes in einem Node-RED-Flow auslesen (kostenlose Node, ohne API-Schlüssel)</h1>
+<p class="lead">Schick ein Foto in einen Node-RED-Flow und erhalte den Text seiner QR-Codes und Barcodes als Nachricht. QR Code &amp; Barcode Scanner ist eine kostenlose Node für Node-RED 4 und 5.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=de&amp;cc_lang_pref=de&amp;cc_load_policy=1" title="Node-RED: QR-Codes und Barcodes auslesen" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">Der Player stammt von YouTube. Dein Browser verbindet sich mit YouTube, sobald diese Seite aufgeht. Du kannst <a href="https://www.youtube.com/watch?v=CBAUPMfIxvM">das Video auch auf YouTube ansehen</a>.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">Das Video Zeile für Zeile</h2>
+<p>Wähle eine Zeile, um das Video dort zu starten. Es hat Musik und keine Stimme. Der Text im Bild ist auf Englisch, mit deutschen Untertiteln.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=de&amp;cc_lang_pref=de&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>Rot. Rot. Rot.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=de&amp;cc_lang_pref=de&amp;cc_load_policy=1&amp;start=3&amp;autoplay=1" target="film"><span class="film-time">0:03</span> <span>Überall Rot. Das letzte ist eine Lampe: Noch wurde nichts gelesen.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=de&amp;cc_lang_pref=de&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>Gelesen: Der Code ist gelesen, die Lampe wird grün.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=de&amp;cc_lang_pref=de&amp;cc_load_policy=1&amp;start=10&amp;autoplay=1" target="film"><span class="film-time">0:10</span> <span>Das Foto einer Kiste kommt in den Flow.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=de&amp;cc_lang_pref=de&amp;cc_load_policy=1&amp;start=11&amp;autoplay=1" target="film"><span class="film-time">0:11</span> <span>Es geht in eine einzige Node: „qr &amp; barcode scan“.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=de&amp;cc_lang_pref=de&amp;cc_load_policy=1&amp;start=13&amp;autoplay=1" target="film"><span class="film-time">0:13</span> <span>Der Code auf der Kiste wird zu seinem Text: CLAY BOX 0427.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=de&amp;cc_lang_pref=de&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>Der Text ist eine Nachricht. Das Debug-Fenster zeigt sie.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=de&amp;cc_lang_pref=de&amp;cc_load_policy=1&amp;start=19&amp;autoplay=1" target="film"><span class="film-time">0:19</span> <span>Steht sie auf der heutigen Liste? Ja: Die Lampe wird grün.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=de&amp;cc_lang_pref=de&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>Der Rollladen geht hoch, die Kiste rein.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=de&amp;cc_lang_pref=de&amp;cc_load_policy=1&amp;start=23&amp;autoplay=1" target="film"><span class="film-time">0:23</span> <span>Ein Foto, neun Codes.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=de&amp;cc_lang_pref=de&amp;cc_load_policy=1&amp;start=24&amp;autoplay=1" target="film"><span class="film-time">0:24</span> <span>Es fehlt: HINGES (Scharniere).</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=de&amp;cc_lang_pref=de&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>Im Gewächshaus sagt der Code, wie viel Wasser: 200 ml.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=de&amp;cc_lang_pref=de&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>144 Gartenzwerge: nicht auf der Liste. Die Lampe bleibt rot.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=de&amp;cc_lang_pref=de&amp;cc_load_policy=1&amp;start=30&amp;autoplay=1" target="film"><span class="film-time">0:30</span> <span>Das Foto bleibt. Der Text geht weiter. Kein Upload. Kein API-Schlüssel.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/CBAUPMfIxvM?hl=de&amp;cc_lang_pref=de&amp;cc_load_policy=1&amp;start=32&amp;autoplay=1" target="film"><span class="film-time">0:32</span> <span>QR Code &amp; Barcode Scanner. Für Node-RED.</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">Schritt für Schritt</h2>
+<ol class="guide-steps">
+<li>Öffne im Node-RED-Editor das Menü, dann „Palette verwalten“ (Manage palette) und den Tab „Installation“. Suche nach qrcode-barcode-scanner und installiere <a href="https://flows.nodered.org/node/@qrcode-ai-com/node-red-qrcode-barcode-scanner" hreflang="en">@qrcode-ai-com/node-red-qrcode-barcode-scanner</a>.</li>
+<li>Verbinde die Node „qr &amp; barcode scan“ hinter einer Node, die ein Bild liefert: eine HTTP-Anfrage, eine Datei, eine Kamera oder ein MQTT-Topic.</li>
+<li>Klicke auf „Übernahme (deploy)“ und sende ein Bild. msg.texts enthält den Text jedes Codes, msg.codes sein Format.</li>
+<li>Verbinde, was danach kommt: ein Abgleich mit einer Liste, eine Lampe, eine Datenbank, eine Nachricht.</li>
+</ol>
+<div>
+<p>Ein Foto kann mehrere Codes enthalten: Im Video liefert ein Bild eines Regals neun, in vier Formaten (QR, Code 128, Data Matrix und Aztec).</p>
+<ul>
+<li><a href="https://qrcode-ai.com/de-DE/qr-code-scanner/integrations/node-red">Schritt-für-Schritt-Anleitung</a></li>
+</ul>
+<p>Die Node liest das Bild auf dem Rechner, auf dem Node-RED läuft. Kein Upload, kein API-Schlüssel, kein Konto. Kostenlos und Open Source.</p>
+<p><a class="guide-action" href="https://flows.nodered.org/node/@qrcode-ai-com/node-red-qrcode-barcode-scanner" hreflang="en">Kostenlos installieren</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">Weitere Videos</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-rust-small.webp" width="720" height="405" loading="lazy" alt="Ein Tropfen Kirschsaft spritzt auf einen QR-Code aus kleinen farbigen Klötzchen, einige mit Buchstaben. Links stehen die Worte Scan codes in Rust.">
+<h3><a href="/de/videos/rust-qr-codes-barcodes-aus-bild-lesen/">Rust: QR-Codes und Barcodes aus Bildern lesen</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-http-small.webp" width="720" height="405" loading="lazy" alt="Ein Foto einer Kiste Granatäpfel verschwindet in einem Messingschlitz, und CRATE-0427, der Text des QR-Codes, kommt auf einem roten Streifen heraus.">
+<h3><a href="/de/videos/qr-code-scanner-api-docker-selbst-hosten/">QR-Code-Scanner-API mit Docker selbst hosten</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="Ein Foto von vier Büchern in einer dunklen Notiz: Die Farben ihrer QR-Codes und des Barcodes fliegen davon und werden zu Textzeilen.">
+<h3><a href="/de/videos/qr-code-aus-bild-in-obsidian-scannen/">QR-Code aus einem Bild in Obsidian scannen</a></h3>
+<p class="film-time">0:36</p>
+</li>
+</ul>
+<p class="films-all"><a href="/de/videos/">Alle Videos</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">Codes lesen und erstellen</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/de-DE/qr-code-scanner">QR-Code-Scanner online</a></li>
+<li><a href="https://qrcode-ai.com/de-DE/barcode-scanner">Barcode-Scanner online</a></li>
+<li><a href="https://qrcode-ai.com/de-DE/qr-code-scanner/app">QR-Code-Scanner-App</a></li>
+<li><a href="https://qrcode-ai.com/de-DE/barcode-scanner/app">Barcode-Scanner-App</a></li>
+<li><a href="https://qrcode-ai.com/de-DE/qr-code-generator">QR-Code erstellen</a></li>
+<li><a href="https://qrcode-ai.com/de-DE/barcode-generator">Barcode erstellen</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">Anleitungen</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/de-DE/qr-code-scanner/integrations">QR-Code-Scanner für deine Website und deine Tools</a></li>
+<li><a href="https://qrcode-ai.com/de-DE/barcode-scanner/integrations">Barcode-Scanner für deine Website und deine Tools</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">Die Kisten, das Regal, das Gewächshaus und die Zwerge in diesem Video sind Bilder, die für die Demo erstellt wurden, mit Codes, die wir selbst gezeichnet haben. Die Nodes, ihre Statusanzeigen und die Texte sind Aufnahmen echter Durchläufe der Version 0.1.8 in Node-RED 5.0.12; die Lampe, der Rollladen, die Glasperle und das Wasser sind gezeichnet. Diese Node steht in keiner Verbindung zu Node-RED oder der OpenJS Foundation und wird nicht von ihnen unterstützt.</p>
+</main>
+<footer>
+<p>QR-Code-Scanner &amp; Barcode-Scanner ist Open Source. Der Quellcode liegt im <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.de.md">GitHub-Repository des Scanners</a>, und diese Website entsteht aus dem Ordner <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>Rechtliche Texte, nur auf Englisch: <a href="/terms/" hreflang="en">Lizenzen</a> · <a href="/privacy/" hreflang="en">Datenschutz</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/de-DE">qrcode-ai.com</a>. Der Player auf dieser Seite stammt von YouTube und führt eigene Skripte aus.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Rustで画像のQRコード・バーコードを読む · QR Code AI</title>
+<meta name="description" content="cargo add 1回で、Rustから画像のQRコードとバーコードを読み取り。1回のスキャンの中をゆっくり見せます。無料のオープンソースです。日本語字幕付き。">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/ja/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/rust-lees-qr-kodes-strepieskodes/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/rust-baca-qr-code-barcode-gambar/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/rust-baca-kod-qr-kod-bar-imej/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/rust-llegir-codis-qr-barres-imatge/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/rust-qr-kody-carove-kody-z-obrazku/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/rust-laes-qr-koder-stregkoder-billede/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/rust-qr-codes-barcodes-aus-bild-lesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/rust-leer-codigos-qr-y-de-barras-imagen/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/rust-lire-qr-codes-codes-barres-image/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/rust-lesa-qr-koda-strikamerki-mynd/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/rust-leggere-qr-code-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/rust-qr-bruksniniai-kodai-is-nuotraukos/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/rust-qr-kod-vonalkod-beolvasasa-keprol/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/rust-qr-codes-barcodes-uit-afbeelding/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/rust-les-qr-koder-strekkoder-bilde/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/rust-odczyt-kodow-qr-kreskowych-obraz/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/rust-ler-qr-code-codigo-de-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/rust-ler-qr-codes-codigos-de-barras-imagem/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/rust-coduri-qr-coduri-de-bare-imagine/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/rust-qr-kody-ciarove-kody-z-obrazka/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/rust-branje-qr-kod-crtnih-kod-slika/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/rust-citanje-qr-kodova-bar-kodova-slika/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/rust-lue-qr-koodit-viivakoodit-kuvasta/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/rust-las-qr-koder-streckkoder-bild/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/rust-doc-ma-qr-ma-vach-tu-anh/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/rust-gorselden-qr-kod-barkod-okuma/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/rust-anagnosi-qr-code-barcode-eikona/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/rust-chetene-qr-kod-barkod-ot-snimka/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/rust-chtenie-qr-kodov-shtrikhkodov-foto/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/rust-chytannia-qr-kodiv-shtrykhkodiv-foto/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/rust-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/rust-read-qr-codes-barcodes-image/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="Rustで画像のQRコード・バーコードを読む">
+<meta property="og:description" content="cargo add 1回で、Rustから画像のQRコードとバーコードを読み取り。1回のスキャンの中をゆっくり見せます。無料のオープンソースです。日本語字幕付き。">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/ja/videos/rust-read-qr-codes-barcodes-image/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-rust.jpg">
+<meta property="og:image:alt" content="小さな色付きブロックでできたQRコードに、さくらんぼの果汁が一滴はねる。文字の付いたブロックもある。左にはScan codes in Rustの文字。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Rustで画像のQRコード・バーコードを読む">
+<meta name="twitter:description" content="cargo add 1回で、Rustから画像のQRコードとバーコードを読み取り。1回のスキャンの中をゆっくり見せます。無料のオープンソースです。日本語字幕付き。">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-rust.jpg">
+<meta name="twitter:image:alt" content="小さな色付きブロックでできたQRコードに、さくらんぼの果汁が一滴はねる。文字の付いたブロックもある。左にはScan codes in Rustの文字。">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/ja/#website", "url": "https://qrcode-ai-com.github.io/ja/", "name": "QRコード読み取り・バーコードリーダー", "inLanguage": "ja", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/ja/videos/rust-read-qr-codes-barcodes-image/#page", "url": "https://qrcode-ai-com.github.io/ja/videos/rust-read-qr-codes-barcodes-image/", "name": "Rustで画像のQRコード・バーコードを読む", "description": "cargo add 1回で、Rustから画像のQRコードとバーコードを読み取り。1回のスキャンの中をゆっくり見せます。無料のオープンソースです。日本語字幕付き。", "inLanguage": "ja", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/ja/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/ja/videos/rust-read-qr-codes-barcodes-image/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/ja/videos/rust-read-qr-codes-barcodes-image/#film", "name": "Rustで画像のQRコード・バーコードを読む", "description": "cargo add 1回で、Rustから画像のQRコードとバーコードを読み取り。1回のスキャンの中をゆっくり見せます。無料のオープンソースです。日本語字幕付き。", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-rust.jpg"], "uploadDate": "2026-12-27T06:48:54Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QRコード読み取り・バーコードリーダー", "item": "https://qrcode-ai-com.github.io/ja/"}, {"@type": "ListItem", "position": 2, "name": "QRコードとバーコードを画像から読む動画一覧", "item": "https://qrcode-ai-com.github.io/ja/videos/"}, {"@type": "ListItem", "position": 3, "name": "Rustで画像のQRコード・バーコードを読む", "item": "https://qrcode-ai-com.github.io/ja/videos/rust-read-qr-codes-barcodes-image/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">本文へ移動</a>
+<header>
+<p class="brand"><a href="/ja/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR・バーコードリーダー</span></a></p>
+<nav class="site" aria-label="サイト">
+<ul>
+<li><a href="/ja/">ホーム</a></li>
+<li><a href="/ja/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB/">インストール</a></li>
+<li><a href="/ja/canva-%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/">Canvaガイド</a></li>
+<li><a href="/ja/%E4%BD%BF%E3%81%84%E6%96%B9/">ヘルプ</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/ja/">デモ</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="言語">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">言語: </span>日本語</summary>
+<ul>
+<li><a href="/videos/rust-read-qr-codes-barcodes-image/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/rust-lees-qr-kodes-strepieskodes/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/rust-baca-qr-code-barcode-gambar/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/rust-baca-kod-qr-kod-bar-imej/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/rust-llegir-codis-qr-barres-imatge/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/rust-qr-kody-carove-kody-z-obrazku/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/rust-laes-qr-koder-stregkoder-billede/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/rust-qr-codes-barcodes-aus-bild-lesen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/rust-leer-codigos-qr-y-de-barras-imagen/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/rust-lire-qr-codes-codes-barres-image/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/rust-lesa-qr-koda-strikamerki-mynd/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/rust-leggere-qr-code-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/rust-qr-bruksniniai-kodai-is-nuotraukos/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/rust-qr-kod-vonalkod-beolvasasa-keprol/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/rust-qr-codes-barcodes-uit-afbeelding/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/rust-les-qr-koder-strekkoder-bilde/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/rust-odczyt-kodow-qr-kreskowych-obraz/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/rust-ler-qr-code-codigo-de-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/rust-ler-qr-codes-codigos-de-barras-imagem/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/rust-coduri-qr-coduri-de-bare-imagine/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/rust-qr-kody-ciarove-kody-z-obrazka/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/rust-branje-qr-kod-crtnih-kod-slika/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/rust-citanje-qr-kodova-bar-kodova-slika/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/rust-lue-qr-koodit-viivakoodit-kuvasta/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/rust-las-qr-koder-streckkoder-bild/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/rust-doc-ma-qr-ma-vach-tu-anh/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/rust-gorselden-qr-kod-barkod-okuma/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/rust-anagnosi-qr-code-barcode-eikona/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/rust-chetene-qr-kod-barkod-ot-snimka/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/rust-chtenie-qr-kodov-shtrikhkodov-foto/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/rust-chytannia-qr-kodiv-shtrykhkodiv-foto/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/rust-read-qr-codes-barcodes-image/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/rust-read-qr-codes-barcodes-image/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/rust-read-qr-codes-barcodes-image/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/rust-read-qr-codes-barcodes-image/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/rust-read-qr-codes-barcodes-image/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/rust-read-qr-codes-barcodes-image/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/rust-read-qr-codes-barcodes-image/" hreflang="ja" lang="ja" aria-current="true">日本語</a></li>
+<li><a href="/zh-cn/videos/rust-read-qr-codes-barcodes-image/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/rust-read-qr-codes-barcodes-image/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>Rustで画像からQRコード・バーコードを読み取る方法（cargo add 1回だけ）</h1>
+<p class="lead">数行のRustで、写真のQRコードとバーコードを読み取れます。QR Code &amp; Barcode Scannerは、crates.ioの無料クレートです。この動画では、1回のスキャンの中をゆっくり見ていきます。四角、角の目印、文字、そしてコードにさくらんぼの果汁が落ちたとき何が起こるか。</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1" title="Rustで画像のQRコード・バーコードを読む" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">プレーヤーはYouTubeのものです。このページを開くと、ブラウザがYouTubeに接続します。<a href="https://www.youtube.com/watch?v=QmjS2ZhX_DE">YouTubeで動画を見る</a>こともできます。</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">動画の内容を1行ずつ</h2>
+<p>行を選ぶと、動画がそこから始まります。音楽だけで、音声の説明はありません。画面の文字は英語で、日本語字幕が付きます。</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>まばたきして。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=1&amp;autoplay=1" target="film"><span class="film-time">0:01</span> <span>見逃しましたね。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>市場のテーブルに、コード4つ。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=9&amp;autoplay=1" target="film"><span class="film-time">0:09</span> <span>写真1枚、scanを1回、ループ1つ。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=12&amp;autoplay=1" target="film"><span class="film-time">0:12</span> <span>cargo run --release：4つのコードの文字と位置が出ます。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=14&amp;autoplay=1" target="film"><span class="film-time">0:14</span> <span>もっとゆっくり。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=15&amp;autoplay=1" target="film"><span class="film-time">0:15</span> <span>どの四角も、黒か白だけ。3つの角が目印です。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>縦25、横25の四角。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=18&amp;autoplay=1" target="film"><span class="film-time">0:18</span> <span>四角8つで1文字。残りは修復のための予備です。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=22&amp;autoplay=1" target="film"><span class="film-time">0:22</span> <span>果汁で6バイトが消え、6バイトが戻りました。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=24&amp;autoplay=1" target="film"><span class="film-time">0:24</span> <span>もっと難しく：小さい、ぼけ、薄い、傾き、回転、悪い照明。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>点数は69。その理由も分かります。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>エンジンは1つ。ブラウザ、スマホ、サーバー、Jupyterで。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=29&amp;autoplay=1" target="film"><span class="film-time">0:29</span> <span>プログラムの中のRustコード。ネットワーク通信なし。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/QmjS2ZhX_DE?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=32&amp;autoplay=1" target="film"><span class="film-time">0:32</span> <span>Rust用のQR Code &amp; Barcode Scanner。cargo add qrcode-barcode-scanner</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">手順</h2>
+<ol class="guide-steps">
+<li>プロジェクトに追加します： <a href="https://crates.io/crates/qrcode-barcode-scanner" hreflang="en">cargo add qrcode-barcode-scanner</a> （Rust 1.95以降）。次に main.rs に書きます： use qrcode_barcode_scanner::{ImageInput, Scanner};</li>
+<li>写真を読み込みます： let image = std::fs::read("photo.jpg")?;</li>
+<li>スキャンします： let report = Scanner::default().scan(ImageInput::encoded(&amp;image))?;</li>
+<li>report.detections を順に見ます。各コードの文字、形式、位置が入っています。実行は cargo run --release です。</li>
+</ol>
+<div>
+<p>QR Code, Data Matrix, PDF417, EAN-13, UPC-A, Code 128 などに対応しています。report.score は、QRコードの読み取りやすさを0から100の点数で示します。とても小さい、ひどくぼけている、照明が悪いコードは、読み取れないことがあります。</p>
+<ul>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/sdk/rust">Rustガイド</a></li>
+<li><a href="https://docs.rs/qrcode-barcode-scanner" hreflang="en">ドキュメント</a></li>
+</ul>
+<p>デコーダーはプログラムの中で動くRustのコードで、ネットワーク通信はしません。無料のオープンソースです。</p>
+<p><a class="guide-action" href="https://crates.io/crates/qrcode-barcode-scanner" hreflang="en">無料でインストール</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">ほかの動画</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-nodered-small.webp" width="720" height="405" loading="lazy" alt="段ボール箱に貼られたQRコードのタイルが裏返り、光る黄色の文字CLAY BOXになる。左にはRed、Red、Readの文字があり、最後だけ緑色。">
+<h3><a href="/ja/videos/node-red-read-qr-codes-barcodes-flow/">Node-REDでQRコードとバーコードを読み取る</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-http-small.webp" width="720" height="405" loading="lazy" alt="ザクロの木箱の写真が真鍮の投入口に入り、QRコードの文字列CRATE-0427が赤い帯に載って出てくる。">
+<h3><a href="/ja/videos/self-hosted-qr-code-scanner-api-docker/">DockerでQRコード読み取りAPIを自分のサーバーに</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="暗い色のノートに置かれた4冊の本の写真。QRコードとバーコードの色が飛び立ち、文字の行に変わっていく。">
+<h3><a href="/ja/videos/scan-qr-code-from-image-obsidian/">Obsidianで画像のQRコードを読み取る方法</a></h3>
+<p class="film-time">0:36</p>
+</li>
+</ul>
+<p class="films-all"><a href="/ja/videos/">すべての動画</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">コードの読み取りと作成</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A">QRコード読み取り（オンライン）</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A">バーコード読み取り（オンライン）</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/app">QRコードリーダーのアプリ</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/app">バーコードリーダーのアプリ</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/QR%E3%82%B3%E3%83%BC%E3%83%89%E4%BD%9C%E6%88%90">QRコード作成</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E4%BD%9C%E6%88%90">バーコード作成</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">ガイド</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/integrations">サイトやツールに組み込むQRコード読み取り</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/integrations">サイトやツールに組み込むバーコード読み取り</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">風船などの止まった瞬間と市場のテーブルは、この動画のために作った画像です。画面の結果は、バージョン0.15.0を実際に実行したものです（ターミナルのプログラム、ウェブページ、コマンドライン、JupyterLab）。ページは当方の演出で撮影しました。カメラ、光、動くブロックは当方で加えたものです。染みの付いた札は、6バイトが誤った状態で実際にスキャンしました。このクレートは、Rust FoundationおよびProject Jupyterとは提携しておらず、承認も受けていません。</p>
+</main>
+<footer>
+<p>QRコード読み取り・バーコードリーダーはオープンソースです。ソースコードは<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.ja.md">GitHubのリポジトリ</a>で公開しています。このサイトは、その中の<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>から生成しています。</p>
+<p>法的な文書は英語のみです：<a href="/terms/" hreflang="en">ライセンス</a> · <a href="/privacy/" hreflang="en">プライバシー</a></p>
+<p>QR Code AI：<a href="https://qrcode-ai.com/ja-JP">qrcode-ai.com</a>。このページのプレーヤーはYouTubeのもので、独自のスクリプトを実行します。</p>
+</footer>
+</body>
+</html>

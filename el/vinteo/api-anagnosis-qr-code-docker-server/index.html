@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>API ανάγνωσης QR code στον server σας: Docker · QR Code AI</title>
+<meta name="description" content="Διαβάστε QR code και barcode στον δικό σας server με Docker: στέλνετε φωτογραφία, παίρνετε το κείμενο σε JSON. Δωρεάν και ανοιχτού κώδικα. Με υπότιτλους.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/el/vinteo/api-anagnosis-qr-code-docker-server/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/eie-qr-kode-skandeerder-api-docker/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/api-pembaca-qr-code-docker-server-sendiri/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/api-pembaca-kod-qr-docker-pelayan-sendiri/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/api-lector-codis-qr-docker-servidor/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/api-ctecka-qr-kodu-docker-vlastni-server/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/qr-kodescanner-api-docker-egen-server/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/qr-code-scanner-api-docker-selbst-hosten/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/api-lector-codigos-qr-docker-servidor/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/api-lecture-qr-code-docker-auto-hebergee/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/qr-kodaskanni-api-docker-eigin-thjonn/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/api-lettore-qr-code-docker-server/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/qr-kodu-skaitytuvo-api-docker-serveryje/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/qr-kod-olvaso-api-docker-sajat-szerver/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/qr-code-scanner-api-docker-zelf-hosten/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/qr-kodeskanner-api-docker-egen-server/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/api-skaner-kodow-qr-docker-wlasny-serwer/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/api-leitor-qr-code-docker-servidor/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/api-ler-qr-code-docker-no-seu-servidor/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/api-citire-coduri-qr-docker-server/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/api-citacka-qr-kodov-docker-vlastny-server/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/api-bralnik-kod-qr-docker-streznik/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/api-citac-qr-kodova-docker-server/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/qr-koodinlukija-api-docker-oma-palvelin/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/qr-kodlasare-api-docker-egen-server/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/api-doc-ma-qr-docker-may-chu-rieng/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/docker-qr-kod-okuyucu-api-sunucu/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/api-anagnosis-qr-code-docker-server/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/api-chetene-qr-kodove-docker-sarvar/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/api-chteniya-qr-kodov-docker-svoy-server/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/api-chytannya-qr-kodiv-docker-sviy-server/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/self-hosted-qr-code-scanner-api-docker/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/self-hosted-qr-code-scanner-api-docker/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="el_GR">
+<meta property="og:title" content="API ανάγνωσης QR code στον server σας: Docker">
+<meta property="og:description" content="Διαβάστε QR code και barcode στον δικό σας server με Docker: στέλνετε φωτογραφία, παίρνετε το κείμενο σε JSON. Δωρεάν και ανοιχτού κώδικα. Με υπότιτλους.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/el/vinteo/api-anagnosis-qr-code-docker-server/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-http.jpg">
+<meta property="og:image:alt" content="Η φωτογραφία ενός καφασιού με ρόδια μπαίνει σε μια ορειχάλκινη σχισμή και το CRATE-0427, το κείμενο του QR code, βγαίνει σε κόκκινη λωρίδα.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="API ανάγνωσης QR code στον server σας: Docker">
+<meta name="twitter:description" content="Διαβάστε QR code και barcode στον δικό σας server με Docker: στέλνετε φωτογραφία, παίρνετε το κείμενο σε JSON. Δωρεάν και ανοιχτού κώδικα. Με υπότιτλους.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-http.jpg">
+<meta name="twitter:image:alt" content="Η φωτογραφία ενός καφασιού με ρόδια μπαίνει σε μια ορειχάλκινη σχισμή και το CRATE-0427, το κείμενο του QR code, βγαίνει σε κόκκινη λωρίδα.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/el/#website", "url": "https://qrcode-ai-com.github.io/el/", "name": "Σαρωτής QR code και barcode", "inLanguage": "el", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/el/vinteo/api-anagnosis-qr-code-docker-server/#page", "url": "https://qrcode-ai-com.github.io/el/vinteo/api-anagnosis-qr-code-docker-server/", "name": "API ανάγνωσης QR code στον server σας: Docker", "description": "Διαβάστε QR code και barcode στον δικό σας server με Docker: στέλνετε φωτογραφία, παίρνετε το κείμενο σε JSON. Δωρεάν και ανοιχτού κώδικα. Με υπότιτλους.", "inLanguage": "el", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/el/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/el/vinteo/api-anagnosis-qr-code-docker-server/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/el/vinteo/api-anagnosis-qr-code-docker-server/#film", "name": "API ανάγνωσης QR code στον server σας: Docker", "description": "Διαβάστε QR code και barcode στον δικό σας server με Docker: στέλνετε φωτογραφία, παίρνετε το κείμενο σε JSON. Δωρεάν και ανοιχτού κώδικα. Με υπότιτλους.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-http.jpg"], "uploadDate": "2026-12-27T05:58:02Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/OU9zu_WBAfg", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Σαρωτής QR code και barcode", "item": "https://qrcode-ai-com.github.io/el/"}, {"@type": "ListItem", "position": 2, "name": "Σαρωτής QR code και barcode: τα βίντεο", "item": "https://qrcode-ai-com.github.io/el/vinteo/"}, {"@type": "ListItem", "position": 3, "name": "API ανάγνωσης QR code στον server σας: Docker", "item": "https://qrcode-ai-com.github.io/el/vinteo/api-anagnosis-qr-code-docker-server/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+<header>
+<p class="brand"><a href="/el/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>Σαρωτής QR code και barcode</span></a></p>
+<nav class="site" aria-label="Ιστότοπος">
+<ul>
+<li><a href="/el/">Αρχική</a></li>
+<li><a href="/el/egkatastasi-qr-code-scanner/">Εγκατάσταση</a></li>
+<li><a href="/el/skanarisma-qr-code-canva/">Οδηγός για το Canva</a></li>
+<li><a href="/el/skanarisma-qr-code-apo-eikona/">Βοήθεια</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/el/">Demo</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Γλώσσα">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Γλώσσα: </span>Ελληνικά</summary>
+<ul>
+<li><a href="/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/eie-qr-kode-skandeerder-api-docker/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/api-pembaca-qr-code-docker-server-sendiri/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/api-pembaca-kod-qr-docker-pelayan-sendiri/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/api-lector-codis-qr-docker-servidor/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/api-ctecka-qr-kodu-docker-vlastni-server/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/qr-kodescanner-api-docker-egen-server/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/qr-code-scanner-api-docker-selbst-hosten/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/api-lector-codigos-qr-docker-servidor/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/api-lecture-qr-code-docker-auto-hebergee/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/qr-kodaskanni-api-docker-eigin-thjonn/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/api-lettore-qr-code-docker-server/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/qr-kodu-skaitytuvo-api-docker-serveryje/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/qr-kod-olvaso-api-docker-sajat-szerver/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/qr-code-scanner-api-docker-zelf-hosten/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/qr-kodeskanner-api-docker-egen-server/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/api-skaner-kodow-qr-docker-wlasny-serwer/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/api-leitor-qr-code-docker-servidor/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/api-ler-qr-code-docker-no-seu-servidor/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/api-citire-coduri-qr-docker-server/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/api-citacka-qr-kodov-docker-vlastny-server/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/api-bralnik-kod-qr-docker-streznik/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/api-citac-qr-kodova-docker-server/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/qr-koodinlukija-api-docker-oma-palvelin/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/qr-kodlasare-api-docker-egen-server/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/api-doc-ma-qr-docker-may-chu-rieng/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/docker-qr-kod-okuyucu-api-sunucu/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/api-anagnosis-qr-code-docker-server/" hreflang="el" lang="el" aria-current="true">Ελληνικά</a></li>
+<li><a href="/bg/video/api-chetene-qr-kodove-docker-sarvar/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/api-chteniya-qr-kodov-docker-svoy-server/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/api-chytannya-qr-kodiv-docker-sviy-server/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/self-hosted-qr-code-scanner-api-docker/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>API για ανάγνωση QR code και barcode στον δικό σας server με Docker (δωρεάν container)</h1>
+<p class="lead">Στείλτε μια φωτογραφία στον δικό σας server και πάρτε πίσω το κείμενο των QR code και των barcode της, σε JSON. Το QR Code &amp; Barcode Scanner είναι ένα δωρεάν container με HTTP API.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1" title="API ανάγνωσης QR code στον server σας: Docker" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">Το πρόγραμμα αναπαραγωγής είναι του YouTube. Μόλις ανοίξει αυτή η σελίδα, το πρόγραμμα περιήγησής σας συνδέεται με το YouTube. Μπορείτε επίσης να <a href="https://www.youtube.com/watch?v=OU9zu_WBAfg">δείτε το βίντεο στο YouTube</a>.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">Το βίντεο γραμμή προς γραμμή</h2>
+<p>Επιλέξτε μια γραμμή για να ξεκινήσει το βίντεο από εκεί. Έχει μουσική και καμία φωνή. Οι λέξεις στην οθόνη είναι στα αγγλικά, με ελληνικούς υπότιτλους.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>Κάτι μπαίνει.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=1&amp;autoplay=1" target="film"><span class="film-time">0:01</span> <span>Κάτι βγαίνει.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=2&amp;autoplay=1" target="film"><span class="film-time">0:02</span> <span>Μπαίνει σιτάρι, βγαίνει αλεύρι. Μπαίνει φιλμ, βγαίνει φωτογραφία.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>Μπαίνει φωτό, βγαίνει κείμενο, σε JSON.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=10&amp;autoplay=1" target="film"><span class="film-time">0:10</span> <span>Μία εντολή ξεκινά τον σαρωτή σε ένα container, στον δικό σας υπολογιστή.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=13&amp;autoplay=1" target="film"><span class="film-time">0:13</span> <span>Είναι έτοιμος.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=14&amp;autoplay=1" target="film"><span class="film-time">0:14</span> <span>Στείλτε φωτογραφία με curl.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=16&amp;autoplay=1" target="film"><span class="film-time">0:16</span> <span>CRATE-0427: το κείμενο του QR code της.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>Οκτώ φωτογραφίες παραλαβών, οκτώ γραμμές σε έναν πίνακα.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>Έξι τιμολόγια: το καθένα παίρνει τον αριθμό που γράφει ο κωδικός του.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=24&amp;autoplay=1" target="film"><span class="film-time">0:24</span> <span>Μία φωτογραφία μπαίνει. Έξι απαντήσεις βγαίνουν.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=29&amp;autoplay=1" target="film"><span class="film-time">0:29</span> <span>Δεν κρατά εικόνες.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=30&amp;autoplay=1" target="film"><span class="film-time">0:30</span> <span>Δεν συνδέεται πουθενά.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/OU9zu_WBAfg?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=32&amp;autoplay=1" target="film"><span class="film-time">0:32</span> <span>QR Code &amp; Barcode Scanner, σε container. Δωρεάν και ανοιχτού κώδικα.</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">Βήμα προς βήμα</h2>
+<ol class="guide-steps">
+<li>Ξεκινήστε το: <a href="https://qrcode-ai.com/el-GR/%CF%83%CE%B1%CF%81%CF%89%CF%84%CE%AE%CF%82-qr-code/docker">docker run</a> --rm --read-only --cap-drop ALL --security-opt no-new-privileges --publish 127.0.0.1:8080:8080 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http" hreflang="en">ghcr.io/qrcode-ai-com/qrcode-barcode-scanner-http:0.1.10</a></li>
+<li>Στείλτε μια εικόνα: curl -F image=@photo.jpg http://localhost:8080/scan</li>
+<li>Διαβάστε την απάντηση JSON: τη μορφή, το ακριβές κείμενο και τη θέση κάθε κωδικού που βρέθηκε στη φωτογραφία.</li>
+</ol>
+<div>
+<p>Διαβάζει 20 μορφές, μεταξύ των οποίων QR code, EAN-13 σε προϊόντα, Code 128 σε ετικέτες, Data Matrix, Aztec και PDF417. Συμπληρώστε έναν πίνακα παραλαβών, ονομάστε τα τιμολόγιά σας ή ελέγξτε μια σελίδα με κωδικούς πριν την τυπώσετε.</p>
+<ul>
+<li><a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/distribution/http/README.md" hreflang="en">Όλες οι ρυθμίσεις και τα όρια</a></li>
+</ul>
+<p>Το container δεν κρατά καμία εικόνα και δεν στέλνει κανένα αίτημα προς τα έξω. Δεν έχει λογαριασμό ούτε κλειδί, γι' αυτό κρατήστε το σε ιδιωτικό δίκτυο ή πίσω από δικό σας έλεγχο πρόσβασης. Δωρεάν και ανοιχτού κώδικα.</p>
+<p><a class="guide-action" href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/pkgs/container/qrcode-barcode-scanner-http" hreflang="en">Δωρεάν εγκατάσταση</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">Κι άλλα βίντεο</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-rust-small.webp" width="720" height="405" loading="lazy" alt="Μια σταγόνα χυμός κεράσι πιτσιλά ένα QR code από μικρά χρωματιστά τουβλάκια, μερικά με γράμματα. Αριστερά οι λέξεις Scan codes in Rust.">
+<h3><a href="/el/vinteo/rust-anagnosi-qr-code-barcode-eikona/">Rust: ανάγνωση QR code και barcode από εικόνα</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-nodered-small.webp" width="720" height="405" loading="lazy" alt="Τα πλακίδια ενός QR code σε χαρτόκουτο γυρίζουν και γίνονται φωτεινά κίτρινα γράμματα, CLAY BOX. Αριστερά οι λέξεις Red, Red και Read, η τελευταία πράσινη.">
+<h3><a href="/el/vinteo/node-red-anagnosi-qr-code-barcode/">Node-RED: ανάγνωση QR code και barcode σε flow</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="Φωτογραφία τεσσάρων βιβλίων σε σκούρα σημείωση: τα χρώματα των QR code και του barcode πετούν και γίνονται γραμμές κειμένου.">
+<h3><a href="/el/vinteo/sarosi-qr-code-apo-eikona-obsidian/">Σάρωση QR code από εικόνα στο Obsidian</a></h3>
+<p class="film-time">0:36</p>
+</li>
+</ul>
+<p class="films-all"><a href="/el/vinteo/">Όλα τα βίντεο</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">Ανάγνωση και δημιουργία κωδικών</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/el-GR/%CF%83%CE%B1%CF%81%CF%89%CF%84%CE%AE%CF%82-qr-code">Online QR code scanner</a></li>
+<li><a href="https://qrcode-ai.com/el-GR/%CF%83%CE%B1%CF%81%CF%89%CF%84%CE%AE%CF%82-barcode">Online barcode scanner</a></li>
+<li><a href="https://qrcode-ai.com/el-GR/%CF%83%CE%B1%CF%81%CF%89%CF%84%CE%AE%CF%82-qr-code/app">Εφαρμογή για σκανάρισμα QR code</a></li>
+<li><a href="https://qrcode-ai.com/el-GR/%CF%83%CE%B1%CF%81%CF%89%CF%84%CE%AE%CF%82-barcode/app">Εφαρμογή για σκανάρισμα barcode</a></li>
+<li><a href="https://qrcode-ai.com/el-GR/%CE%B4%CE%B7%CE%BC%CE%B9%CE%BF%CF%85%CF%81%CE%B3%CE%AF%CE%B1-qr-code">Δημιουργία QR code</a></li>
+<li><a href="https://qrcode-ai.com/el-GR/%CE%B4%CE%B7%CE%BC%CE%B9%CE%BF%CF%85%CF%81%CE%B3%CE%AF%CE%B1-barcode">Δημιουργία barcode</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">Οδηγοί</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/el-GR/%CF%83%CE%B1%CF%81%CF%89%CF%84%CE%AE%CF%82-qr-code/integrations">QR code scanner για τον ιστότοπο και τα εργαλεία σας</a></li>
+<li><a href="https://qrcode-ai.com/el-GR/%CF%83%CE%B1%CF%81%CF%89%CF%84%CE%AE%CF%82-barcode/integrations">Barcode scanner για τον ιστότοπο και τα εργαλεία σας</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">Οι παραλαβές, τα τιμολόγια και το τραπέζι με τα προϊόντα στο βίντεο είναι δείγματα που φτιάχτηκαν για την επίδειξη. Οι εντολές και οι απαντήσεις προέρχονται από πραγματική εκτέλεση της έκδοσης 0.1.10. Αυτό το έργο δεν συνδέεται με την Docker, Inc. ούτε έχει την έγκρισή της.</p>
+</main>
+<footer>
+<p>Το λογισμικό Σαρωτής QR code και barcode είναι ανοιχτού κώδικα. Ο κώδικας βρίσκεται στο <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.el.md">αποθετήριο στο GitHub</a> και αυτός ο ιστότοπος φτιάχνεται από τον φάκελο <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>Τα νομικά κείμενα υπάρχουν μόνο στα αγγλικά: <a href="/terms/" hreflang="en">Άδειες χρήσης</a> · <a href="/privacy/" hreflang="en">Απόρρητο</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/el-GR">qrcode-ai.com</a>. Το πρόγραμμα αναπαραγωγής αυτής της σελίδας είναι του YouTube και εκτελεί δικά του σενάρια.</p>
+</footer>
+</body>
+</html>
