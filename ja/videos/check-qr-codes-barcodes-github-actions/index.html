@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>GitHub ActionsでQRコードをチェックする方法 · QR Code AI</title>
+<meta name="description" content="この無料のGitHub Actionは、pushのたびに画像のQRコードとバーコードを読み取り、間違いがあればジョブを止めます。トークンもシークレットもアカウントも不要です。">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/ja/videos/check-qr-codes-barcodes-github-actions/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/check-qr-codes-barcodes-github-actions/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/toets-qr-kodes-strepieskodes-github-actions/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/cek-qr-code-barcode-github-actions/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/semak-kod-qr-kod-bar-github-actions/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/comprovar-codis-qr-barres-github-actions/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/kontrola-qr-kodu-carovych-kodu-github-actions/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/tjek-qr-koder-stregkoder-github-actions/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/qr-codes-barcodes-pruefen-github-actions/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/comprobar-codigos-qr-codigos-de-barras-github-actions/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/verifier-qr-codes-codes-barres-github-actions/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/athuga-qr-koda-strikamerki-github-actions/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/verificare-qr-code-codici-a-barre-github-actions/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/qr-bruksniniu-kodu-tikrinimas-github-actions/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/qr-kod-vonalkod-ellenorzes-github-actions/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/qr-codes-barcodes-controleren-github-actions/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/sjekk-qr-koder-strekkoder-github-actions/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/sprawdz-kody-qr-kreskowe-github-actions/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/verificar-qr-code-codigo-de-barras-github-actions/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/verificar-qr-codes-codigos-de-barras-github-actions/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/verificare-coduri-qr-coduri-de-bare-github-actions/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/kontrola-qr-kodov-ciarovych-kodov-github-actions/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/preverjanje-qr-kod-crtnih-kod-github-actions/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/provera-qr-kodova-bar-kodova-github-actions/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/tarkista-qr-koodit-viivakoodit-github-actions/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/testa-qr-koder-streckkoder-github-actions/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/kiem-tra-ma-qr-ma-vach-github-actions/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/qr-kod-barkod-kontrolu-github-actions/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/elegxos-qr-code-barcode-github-actions/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/proverka-qr-kodove-barkodove-github-actions/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/proverka-qr-kodov-shtrikhkodov-github-actions/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/perevirka-qr-kodiv-shtrykhkodiv-github-actions/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/check-qr-codes-barcodes-github-actions/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/check-qr-codes-barcodes-github-actions/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/check-qr-codes-barcodes-github-actions/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/check-qr-codes-barcodes-github-actions/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/check-qr-codes-barcodes-github-actions/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/check-qr-codes-barcodes-github-actions/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/check-qr-codes-barcodes-github-actions/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/check-qr-codes-barcodes-github-actions/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/check-qr-codes-barcodes-github-actions/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/check-qr-codes-barcodes-github-actions/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="GitHub ActionsでQRコードをチェックする方法">
+<meta property="og:description" content="この無料のGitHub Actionは、pushのたびに画像のQRコードとバーコードを読み取り、間違いがあればジョブを止めます。トークンもシークレットもアカウントも不要です。">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/ja/videos/check-qr-codes-barcodes-github-actions/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-action.jpg">
+<meta property="og:image:alt" content="レモンとQRコードが入った同じ青いメニューが並ぶ印刷シート。それぞれに緑のチェック、1枚だけに大きな赤いバツ印。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GitHub ActionsでQRコードをチェックする方法">
+<meta name="twitter:description" content="この無料のGitHub Actionは、pushのたびに画像のQRコードとバーコードを読み取り、間違いがあればジョブを止めます。トークンもシークレットもアカウントも不要です。">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-action.jpg">
+<meta name="twitter:image:alt" content="レモンとQRコードが入った同じ青いメニューが並ぶ印刷シート。それぞれに緑のチェック、1枚だけに大きな赤いバツ印。">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/ja/#website", "url": "https://qrcode-ai-com.github.io/ja/", "name": "QRコード読み取り・バーコードリーダー", "inLanguage": "ja", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/ja/videos/check-qr-codes-barcodes-github-actions/#page", "url": "https://qrcode-ai-com.github.io/ja/videos/check-qr-codes-barcodes-github-actions/", "name": "GitHub ActionsでQRコードをチェックする方法", "description": "この無料のGitHub Actionは、pushのたびに画像のQRコードとバーコードを読み取り、間違いがあればジョブを止めます。トークンもシークレットもアカウントも不要です。", "inLanguage": "ja", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/ja/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/ja/videos/check-qr-codes-barcodes-github-actions/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/ja/videos/check-qr-codes-barcodes-github-actions/#film", "name": "GitHub ActionsでQRコードをチェックする方法", "description": "この無料のGitHub Actionは、pushのたびに画像のQRコードとバーコードを読み取り、間違いがあればジョブを止めます。トークンもシークレットもアカウントも不要です。", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-action.jpg"], "uploadDate": "2026-12-27T04:47:46Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/8rZXhtEaiGg", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QRコード読み取り・バーコードリーダー", "item": "https://qrcode-ai-com.github.io/ja/"}, {"@type": "ListItem", "position": 2, "name": "QRコードとバーコードを画像から読む動画一覧", "item": "https://qrcode-ai-com.github.io/ja/videos/"}, {"@type": "ListItem", "position": 3, "name": "GitHub ActionsでQRコードをチェックする方法", "item": "https://qrcode-ai-com.github.io/ja/videos/check-qr-codes-barcodes-github-actions/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">本文へ移動</a>
+<header>
+<p class="brand"><a href="/ja/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR・バーコードリーダー</span></a></p>
+<nav class="site" aria-label="サイト">
+<ul>
+<li><a href="/ja/">ホーム</a></li>
+<li><a href="/ja/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB/">インストール</a></li>
+<li><a href="/ja/canva-%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/">Canvaガイド</a></li>
+<li><a href="/ja/%E4%BD%BF%E3%81%84%E6%96%B9/">ヘルプ</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/ja/">デモ</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="言語">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">言語: </span>日本語</summary>
+<ul>
+<li><a href="/videos/check-qr-codes-barcodes-github-actions/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/toets-qr-kodes-strepieskodes-github-actions/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/cek-qr-code-barcode-github-actions/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/semak-kod-qr-kod-bar-github-actions/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/comprovar-codis-qr-barres-github-actions/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/kontrola-qr-kodu-carovych-kodu-github-actions/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/tjek-qr-koder-stregkoder-github-actions/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/qr-codes-barcodes-pruefen-github-actions/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/comprobar-codigos-qr-codigos-de-barras-github-actions/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/verifier-qr-codes-codes-barres-github-actions/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/athuga-qr-koda-strikamerki-github-actions/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/verificare-qr-code-codici-a-barre-github-actions/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/qr-bruksniniu-kodu-tikrinimas-github-actions/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/qr-kod-vonalkod-ellenorzes-github-actions/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/qr-codes-barcodes-controleren-github-actions/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/sjekk-qr-koder-strekkoder-github-actions/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/sprawdz-kody-qr-kreskowe-github-actions/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/verificar-qr-code-codigo-de-barras-github-actions/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/verificar-qr-codes-codigos-de-barras-github-actions/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/verificare-coduri-qr-coduri-de-bare-github-actions/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/kontrola-qr-kodov-ciarovych-kodov-github-actions/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/preverjanje-qr-kod-crtnih-kod-github-actions/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/provera-qr-kodova-bar-kodova-github-actions/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/tarkista-qr-koodit-viivakoodit-github-actions/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/testa-qr-koder-streckkoder-github-actions/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/kiem-tra-ma-qr-ma-vach-github-actions/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/qr-kod-barkod-kontrolu-github-actions/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/elegxos-qr-code-barcode-github-actions/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/proverka-qr-kodove-barkodove-github-actions/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/proverka-qr-kodov-shtrikhkodov-github-actions/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/perevirka-qr-kodiv-shtrykhkodiv-github-actions/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/check-qr-codes-barcodes-github-actions/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/check-qr-codes-barcodes-github-actions/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/check-qr-codes-barcodes-github-actions/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/check-qr-codes-barcodes-github-actions/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/check-qr-codes-barcodes-github-actions/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/check-qr-codes-barcodes-github-actions/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/check-qr-codes-barcodes-github-actions/" hreflang="ja" lang="ja" aria-current="true">日本語</a></li>
+<li><a href="/zh-cn/videos/check-qr-codes-barcodes-github-actions/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/check-qr-codes-barcodes-github-actions/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>GitHub Actionsで画像のQRコードとバーコードをチェックする方法（無料、オープンソース）</h1>
+<p class="lead">メニューやラベル、ポスターのコードの不具合は、印刷前なら安く直せます。この無料のGitHub Actionは、pushのたびにリポジトリの画像からQRコードとバーコードを読み取り、間違いがあればジョブを止めます。</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/8rZXhtEaiGg?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1" title="GitHub ActionsでQRコードをチェックする方法" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">プレーヤーはYouTubeのものです。このページを開くと、ブラウザがYouTubeに接続します。<a href="https://www.youtube.com/watch?v=8rZXhtEaiGg">YouTubeで動画を見る</a>こともできます。</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">動画の内容を1行ずつ</h2>
+<p>行を選ぶと、動画がそこから始まります。音楽だけで、音声の説明はありません。画面の文字は英語で、日本語字幕が付きます。</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/8rZXhtEaiGg?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>仲間はずれはどれ？</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/8rZXhtEaiGg?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=2&amp;autoplay=1" target="film"><span class="film-time">0:02</span> <span>窓がひとつ、アヒルが1羽、花が1輪。簡単です。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/8rZXhtEaiGg?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=6&amp;autoplay=1" target="film"><span class="film-time">0:06</span> <span>では、ここは？ 48枚のメニュー、各テーブルに1枚。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/8rZXhtEaiGg?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>1枚だけ、読めるコードがありません。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/8rZXhtEaiGg?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=9&amp;autoplay=1" target="film"><span class="film-time">0:09</span> <span>ログが教えます。テーブル22、no-code。ジョブが止まります。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/8rZXhtEaiGg?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=11&amp;autoplay=1" target="film"><span class="film-time">0:11</span> <span>ワークフローファイルが、pushとpull requestのたびにこの確認を行います。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/8rZXhtEaiGg?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=15&amp;autoplay=1" target="film"><span class="film-time">0:15</span> <span>レモンをコードからどけて、commit、push。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/8rZXhtEaiGg?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>48枚すべて読めました。result: pass。印刷を始められます。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/8rZXhtEaiGg?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=20&amp;autoplay=1" target="film"><span class="film-time">0:20</span> <span>緑の靴下に、ピンクの靴下のバーコード。番号が1つ足りません。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/8rZXhtEaiGg?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=23&amp;autoplay=1" target="film"><span class="film-time">0:23</span> <span>講演のスライド</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/8rZXhtEaiGg?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>6枚のパス、6つの形式</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/8rZXhtEaiGg?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>絵の中にコードを描き込んだポスター</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/8rZXhtEaiGg?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=30&amp;autoplay=1" target="film"><span class="film-time">0:30</span> <span>トークンもアカウントも不要。画像はランナーに残ります。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/8rZXhtEaiGg?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=32&amp;autoplay=1" target="film"><span class="film-time">0:32</span> <span>QR Code &amp; Barcode Scanner。GitHub Actions用です。</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">手順</h2>
+<ol class="guide-steps">
+<li>.github/workflowsに、次の行を入れたワークフローファイルを追加します： uses: <a href="https://github.com/marketplace/actions/qr-code-barcode-scanner" hreflang="en">qrcode-ai-com/qrcode-barcode-scanner-action@v1</a></li>
+<li>読み取る画像を指定します。fail-on: no-codeでは、コードのない画像があるとジョブが止まります。expectedでは、期待するテキストが見つからないと止まります。</li>
+<li>pushします。ログとジョブの概要に、各ファイル、形式、各コードの正確な文字が表示されます。</li>
+</ol>
+<div>
+<p>レストランのメニュー、店のEAN-13ラベル、講演のスライド、アプリが読み取るAztecやPDF417のパスに使えます。20種類の形式に対応しています。</p>
+<ul>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/integrations/github-actions">手順ガイド</a></li>
+</ul>
+<p>トークンもシークレットもアカウントも不要です。画像はランナーに残ります。無料のオープンソースです。</p>
+<p><a class="guide-action" href="https://github.com/marketplace/actions/qr-code-barcode-scanner" hreflang="en">無料でインストール</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">ほかの動画</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="暗い色のノートに置かれた4冊の本の写真。QRコードとバーコードの色が飛び立ち、文字の行に変わっていく。">
+<h3><a href="/ja/videos/scan-qr-code-from-image-obsidian/">Obsidianで画像のQRコードを読み取る方法</a></h3>
+<p class="film-time">0:36</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-python-small.webp" width="720" height="405" loading="lazy" alt="コンクリートの壁で光る3つのオレンジ色の矢印と、QRコードの入ったコンサートのポスター。">
+<h3><a href="/ja/videos/python-read-qr-codes-barcodes-folder/">PythonでQRコードを一括読み取り（フォルダー）</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-web-small.webp" width="720" height="405" loading="lazy" alt="フクロウのオレンジ色の目と、植物のラベルのQRコードを映すWebページの丸いカメラ画面。">
+<h3><a href="/ja/videos/javascript-barcode-scanner-qr-code-reader/">JavaScriptでバーコード・QRコードを読み取り</a></h3>
+<p class="film-time">0:36</p>
+</li>
+</ul>
+<p class="films-all"><a href="/ja/videos/">すべての動画</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">コードの読み取りと作成</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A">QRコード読み取り（オンライン）</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A">バーコード読み取り（オンライン）</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/app">QRコードリーダーのアプリ</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/app">バーコードリーダーのアプリ</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/QR%E3%82%B3%E3%83%BC%E3%83%89%E4%BD%9C%E6%88%90">QRコード作成</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E4%BD%9C%E6%88%90">バーコード作成</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">ガイド</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/integrations">サイトやツールに組み込むQRコード読み取り</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/integrations">サイトやツールに組み込むバーコード読み取り</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">動画に登場するレストラン、靴下、講演、パス、夜の遊園地は、デモ用に作ったサンプルです。結果はバージョン1.4.0の実際の実行結果で、一部の行を省いて短くし、当方で描いた紙の上に表示しています。このアクションは、GitHub, Inc.とは提携しておらず、承認も受けていません。</p>
+</main>
+<footer>
+<p>QRコード読み取り・バーコードリーダーはオープンソースです。ソースコードは<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.ja.md">GitHubのリポジトリ</a>で公開しています。このサイトは、その中の<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>から生成しています。</p>
+<p>法的な文書は英語のみです：<a href="/terms/" hreflang="en">ライセンス</a> · <a href="/privacy/" hreflang="en">プライバシー</a></p>
+<p>QR Code AI：<a href="https://qrcode-ai.com/ja-JP">qrcode-ai.com</a>。このページのプレーヤーはYouTubeのもので、独自のスクリプトを実行します。</p>
+</footer>
+</body>
+</html>

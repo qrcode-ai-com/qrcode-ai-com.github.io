@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>QR Code AI สแกนติดไหม วิธีเช็กด้วย ComfyUI · QR Code AI</title>
+<meta name="description" content="คุณทำ QR Code สวยๆ ไว้สิบสองอัน อันไหนยังสแกนติดบ้าง QR Code &amp; Barcode Scanner คือ custom node ฟรีสำหรับ ComfyUI มีให้ติดตั้งบน Comfy Registry มีคำบรรยายภาษาไทย">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/th/videos/check-ai-qr-code-art-comfyui/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/check-ai-qr-code-art-comfyui/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/ai-qr-kode-toets-comfyui/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/cek-qr-code-ai-comfyui/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/semak-kod-qr-ai-comfyui/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/comprovar-codi-qr-amb-ia-comfyui/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/qr-kod-z-ai-test-comfyui/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/ai-qr-kode-test-comfyui/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/ki-qr-code-scannbar-pruefen-comfyui/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/comprobar-codigo-qr-con-ia-comfyui/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/tester-qr-code-artistique-ia-comfyui/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/ai-qr-kodi-profun-comfyui/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/verificare-qr-code-ai-comfyui/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/ai-qr-kodo-patikra-comfyui/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/ai-qr-kod-ellenorzese-comfyui/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/ai-qr-code-scanbaar-testen-comfyui/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/ai-qr-kode-test-comfyui/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/kod-qr-z-ai-test-comfyui/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/testar-qr-code-com-ia-comfyui/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/verificar-qr-code-com-ia-comfyui/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/verificare-cod-qr-cu-ai-comfyui/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/qr-kod-z-ai-test-comfyui/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/qr-koda-z-ai-preverjanje-comfyui/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/ai-qr-kod-provera-comfyui/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/ai-qr-koodi-testi-comfyui/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/ai-qr-kod-testa-comfyui/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/kiem-tra-ma-qr-ai-comfyui/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/yapay-zeka-qr-kod-testi-comfyui/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/elegxos-qr-code-me-ai-comfyui/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/ai-qr-kod-proverka-comfyui/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/proverit-qr-kod-iz-neyroseti-comfyui/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/pereviryty-qr-kod-vid-ai-comfyui/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/check-ai-qr-code-art-comfyui/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/check-ai-qr-code-art-comfyui/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/check-ai-qr-code-art-comfyui/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/check-ai-qr-code-art-comfyui/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/check-ai-qr-code-art-comfyui/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/check-ai-qr-code-art-comfyui/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/check-ai-qr-code-art-comfyui/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/check-ai-qr-code-art-comfyui/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/check-ai-qr-code-art-comfyui/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/check-ai-qr-code-art-comfyui/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="th_TH">
+<meta property="og:title" content="QR Code AI สแกนติดไหม วิธีเช็กด้วย ComfyUI">
+<meta property="og:description" content="คุณทำ QR Code สวยๆ ไว้สิบสองอัน อันไหนยังสแกนติดบ้าง QR Code &amp; Barcode Scanner คือ custom node ฟรีสำหรับ ComfyUI มีให้ติดตั้งบน Comfy Registry มีคำบรรยายภาษาไทย">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/th/videos/check-ai-qr-code-art-comfyui/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-comfyui.jpg">
+<meta property="og:image:alt" content="ภาพปลาหมึกยักษ์ที่ได้คำตอบ “no code found” และภาพชายหาดที่มีต้นปาล์มกับเต่า ซึ่งสแกนติดด้วยคะแนน 72">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="QR Code AI สแกนติดไหม วิธีเช็กด้วย ComfyUI">
+<meta name="twitter:description" content="คุณทำ QR Code สวยๆ ไว้สิบสองอัน อันไหนยังสแกนติดบ้าง QR Code &amp; Barcode Scanner คือ custom node ฟรีสำหรับ ComfyUI มีให้ติดตั้งบน Comfy Registry มีคำบรรยายภาษาไทย">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-comfyui.jpg">
+<meta name="twitter:image:alt" content="ภาพปลาหมึกยักษ์ที่ได้คำตอบ “no code found” และภาพชายหาดที่มีต้นปาล์มกับเต่า ซึ่งสแกนติดด้วยคะแนน 72">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/th/#website", "url": "https://qrcode-ai-com.github.io/th/", "name": "ตัวสแกนคิวอาร์โค้ดและบาร์โค้ด", "inLanguage": "th", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/th/videos/check-ai-qr-code-art-comfyui/#page", "url": "https://qrcode-ai-com.github.io/th/videos/check-ai-qr-code-art-comfyui/", "name": "QR Code AI สแกนติดไหม วิธีเช็กด้วย ComfyUI", "description": "คุณทำ QR Code สวยๆ ไว้สิบสองอัน อันไหนยังสแกนติดบ้าง QR Code & Barcode Scanner คือ custom node ฟรีสำหรับ ComfyUI มีให้ติดตั้งบน Comfy Registry มีคำบรรยายภาษาไทย", "inLanguage": "th", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/th/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/th/videos/check-ai-qr-code-art-comfyui/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/th/videos/check-ai-qr-code-art-comfyui/#film", "name": "QR Code AI สแกนติดไหม วิธีเช็กด้วย ComfyUI", "description": "คุณทำ QR Code สวยๆ ไว้สิบสองอัน อันไหนยังสแกนติดบ้าง QR Code & Barcode Scanner คือ custom node ฟรีสำหรับ ComfyUI มีให้ติดตั้งบน Comfy Registry มีคำบรรยายภาษาไทย", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-comfyui.jpg"], "uploadDate": "2026-12-27T02:27:19Z", "duration": "PT36S", "embedUrl": "https://www.youtube-nocookie.com/embed/ENBCaY-R1iA", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ตัวสแกนคิวอาร์โค้ดและบาร์โค้ด", "item": "https://qrcode-ai-com.github.io/th/"}, {"@type": "ListItem", "position": 2, "name": "รวมวิดีโอวิธีสแกน QR Code และบาร์โค้ดจากรูปภาพ", "item": "https://qrcode-ai-com.github.io/th/videos/"}, {"@type": "ListItem", "position": 3, "name": "QR Code AI สแกนติดไหม วิธีเช็กด้วย ComfyUI", "item": "https://qrcode-ai-com.github.io/th/videos/check-ai-qr-code-art-comfyui/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">ข้ามไปที่เนื้อหา</a>
+<header>
+<p class="brand"><a href="/th/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>สแกนคิวอาร์โค้ดและบาร์โค้ด</span></a></p>
+<nav class="site" aria-label="เว็บไซต์">
+<ul>
+<li><a href="/th/">หน้าแรก</a></li>
+<li><a href="/th/install-qr-code-scanner/">ติดตั้ง</a></li>
+<li><a href="/th/canva-qr-code-scanner/">คู่มือ Canva</a></li>
+<li><a href="/th/scan-qr-code-help/">ช่วยเหลือ</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/th/">เดโม</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="ภาษา">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">ภาษา: </span>ไทย</summary>
+<ul>
+<li><a href="/videos/check-ai-qr-code-art-comfyui/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/ai-qr-kode-toets-comfyui/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/cek-qr-code-ai-comfyui/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/semak-kod-qr-ai-comfyui/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/comprovar-codi-qr-amb-ia-comfyui/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/qr-kod-z-ai-test-comfyui/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/ai-qr-kode-test-comfyui/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/ki-qr-code-scannbar-pruefen-comfyui/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/comprobar-codigo-qr-con-ia-comfyui/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/tester-qr-code-artistique-ia-comfyui/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/ai-qr-kodi-profun-comfyui/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/verificare-qr-code-ai-comfyui/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/ai-qr-kodo-patikra-comfyui/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/ai-qr-kod-ellenorzese-comfyui/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/ai-qr-code-scanbaar-testen-comfyui/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/ai-qr-kode-test-comfyui/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/kod-qr-z-ai-test-comfyui/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/testar-qr-code-com-ia-comfyui/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/verificar-qr-code-com-ia-comfyui/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/verificare-cod-qr-cu-ai-comfyui/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/qr-kod-z-ai-test-comfyui/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/qr-koda-z-ai-preverjanje-comfyui/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/ai-qr-kod-provera-comfyui/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/ai-qr-koodi-testi-comfyui/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/ai-qr-kod-testa-comfyui/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/kiem-tra-ma-qr-ai-comfyui/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/yapay-zeka-qr-kod-testi-comfyui/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/elegxos-qr-code-me-ai-comfyui/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/ai-qr-kod-proverka-comfyui/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/proverit-qr-kod-iz-neyroseti-comfyui/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/pereviryty-qr-kod-vid-ai-comfyui/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/check-ai-qr-code-art-comfyui/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/check-ai-qr-code-art-comfyui/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/check-ai-qr-code-art-comfyui/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/check-ai-qr-code-art-comfyui/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/check-ai-qr-code-art-comfyui/" hreflang="th" lang="th" aria-current="true">ไทย</a></li>
+<li><a href="/ko/videos/check-ai-qr-code-art-comfyui/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/check-ai-qr-code-art-comfyui/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/check-ai-qr-code-art-comfyui/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/check-ai-qr-code-art-comfyui/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>QR Code AI สวยๆ สแกนติดไหม เช็กได้ใน ComfyUI (custom node ฟรี)</h1>
+<p class="lead">คุณทำ QR Code สวยๆ ไว้สิบสองอัน อันไหนยังสแกนติดบ้าง QR Code &amp; Barcode Scanner คือ custom node ฟรีสำหรับ ComfyUI มีให้ติดตั้งบน Comfy Registry</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/ENBCaY-R1iA?hl=th&amp;cc_lang_pref=th&amp;cc_load_policy=1" title="QR Code AI สแกนติดไหม วิธีเช็กด้วย ComfyUI" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">เครื่องเล่นนี้เป็นของ YouTube เบราว์เซอร์ของคุณจะเชื่อมต่อกับ YouTube ทันทีที่เปิดหน้านี้ คุณ<a href="https://www.youtube.com/watch?v=ENBCaY-R1iA">ดูวิดีโอบน YouTube</a>ได้เช่นกัน</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">เนื้อหาวิดีโอทีละบรรทัด</h2>
+<p>เลือกบรรทัดเพื่อเริ่มวิดีโอจากตรงนั้น วิดีโอมีเพลงแต่ไม่มีเสียงพูด ข้อความบนหน้าจอเป็นภาษาอังกฤษ พร้อมคำบรรยายภาษาไทย</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/ENBCaY-R1iA?hl=th&amp;cc_lang_pref=th&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>หิมะ ดวงดาว นก ทราย กลีบดอกไม้: QR Code เดียวกันจากวัสดุสิบสองอย่าง</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/ENBCaY-R1iA?hl=th&amp;cc_lang_pref=th&amp;cc_load_policy=1&amp;start=5&amp;autoplay=1" target="film"><span class="film-time">0:05</span> <span>สวยมาก</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/ENBCaY-R1iA?hl=th&amp;cc_lang_pref=th&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>แต่สแกนติดไหม</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/ENBCaY-R1iA?hl=th&amp;cc_lang_pref=th&amp;cc_load_policy=1&amp;start=8&amp;autoplay=1" target="film"><span class="film-time">0:08</span> <span>ต่อรูปเข้ากับ “Scan QR Codes and Barcodes” แล้วคลิก Run</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/ENBCaY-R1iA?hl=th&amp;cc_lang_pref=th&amp;cc_load_policy=1&amp;start=11&amp;autoplay=1" target="film"><span class="film-time">0:11</span> <span>โหนดแสดงข้อความในโค้ดแบบตรงตัว</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/ENBCaY-R1iA?hl=th&amp;cc_lang_pref=th&amp;cc_load_policy=1&amp;start=14&amp;autoplay=1" target="film"><span class="film-time">0:14</span> <span>สิบสองรูป ได้คำตอบทุกรูป</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/ENBCaY-R1iA?hl=th&amp;cc_lang_pref=th&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>เก็บรูปที่สแกนติด</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/ENBCaY-R1iA?hl=th&amp;cc_lang_pref=th&amp;cc_load_policy=1&amp;start=19&amp;autoplay=1" target="film"><span class="film-time">0:19</span> <span>ข้อความตรงตัว ส่งต่อให้โหนดถัดไป</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/ENBCaY-R1iA?hl=th&amp;cc_lang_pref=th&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>หกบททดสอบ: ความละเอียด ความเบลอ คอนทราสต์ มุมมอง การหมุน แสง</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/ENBCaY-R1iA?hl=th&amp;cc_lang_pref=th&amp;cc_load_policy=1&amp;start=23&amp;autoplay=1" target="film"><span class="film-time">0:23</span> <span>รูปนี้ได้ 72 จาก 100 คะแนน</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/ENBCaY-R1iA?hl=th&amp;cc_lang_pref=th&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>ลิงก์ถูกไหม โหนดตอบ True หรือ False</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/ENBCaY-R1iA?hl=th&amp;cc_lang_pref=th&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>บาร์โค้ดก็ได้: Code 128 และ EAN-13</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/ENBCaY-R1iA?hl=th&amp;cc_lang_pref=th&amp;cc_load_policy=1&amp;start=29&amp;autoplay=1" target="film"><span class="film-time">0:29</span> <span>ทำงานใน ComfyUI ของคุณ แบบออฟไลน์</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/ENBCaY-R1iA?hl=th&amp;cc_lang_pref=th&amp;cc_load_policy=1&amp;start=31&amp;autoplay=1" target="film"><span class="film-time">0:31</span> <span>QR Code &amp; Barcode Scanner custom node สำหรับ ComfyUI บน Comfy Registry</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">ทำทีละขั้นตอน</h2>
+<ol class="guide-steps">
+<li>ใน ComfyUI Manager ค้นหา “<a href="https://registry.comfy.org/nodes/qrcode-barcode-scanner-nodes" hreflang="en">QR Code &amp; Barcode Scanner</a>” แล้วติดตั้ง</li>
+<li>ต่อ “Load Image” เข้ากับโหนด “Scan QR Codes and Barcodes” แล้วคลิก Run</li>
+<li>อ่านข้อความในโค้ดแบบตรงตัวได้บนโหนด และดูคะแนนของแต่ละรูปได้ในเอาต์พุต report_json</li>
+</ol>
+<div>
+<p>ต่อหลายรูปพร้อมกันได้ แต่ละรูปจะได้คำตอบของตัวเอง คุณจึงเก็บไว้เฉพาะรูปที่สแกนติด ใส่ลิงก์ที่ควรอยู่ในโค้ดให้โหนด แล้วโหนดจะตอบว่า True หรือ False อ่านได้ 20 รูปแบบ เช่น QR Code ที่ใส่สีของคุณเอง โค้ดที่วาดกลมกลืนไปกับภาพ EAN-13, Code 128, Data Matrix และอื่นๆ คะแนนเป็นแค่ตัวช่วย ไม่ใช่คำสัญญา โค้ดที่พิมพ์ออกมาแล้วควรลองสแกนด้วยโทรศัพท์ด้วย</p>
+<p>การสแกนทำงานใน ComfyUI บนเครื่องของคุณ ไม่มีอินเทอร์เน็ตก็ใช้ได้ ไม่ต้องมีบัญชี ไม่ต้องดาวน์โหลดโมเดล ใช้ฟรีและเป็นโอเพนซอร์ส</p>
+<p><a class="guide-action" href="https://registry.comfy.org/nodes/qrcode-barcode-scanner-nodes" hreflang="en">ติดตั้งฟรี</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">วิดีโออื่น ๆ</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="รูปหนังสือสี่เล่มในโน้ตสีเข้ม สีของ QR Code และบาร์โค้ดลอยออกมาแล้วกลายเป็นบรรทัดข้อความ">
+<h3><a href="/th/videos/scan-qr-code-from-image-obsidian/">วิธีสแกน QR Code จากรูปภาพใน Obsidian แบบออฟไลน์</a></h3>
+<p class="film-time">0:36</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-action-small.webp" width="720" height="405" loading="lazy" alt="แผ่นพิมพ์เมนูสีน้ำเงินแบบเดียวกันที่มีเลมอนและ QR Code มีเครื่องหมายถูกสีเขียวทุกใบ และกากบาทสีแดงใหญ่บนใบหนึ่ง">
+<h3><a href="/th/videos/check-qr-codes-barcodes-github-actions/">ตรวจสอบ QR Code และบาร์โค้ดด้วย GitHub Actions</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-python-small.webp" width="720" height="405" loading="lazy" alt="ลูกศรสีส้มเรืองแสงสามดวงบนผนังคอนกรีต และโปสเตอร์คอนเสิร์ตที่มี QR Code">
+<h3><a href="/th/videos/python-read-qr-codes-barcodes-folder/">Python อ่าน QR Code และบาร์โค้ดจากทั้งโฟลเดอร์</a></h3>
+<p class="film-time">0:37</p>
+</li>
+</ul>
+<p class="films-all"><a href="/th/videos/">วิดีโอทั้งหมด</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">สแกนและสร้างโค้ด</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/th-TH/%E0%B8%AA%E0%B9%81%E0%B8%81%E0%B8%99%E0%B8%84%E0%B8%B4%E0%B8%A7%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%82%E0%B8%84%E0%B9%89%E0%B8%94">สแกน QR Code ออนไลน์</a></li>
+<li><a href="https://qrcode-ai.com/th-TH/%E0%B8%AA%E0%B9%81%E0%B8%81%E0%B8%99%E0%B8%9A%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%82%E0%B8%84%E0%B9%89%E0%B8%94">สแกนบาร์โค้ดออนไลน์</a></li>
+<li><a href="https://qrcode-ai.com/th-TH/%E0%B8%AA%E0%B9%81%E0%B8%81%E0%B8%99%E0%B8%84%E0%B8%B4%E0%B8%A7%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%82%E0%B8%84%E0%B9%89%E0%B8%94/app">แอปสแกนคิวอาร์โค้ด</a></li>
+<li><a href="https://qrcode-ai.com/th-TH/%E0%B8%AA%E0%B9%81%E0%B8%81%E0%B8%99%E0%B8%9A%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%82%E0%B8%84%E0%B9%89%E0%B8%94/app">แอปสแกนบาร์โค้ด</a></li>
+<li><a href="https://qrcode-ai.com/th-TH/%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87-QR-Code">สร้าง QR Code</a></li>
+<li><a href="https://qrcode-ai.com/th-TH/%E0%B8%AA%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%87%E0%B8%9A%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%82%E0%B8%84%E0%B9%89%E0%B8%94">สร้างบาร์โค้ด</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">คู่มือ</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/th-TH/%E0%B8%AA%E0%B9%81%E0%B8%81%E0%B8%99%E0%B8%84%E0%B8%B4%E0%B8%A7%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%82%E0%B8%84%E0%B9%89%E0%B8%94/integrations">ตัวสแกน QR Code สำหรับเว็บไซต์และเครื่องมือของคุณ</a></li>
+<li><a href="https://qrcode-ai.com/th-TH/%E0%B8%AA%E0%B9%81%E0%B8%81%E0%B8%99%E0%B8%9A%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%82%E0%B8%84%E0%B9%89%E0%B8%94/integrations">ตัวสแกนบาร์โค้ดสำหรับเว็บไซต์และเครื่องมือของคุณ</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">รูปภาพ บัตรเทศกาล โปสเตอร์ร้าน และบรรจุภัณฑ์ในวิดีโอนี้เป็นตัวอย่างที่ทำขึ้นเพื่อการสาธิต จากสิบสองรูปบนแคนวาส มีห้ารูปที่เราตั้งใจทำให้แย่ลงเอง เพื่อให้เห็นคำตอบแต่ละแบบ โหนดนี้ไม่มีความเกี่ยวข้องกับ Comfy Org และไม่ได้รับการรับรองจาก Comfy Org</p>
+</main>
+<footer>
+<p>ตัวสแกนคิวอาร์โค้ดและบาร์โค้ดเป็นซอฟต์แวร์โอเพนซอร์ส ซอร์สโค้ดอยู่ใน<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.th.md">คลังโค้ดบน GitHub</a> และเว็บไซต์นี้สร้างจากโฟลเดอร์ <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a></p>
+<p>เอกสารทางกฎหมายมีเฉพาะภาษาอังกฤษ: <a href="/terms/" hreflang="en">สัญญาอนุญาต</a> · <a href="/privacy/" hreflang="en">ความเป็นส่วนตัว</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/th-TH">qrcode-ai.com</a> เครื่องเล่นในหน้านี้เป็นของ YouTube และรันสคริปต์ของตัวเอง</p>
+</footer>
+</body>
+</html>

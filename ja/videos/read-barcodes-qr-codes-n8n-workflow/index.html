@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>n8nでバーコードとQRコードを読み取る方法 · QR Code AI</title>
+<meta name="description" content="n8nのワークフローで、写真に写ったバーコードとQRコードを読み取り、データを次のステップに渡します。読み取りは自分のサーバーの中で行われます。日本語字幕付き。">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/ja/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/strepieskodes-en-qr-kodes-lees-n8n/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/cara-baca-barcode-qr-code-n8n/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/cara-baca-kod-bar-dan-kod-qr-n8n/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/llegir-codis-de-barres-i-qr-n8n/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/cteni-carovych-kodu-a-qr-kodu-n8n/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/laes-stregkoder-og-qr-koder-n8n/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/barcodes-und-qr-codes-auslesen-n8n/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/leer-codigos-de-barras-y-qr-n8n/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/lire-codes-barres-qr-codes-n8n/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/lesa-strikamerki-og-qr-koda-n8n/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/leggere-codici-a-barre-qr-code-n8n/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/bruksniniu-ir-qr-kodu-nuskaitymas-n8n/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/vonalkod-es-qr-kod-beolvasasa-n8n/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/barcodes-en-qr-codes-lezen-n8n/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/les-strekkoder-og-qr-koder-n8n/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/odczyt-kodow-kreskowych-i-qr-n8n/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/ler-codigo-de-barras-e-qr-code-n8n/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/ler-codigos-de-barras-e-qr-codes-n8n/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/citire-coduri-de-bare-si-qr-n8n/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/citanie-ciarovych-kodov-a-qr-kodov-n8n/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/branje-crtnih-kod-in-qr-kod-n8n/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/citanje-bar-kodova-i-qr-kodova-n8n/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/viivakoodit-ja-qr-koodit-n8n/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/las-streckkoder-och-qr-koder-n8n/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/doc-ma-vach-va-ma-qr-trong-n8n/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/barkod-ve-qr-kod-okuma-n8n/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/anagnosi-barcode-kai-qr-code-n8n/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/chetene-na-barkod-i-qr-kod-n8n/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/schitat-shtrikh-kod-i-qr-kod-n8n/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/zchytaty-shtrykh-kod-i-qr-kod-n8n/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/read-barcodes-qr-codes-n8n-workflow/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="n8nでバーコードとQRコードを読み取る方法">
+<meta property="og:description" content="n8nのワークフローで、写真に写ったバーコードとQRコードを読み取り、データを次のステップに渡します。読み取りは自分のサーバーの中で行われます。日本語字幕付き。">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/ja/videos/read-barcodes-qr-codes-n8n-workflow/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-n8n.jpg">
+<meta property="og:image:alt" content="n8nのワークフローにある薬の箱と、商品番号、ロット、使用期限が入った表。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="n8nでバーコードとQRコードを読み取る方法">
+<meta name="twitter:description" content="n8nのワークフローで、写真に写ったバーコードとQRコードを読み取り、データを次のステップに渡します。読み取りは自分のサーバーの中で行われます。日本語字幕付き。">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-n8n.jpg">
+<meta name="twitter:image:alt" content="n8nのワークフローにある薬の箱と、商品番号、ロット、使用期限が入った表。">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/ja/#website", "url": "https://qrcode-ai-com.github.io/ja/", "name": "QRコード読み取り・バーコードリーダー", "inLanguage": "ja", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/ja/videos/read-barcodes-qr-codes-n8n-workflow/#page", "url": "https://qrcode-ai-com.github.io/ja/videos/read-barcodes-qr-codes-n8n-workflow/", "name": "n8nでバーコードとQRコードを読み取る方法", "description": "n8nのワークフローで、写真に写ったバーコードとQRコードを読み取り、データを次のステップに渡します。読み取りは自分のサーバーの中で行われます。日本語字幕付き。", "inLanguage": "ja", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/ja/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/ja/videos/read-barcodes-qr-codes-n8n-workflow/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/ja/videos/read-barcodes-qr-codes-n8n-workflow/#film", "name": "n8nでバーコードとQRコードを読み取る方法", "description": "n8nのワークフローで、写真に写ったバーコードとQRコードを読み取り、データを次のステップに渡します。読み取りは自分のサーバーの中で行われます。日本語字幕付き。", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-n8n.jpg"], "uploadDate": "2026-12-27T02:51:26Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/IadBN76VTu4", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QRコード読み取り・バーコードリーダー", "item": "https://qrcode-ai-com.github.io/ja/"}, {"@type": "ListItem", "position": 2, "name": "QRコードとバーコードを画像から読む動画一覧", "item": "https://qrcode-ai-com.github.io/ja/videos/"}, {"@type": "ListItem", "position": 3, "name": "n8nでバーコードとQRコードを読み取る方法", "item": "https://qrcode-ai-com.github.io/ja/videos/read-barcodes-qr-codes-n8n-workflow/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">本文へ移動</a>
+<header>
+<p class="brand"><a href="/ja/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR・バーコードリーダー</span></a></p>
+<nav class="site" aria-label="サイト">
+<ul>
+<li><a href="/ja/">ホーム</a></li>
+<li><a href="/ja/%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB/">インストール</a></li>
+<li><a href="/ja/canva-%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/">Canvaガイド</a></li>
+<li><a href="/ja/%E4%BD%BF%E3%81%84%E6%96%B9/">ヘルプ</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/ja/">デモ</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="言語">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">言語: </span>日本語</summary>
+<ul>
+<li><a href="/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/strepieskodes-en-qr-kodes-lees-n8n/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/cara-baca-barcode-qr-code-n8n/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/cara-baca-kod-bar-dan-kod-qr-n8n/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/llegir-codis-de-barres-i-qr-n8n/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/cteni-carovych-kodu-a-qr-kodu-n8n/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/laes-stregkoder-og-qr-koder-n8n/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/barcodes-und-qr-codes-auslesen-n8n/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/leer-codigos-de-barras-y-qr-n8n/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/lire-codes-barres-qr-codes-n8n/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/lesa-strikamerki-og-qr-koda-n8n/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/leggere-codici-a-barre-qr-code-n8n/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/bruksniniu-ir-qr-kodu-nuskaitymas-n8n/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/vonalkod-es-qr-kod-beolvasasa-n8n/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/barcodes-en-qr-codes-lezen-n8n/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/les-strekkoder-og-qr-koder-n8n/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/odczyt-kodow-kreskowych-i-qr-n8n/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/ler-codigo-de-barras-e-qr-code-n8n/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/ler-codigos-de-barras-e-qr-codes-n8n/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/citire-coduri-de-bare-si-qr-n8n/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/citanie-ciarovych-kodov-a-qr-kodov-n8n/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/branje-crtnih-kod-in-qr-kod-n8n/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/citanje-bar-kodova-i-qr-kodova-n8n/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/viivakoodit-ja-qr-koodit-n8n/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/las-streckkoder-och-qr-koder-n8n/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/doc-ma-vach-va-ma-qr-trong-n8n/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/barkod-ve-qr-kod-okuma-n8n/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/anagnosi-barcode-kai-qr-code-n8n/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/chetene-na-barkod-i-qr-kod-n8n/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/schitat-shtrikh-kod-i-qr-kod-n8n/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/zchytaty-shtrykh-kod-i-qr-kod-n8n/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="ja" lang="ja" aria-current="true">日本語</a></li>
+<li><a href="/zh-cn/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>n8nワークフローでバーコードとQRコードを読み取る方法（無料コミュニティノード）</h1>
+<p class="lead">n8nのワークフローで、写真に写ったバーコードとQRコードを読み取り、データを次のステップに渡します。QR Code &amp; Barcode Scannerは、n8n用の無料コミュニティノードです。npmでの名前は @qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner です。</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1" title="n8nでバーコードとQRコードを読み取る方法" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">プレーヤーはYouTubeのものです。このページを開くと、ブラウザがYouTubeに接続します。<a href="https://www.youtube.com/watch?v=IadBN76VTu4">YouTubeで動画を見る</a>こともできます。</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">動画の内容を1行ずつ</h2>
+<p>行を選ぶと、動画がそこから始まります。音楽だけで、音声の説明はありません。画面の文字は英語で、日本語字幕が付きます。</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>ひとつのことが、次へとつながる。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>n8nに写真を入れると、コードがデータになります。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=10&amp;autoplay=1" target="film"><span class="film-time">0:10</span> <span>ワークフローが動きます。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=12&amp;autoplay=1" target="film"><span class="film-time">0:12</span> <span>箱のバーコードが文字になります。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=15&amp;autoplay=1" target="film"><span class="film-time">0:15</span> <span>文字は、商品、ロット、シリアル番号に。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>メッセージも完成。「ロット4827入荷。シリアル0042。」</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=19&amp;autoplay=1" target="film"><span class="film-time">0:19</span> <span>薬：商品、ロット、使用期限（Data Matrix）</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>列車の切符（PDF417）</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=23&amp;autoplay=1" target="film"><span class="film-time">0:23</span> <span>写真1枚に、ラベル16枚（EAN-13）</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>来訪者の入館証（QRコード）</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>イラストに溶け込んだコード</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=30&amp;autoplay=1" target="film"><span class="film-time">0:30</span> <span>自分のサーバーで。APIキーもアップロードもなし。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=ja&amp;cc_lang_pref=ja&amp;cc_load_policy=1&amp;start=32&amp;autoplay=1" target="film"><span class="film-time">0:32</span> <span>QR Code &amp; Barcode Scanner。n8n用のコミュニティノードです。</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">手順</h2>
+<ol class="guide-steps">
+<li>自分のn8nで Settings › Community nodes を開き、Install を選んで <a href="https://www.npmjs.com/package/@qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner" hreflang="en">@qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner</a> を入力します。</li>
+<li>画像を出力するステップの後に、このノードを追加します。</li>
+<li>各コードの文字と形式を、次のノードで使います。たとえば表やメッセージです。</li>
+</ol>
+<div>
+<p>20種類の形式に対応しています。この動画で読み取るのは、箱のGS1バーコード、薬のData Matrix、列車の切符のPDF417、1枚の写真に写った16枚のEAN-13ラベル、QRコードの連絡先、イラストに溶け込んだコードです。</p>
+<p>読み取りは自分のサーバーの中で行われます。APIキーは不要で、アップロードもありません。無料のオープンソース（MIT）です。Node.js 22以降で動くセルフホストのn8nが必要です。n8n Cloudにはインストールできません。</p>
+<p><a class="guide-action" href="https://www.npmjs.com/package/@qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner" hreflang="en">無料でインストール</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">ほかの動画</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="暗い色のノートに置かれた4冊の本の写真。QRコードとバーコードの色が飛び立ち、文字の行に変わっていく。">
+<h3><a href="/ja/videos/scan-qr-code-from-image-obsidian/">Obsidianで画像のQRコードを読み取る方法</a></h3>
+<p class="film-time">0:36</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-action-small.webp" width="720" height="405" loading="lazy" alt="レモンとQRコードが入った同じ青いメニューが並ぶ印刷シート。それぞれに緑のチェック、1枚だけに大きな赤いバツ印。">
+<h3><a href="/ja/videos/check-qr-codes-barcodes-github-actions/">GitHub ActionsでQRコードをチェックする方法</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-python-small.webp" width="720" height="405" loading="lazy" alt="コンクリートの壁で光る3つのオレンジ色の矢印と、QRコードの入ったコンサートのポスター。">
+<h3><a href="/ja/videos/python-read-qr-codes-barcodes-folder/">PythonでQRコードを一括読み取り（フォルダー）</a></h3>
+<p class="film-time">0:37</p>
+</li>
+</ul>
+<p class="films-all"><a href="/ja/videos/">すべての動画</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">コードの読み取りと作成</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A">QRコード読み取り（オンライン）</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A">バーコード読み取り（オンライン）</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/app">QRコードリーダーのアプリ</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/app">バーコードリーダーのアプリ</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/QR%E3%82%B3%E3%83%BC%E3%83%89%E4%BD%9C%E6%88%90">QRコード作成</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E4%BD%9C%E6%88%90">バーコード作成</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">ガイド</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/ja-JP/qr%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/integrations">サイトやツールに組み込むQRコード読み取り</a></li>
+<li><a href="https://qrcode-ai.com/ja-JP/%E3%83%90%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%89%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A/integrations">サイトやツールに組み込むバーコード読み取り</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">動画に登場するノード、パネル、表は、実際の製品の画面です。流れる文字と浮き上がる線はアニメーションです。箱、薬、切符、ラベル、入館証は、デモ用に作ったサンプルです。このノードは、n8n GmbHとは提携しておらず、承認も受けていません。</p>
+</main>
+<footer>
+<p>QRコード読み取り・バーコードリーダーはオープンソースです。ソースコードは<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.ja.md">GitHubのリポジトリ</a>で公開しています。このサイトは、その中の<a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>から生成しています。</p>
+<p>法的な文書は英語のみです：<a href="/terms/" hreflang="en">ライセンス</a> · <a href="/privacy/" hreflang="en">プライバシー</a></p>
+<p>QR Code AI：<a href="https://qrcode-ai.com/ja-JP">qrcode-ai.com</a>。このページのプレーヤーはYouTubeのもので、独自のスクリプトを実行します。</p>
+</footer>
+</body>
+</html>

@@ -40,10 +40,18 @@ A film is one block of `films` in `site.json` (its address on YouTube, its lengt
 line and the words that link to a store) and one file, `films/<name>.json`, with its texts in each
 language. The stage program writes the pages from them: one for each film and language, one that lists
 the films of a language, and the sections of the home and install pages. `film-words.json` holds the
-sentences that every film page shares. To add a film, add its block, its file, its picture
-`assets/film-<name>.jpg` and the entry of its small picture in `pictures`, then run
-`scripts/build-publisher-pictures.py`. A language without a text of the film goes to the
+sentences that every film page shares. A language without a text of the film goes to the
 `not_translated` of its block.
+
+One command of the engine repository adds a film, from a folder that holds its texts and its thumbnail:
+
+```sh
+python3 scripts/add-film.py wordpress FOLDER
+```
+
+It writes the block, the texts and the pictures of the film, and the README that leads to it. It writes
+nothing while a text is missing or does not fit, and names each one. The same command writes a film
+again after a change. `python3 scripts/add-film.py --help` says what the folder holds. It needs Pillow.
 
 The privacy notes and the licences are in English only: they are legal texts, and each translated page
 says so beside their links. `site.json` holds the languages of the site and groups each page with its
@@ -128,10 +136,10 @@ The [LICENSE](LICENSE) file is the engine's MIT License.
 
 ## Source license
 
-Project-authored scanner code and documentation in this checkout are available under the [MIT License](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/LICENSE). You may use, modify and redistribute this source in open-source or proprietary applications, including commercial products, while preserving the copyright and permission notice. Thibaut Mélen & Nicolas Cella develop QR Code AI at SuperNovae Studio.
+The code and documentation written for this project are available under the [MIT License](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/LICENSE). You may use, modify and redistribute them in open-source or proprietary applications, including commercial products, while preserving the copyright and permission notice. Thibaut Mélen & Nicolas Cella develop QR Code AI at SuperNovae Studio.
 
 Retained third-party code, dependencies, artwork and test data keep their own licenses and notices. The [licensing guide](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/LICENSING.md) explains these component boundaries; the project license does not assign a license to an unrelated platform or service.
 
-Published archives retain the license shipped with their version. A pinned engine, adapter or bundle may therefore have different terms from this working source. Read its packaged license and the [license history](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/guides/license-history.mdx) before reuse. The source change does not replace an archive or publish a new version.
+Published archives retain the license shipped with their version, and the engine a package installs or contains can have other terms than the package itself. Read the license files of the version you install; the [license history](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/guides/license-history.mdx) covers the older ones.
 
 <!-- /qrscan-source-license:v1 -->

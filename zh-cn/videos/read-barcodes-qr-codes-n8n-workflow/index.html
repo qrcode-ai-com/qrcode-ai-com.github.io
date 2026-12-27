@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>如何在 n8n 工作流中识别条形码和二维码 · QR Code AI</title>
+<meta name="description" content="在 n8n 工作流中读取照片里的条形码和二维码（QR Code），并把数据传给下一步。扫描在你自己的服务器上进行：不需要 API 密钥，也不上传。配中文字幕。">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/zh-cn/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/strepieskodes-en-qr-kodes-lees-n8n/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/cara-baca-barcode-qr-code-n8n/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/cara-baca-kod-bar-dan-kod-qr-n8n/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/llegir-codis-de-barres-i-qr-n8n/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/cteni-carovych-kodu-a-qr-kodu-n8n/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/laes-stregkoder-og-qr-koder-n8n/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/barcodes-und-qr-codes-auslesen-n8n/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/leer-codigos-de-barras-y-qr-n8n/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/lire-codes-barres-qr-codes-n8n/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/lesa-strikamerki-og-qr-koda-n8n/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/leggere-codici-a-barre-qr-code-n8n/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/bruksniniu-ir-qr-kodu-nuskaitymas-n8n/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/vonalkod-es-qr-kod-beolvasasa-n8n/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/barcodes-en-qr-codes-lezen-n8n/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/les-strekkoder-og-qr-koder-n8n/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/odczyt-kodow-kreskowych-i-qr-n8n/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/ler-codigo-de-barras-e-qr-code-n8n/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/ler-codigos-de-barras-e-qr-codes-n8n/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/citire-coduri-de-bare-si-qr-n8n/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/citanie-ciarovych-kodov-a-qr-kodov-n8n/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/branje-crtnih-kod-in-qr-kod-n8n/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/citanje-bar-kodova-i-qr-kodova-n8n/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/viivakoodit-ja-qr-koodit-n8n/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/las-streckkoder-och-qr-koder-n8n/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/doc-ma-vach-va-ma-qr-trong-n8n/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/barkod-ve-qr-kod-okuma-n8n/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/anagnosi-barcode-kai-qr-code-n8n/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/chetene-na-barkod-i-qr-kod-n8n/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/schitat-shtrikh-kod-i-qr-kod-n8n/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/zchytaty-shtrykh-kod-i-qr-kod-n8n/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/read-barcodes-qr-codes-n8n-workflow/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/read-barcodes-qr-codes-n8n-workflow/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="如何在 n8n 工作流中识别条形码和二维码">
+<meta property="og:description" content="在 n8n 工作流中读取照片里的条形码和二维码（QR Code），并把数据传给下一步。扫描在你自己的服务器上进行：不需要 API 密钥，也不上传。配中文字幕。">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/zh-cn/videos/read-barcodes-qr-codes-n8n-workflow/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-n8n.jpg">
+<meta property="og:image:alt" content="n8n 工作流中的一盒药，以及列出产品编号、批号和有效期的表格。">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="如何在 n8n 工作流中识别条形码和二维码">
+<meta name="twitter:description" content="在 n8n 工作流中读取照片里的条形码和二维码（QR Code），并把数据传给下一步。扫描在你自己的服务器上进行：不需要 API 密钥，也不上传。配中文字幕。">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-n8n.jpg">
+<meta name="twitter:image:alt" content="n8n 工作流中的一盒药，以及列出产品编号、批号和有效期的表格。">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/zh-cn/#website", "url": "https://qrcode-ai-com.github.io/zh-cn/", "name": "二维码与条形码扫描器", "inLanguage": "zh-CN", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/zh-cn/videos/read-barcodes-qr-codes-n8n-workflow/#page", "url": "https://qrcode-ai-com.github.io/zh-cn/videos/read-barcodes-qr-codes-n8n-workflow/", "name": "如何在 n8n 工作流中识别条形码和二维码", "description": "在 n8n 工作流中读取照片里的条形码和二维码（QR Code），并把数据传给下一步。扫描在你自己的服务器上进行：不需要 API 密钥，也不上传。配中文字幕。", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/zh-cn/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/zh-cn/videos/read-barcodes-qr-codes-n8n-workflow/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/zh-cn/videos/read-barcodes-qr-codes-n8n-workflow/#film", "name": "如何在 n8n 工作流中识别条形码和二维码", "description": "在 n8n 工作流中读取照片里的条形码和二维码（QR Code），并把数据传给下一步。扫描在你自己的服务器上进行：不需要 API 密钥，也不上传。配中文字幕。", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-n8n.jpg"], "uploadDate": "2026-12-27T02:51:26Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/IadBN76VTu4", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "二维码与条形码扫描器", "item": "https://qrcode-ai-com.github.io/zh-cn/"}, {"@type": "ListItem", "position": 2, "name": "二维码和条形码扫描器：从图片识别的视频", "item": "https://qrcode-ai-com.github.io/zh-cn/videos/"}, {"@type": "ListItem", "position": 3, "name": "如何在 n8n 工作流中识别条形码和二维码", "item": "https://qrcode-ai-com.github.io/zh-cn/videos/read-barcodes-qr-codes-n8n-workflow/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">跳到正文</a>
+<header>
+<p class="brand"><a href="/zh-cn/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>二维码条形码扫描</span></a></p>
+<nav class="site" aria-label="网站">
+<ul>
+<li><a href="/zh-cn/">首页</a></li>
+<li><a href="/zh-cn/install-qr-code-scanner/">安装</a></li>
+<li><a href="/zh-cn/canva-qr-code-scanner/">Canva 教程</a></li>
+<li><a href="/zh-cn/scan-qr-code-help/">帮助</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/zh-cn/">试用</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="语言">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">语言: </span>简体中文</summary>
+<ul>
+<li><a href="/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/strepieskodes-en-qr-kodes-lees-n8n/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/cara-baca-barcode-qr-code-n8n/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/cara-baca-kod-bar-dan-kod-qr-n8n/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/llegir-codis-de-barres-i-qr-n8n/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/cteni-carovych-kodu-a-qr-kodu-n8n/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/laes-stregkoder-og-qr-koder-n8n/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/barcodes-und-qr-codes-auslesen-n8n/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/leer-codigos-de-barras-y-qr-n8n/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/lire-codes-barres-qr-codes-n8n/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/lesa-strikamerki-og-qr-koda-n8n/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/leggere-codici-a-barre-qr-code-n8n/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/bruksniniu-ir-qr-kodu-nuskaitymas-n8n/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/vonalkod-es-qr-kod-beolvasasa-n8n/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/barcodes-en-qr-codes-lezen-n8n/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/les-strekkoder-og-qr-koder-n8n/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/odczyt-kodow-kreskowych-i-qr-n8n/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/ler-codigo-de-barras-e-qr-code-n8n/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/ler-codigos-de-barras-e-qr-codes-n8n/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/citire-coduri-de-bare-si-qr-n8n/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/citanie-ciarovych-kodov-a-qr-kodov-n8n/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/branje-crtnih-kod-in-qr-kod-n8n/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/citanje-bar-kodova-i-qr-kodova-n8n/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/viivakoodit-ja-qr-koodit-n8n/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/las-streckkoder-och-qr-koder-n8n/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/doc-ma-vach-va-ma-qr-trong-n8n/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/barkod-ve-qr-kod-okuma-n8n/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/anagnosi-barcode-kai-qr-code-n8n/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/chetene-na-barkod-i-qr-kod-n8n/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/schitat-shtrikh-kod-i-qr-kod-n8n/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/zchytaty-shtrykh-kod-i-qr-kod-n8n/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="zh-CN" lang="zh-CN" aria-current="true">简体中文</a></li>
+<li><a href="/zh-tw/videos/read-barcodes-qr-codes-n8n-workflow/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>在 n8n 工作流中识别条形码和二维码（免费社区节点）</h1>
+<p class="lead">在 n8n 工作流中读取照片里的条形码和二维码（QR Code），并把数据传给下一步。QR Code &amp; Barcode Scanner 是一个免费的 n8n 社区节点，在 npm 上的名称是 @qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner。</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1" title="如何在 n8n 工作流中识别条形码和二维码" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">播放器来自 YouTube。打开本页时，你的浏览器会连接 YouTube。你也可以<a href="https://www.youtube.com/watch?v=IadBN76VTu4">在 YouTube 上观看视频</a>。</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">视频逐行内容</h2>
+<p>选择一行，视频就从那里开始。视频有音乐，没有解说。画面文字是英文，配有中文字幕。</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>一件事，引出下一件事。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>在 n8n 中，照片进去，码变成数据出来。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=10&amp;autoplay=1" target="film"><span class="film-time">0:10</span> <span>工作流运行。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=12&amp;autoplay=1" target="film"><span class="film-time">0:12</span> <span>纸箱上的条形码变成文字。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=15&amp;autoplay=1" target="film"><span class="film-time">0:15</span> <span>文字变成产品、批次和序列号。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>消息也写好了：“批次 4827 已到货。序列号 0042。”</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=19&amp;autoplay=1" target="film"><span class="film-time">0:19</span> <span>药品：产品、批次和有效期（Data Matrix）</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=21&amp;autoplay=1" target="film"><span class="film-time">0:21</span> <span>火车票（PDF417）</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=23&amp;autoplay=1" target="film"><span class="film-time">0:23</span> <span>十六个标签，一张照片（EAN-13）</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=25&amp;autoplay=1" target="film"><span class="film-time">0:25</span> <span>访客证（QR 码）</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>融入插画的码</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=30&amp;autoplay=1" target="film"><span class="film-time">0:30</span> <span>在你自己的服务器上。无需 API 密钥，不上传。</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/IadBN76VTu4?hl=zh-CN&amp;cc_lang_pref=zh-CN&amp;cc_load_policy=1&amp;start=32&amp;autoplay=1" target="film"><span class="film-time">0:32</span> <span>QR Code &amp; Barcode Scanner，n8n 社区节点。</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">操作步骤</h2>
+<ol class="guide-steps">
+<li>在你自己的 n8n 中打开 Settings › Community nodes，选择 Install，输入 <a href="https://www.npmjs.com/package/@qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner" hreflang="en">@qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner</a>。</li>
+<li>把这个节点加在任何能输出图片的步骤之后。</li>
+<li>在下一个节点中使用每个码的文字和格式，例如写入表格或消息。</li>
+</ol>
+<div>
+<p>支持 20 种格式。视频中有：纸箱上的 GS1 条形码、药品上的 Data Matrix、火车票上的 PDF417、一张照片里的十六个 EAN-13 标签、二维码（QR Code）里的联系人，以及融入插画的码。</p>
+<p>扫描在你自己的服务器上进行：不需要 API 密钥，也不上传。免费、开源（MIT）。需要自托管的 n8n 和 Node.js 22 或更高版本，无法安装在 n8n Cloud 上。</p>
+<p><a class="guide-action" href="https://www.npmjs.com/package/@qrcode-ai-com/n8n-nodes-qrcode-barcode-scanner" hreflang="en">免费安装</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">更多视频</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-obsidian-small.webp" width="720" height="405" loading="lazy" alt="深色笔记中的一张照片，上面有四本书：二维码和条形码的颜色飞散开来，变成一行行文字。">
+<h3><a href="/zh-cn/videos/scan-qr-code-from-image-obsidian/">在 Obsidian 中识别图片里的二维码：操作方法</a></h3>
+<p class="film-time">0:36</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-action-small.webp" width="720" height="405" loading="lazy" alt="一大张印着相同蓝色菜单的纸，菜单上有柠檬和二维码：每份都有绿色对勾，其中一份打着大大的红叉。">
+<h3><a href="/zh-cn/videos/check-qr-codes-barcodes-github-actions/">用 GitHub Actions 检测图片中的二维码和条形码</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-python-small.webp" width="720" height="405" loading="lazy" alt="混凝土墙上三个发光的橙色箭头，以及一张带二维码的音乐会海报。">
+<h3><a href="/zh-cn/videos/python-read-qr-codes-barcodes-folder/">Python 二维码识别：批量读取文件夹里的条形码</a></h3>
+<p class="film-time">0:37</p>
+</li>
+</ul>
+<p class="films-all"><a href="/zh-cn/videos/">全部视频</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">扫描和制作二维码、条形码</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/zh-CN/er-wei-ma-sao-miao-qi">在线二维码扫描</a></li>
+<li><a href="https://qrcode-ai.com/zh-CN/tiao-xing-ma-sao-miao-qi">在线条形码扫描</a></li>
+<li><a href="https://qrcode-ai.com/zh-CN/er-wei-ma-sao-miao-qi/app">二维码扫描应用</a></li>
+<li><a href="https://qrcode-ai.com/zh-CN/tiao-xing-ma-sao-miao-qi/app">条形码扫描应用</a></li>
+<li><a href="https://qrcode-ai.com/zh-CN/%E4%BA%8C%E7%BB%B4%E7%A0%81%E7%94%9F%E6%88%90%E5%99%A8">二维码生成器</a></li>
+<li><a href="https://qrcode-ai.com/zh-CN/tiao-xing-ma-sheng-cheng-qi">条形码生成器</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">指南</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/zh-CN/er-wei-ma-sao-miao-qi/integrations">用于网站和工具的二维码扫描器</a></li>
+<li><a href="https://qrcode-ai.com/zh-CN/tiao-xing-ma-sao-miao-qi/integrations">用于网站和工具的条形码扫描器</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">视频中的节点、面板和表格都是真实产品的画面。移动的字母和升起的线条是动画。纸箱、药品、车票、标签和访客证都是为演示制作的样例。本节点与 n8n GmbH 没有关联，也未获得其认可。</p>
+</main>
+<footer>
+<p>二维码与条形码扫描器是开源软件。源代码在 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.zh-CN.md">GitHub 仓库</a>，本网站由 <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a> 文件夹生成。</p>
+<p>法律文本仅有英文版：<a href="/terms/" hreflang="en">许可证</a> · <a href="/privacy/" hreflang="en">隐私</a></p>
+<p>QR Code AI：<a href="https://qrcode-ai.com/zh-CN">qrcode-ai.com</a>。本页的播放器来自 YouTube，会运行它自己的脚本。</p>
+</footer>
+</body>
+</html>
