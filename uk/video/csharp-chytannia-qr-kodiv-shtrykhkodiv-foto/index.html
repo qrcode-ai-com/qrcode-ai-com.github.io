@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>C#: читання QR-кодів і штрихкодів із фото · QR Code AI</title>
+<meta name="description" content="Безплатна бібліотека для C# і .NET зчитує QR-коди та штрихкоди з фото. Сканер працює всередині вашої власної програми, на Windows, Linux і macOS.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/uk/video/csharp-chytannia-qr-kodiv-shtrykhkodiv-foto/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/csharp-lees-qr-kodes-strepieskodes/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/csharp-baca-qr-code-barcode-gambar/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/csharp-baca-kod-qr-kod-bar-imej/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/csharp-llegir-codis-qr-barres-imatge/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/csharp-qr-kody-carove-kody-z-obrazku/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/csharp-laes-qr-koder-stregkoder-billede/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/csharp-qr-codes-barcodes-aus-bild-lesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/csharp-leer-codigos-qr-y-de-barras-imagen/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/csharp-lire-qr-codes-codes-barres-image/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/csharp-lesa-qr-koda-strikamerki-mynd/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/csharp-leggere-qr-code-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/csharp-qr-bruksniniai-kodai-is-nuotraukos/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/csharp-qr-kod-vonalkod-beolvasasa-keprol/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/csharp-qr-codes-barcodes-uit-afbeelding/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/csharp-les-qr-koder-strekkoder-bilde/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/csharp-odczyt-kodow-qr-kreskowych-obraz/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/csharp-ler-qr-code-codigo-de-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/csharp-ler-qr-codes-codigos-de-barras-imagem/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/csharp-coduri-qr-coduri-de-bare-imagine/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/csharp-qr-kody-ciarove-kody-z-obrazka/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/csharp-branje-qr-kod-crtnih-kod-slika/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/csharp-citanje-qr-kodova-bar-kodova-slika/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/csharp-lue-qr-koodit-viivakoodit-kuvasta/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/csharp-las-qr-koder-streckkoder-bild/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/csharp-doc-ma-qr-ma-vach-tu-anh/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/csharp-gorselden-qr-kod-barkod-okuma/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/csharp-anagnosi-qr-code-barcode-eikona/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/csharp-chetene-qr-kod-barkod-ot-snimka/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/csharp-chtenie-qr-kodov-shtrikhkodov-foto/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/csharp-chytannia-qr-kodiv-shtrykhkodiv-foto/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/csharp-read-qr-codes-barcodes-image/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="C#: читання QR-кодів і штрихкодів із фото">
+<meta property="og:description" content="Безплатна бібліотека для C# і .NET зчитує QR-коди та штрихкоди з фото. Сканер працює всередині вашої власної програми, на Windows, Linux і macOS.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/uk/video/csharp-chytannia-qr-kodiv-shtrykhkodiv-foto/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-dotnet.jpg">
+<meta property="og:image:alt" content="Чотири зелені стрижні утворюють знак # навколо QR-коду на етикетці, над штрихкодом. Ліворуч слова See sharp.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="C#: читання QR-кодів і штрихкодів із фото">
+<meta name="twitter:description" content="Безплатна бібліотека для C# і .NET зчитує QR-коди та штрихкоди з фото. Сканер працює всередині вашої власної програми, на Windows, Linux і macOS.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-dotnet.jpg">
+<meta name="twitter:image:alt" content="Чотири зелені стрижні утворюють знак # навколо QR-коду на етикетці, над штрихкодом. Ліворуч слова See sharp.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/uk/#website", "url": "https://qrcode-ai-com.github.io/uk/", "name": "Сканер QR-кодів і штрихкодів", "inLanguage": "uk", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/uk/video/csharp-chytannia-qr-kodiv-shtrykhkodiv-foto/#page", "url": "https://qrcode-ai-com.github.io/uk/video/csharp-chytannia-qr-kodiv-shtrykhkodiv-foto/", "name": "C#: читання QR-кодів і штрихкодів із фото", "description": "Безплатна бібліотека для C# і .NET зчитує QR-коди та штрихкоди з фото. Сканер працює всередині вашої власної програми, на Windows, Linux і macOS.", "inLanguage": "uk", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/uk/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/uk/video/csharp-chytannia-qr-kodiv-shtrykhkodiv-foto/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/uk/video/csharp-chytannia-qr-kodiv-shtrykhkodiv-foto/#film", "name": "C#: читання QR-кодів і штрихкодів із фото", "description": "Безплатна бібліотека для C# і .NET зчитує QR-коди та штрихкоди з фото. Сканер працює всередині вашої власної програми, на Windows, Linux і macOS.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-dotnet.jpg"], "uploadDate": "2026-12-27T07:27:35Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/lNQG8PjaLhM", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Сканер QR-кодів і штрихкодів", "item": "https://qrcode-ai-com.github.io/uk/"}, {"@type": "ListItem", "position": 2, "name": "Сканер QR-кодів і штрихкодів: усі відео", "item": "https://qrcode-ai-com.github.io/uk/video/"}, {"@type": "ListItem", "position": 3, "name": "C#: читання QR-кодів і штрихкодів із фото", "item": "https://qrcode-ai-com.github.io/uk/video/csharp-chytannia-qr-kodiv-shtrykhkodiv-foto/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">Перейти до вмісту</a>
+<header>
+<p class="brand"><a href="/uk/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>Сканер QR і штрихкодів</span></a></p>
+<nav class="site" aria-label="Сайт">
+<ul>
+<li><a href="/uk/">Головна</a></li>
+<li><a href="/uk/vstanovyty-qr-skaner/">Встановлення</a></li>
+<li><a href="/uk/skanuvaty-qr-kod-canva/">Гід по Canva</a></li>
+<li><a href="/uk/skanuvaty-qr-kod-z-foto/">Довідка</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/uk/">Демо</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Мова">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Мова: </span>Українська</summary>
+<ul>
+<li><a href="/videos/csharp-read-qr-codes-barcodes-image/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/csharp-lees-qr-kodes-strepieskodes/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/csharp-baca-qr-code-barcode-gambar/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/csharp-baca-kod-qr-kod-bar-imej/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/csharp-llegir-codis-qr-barres-imatge/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/csharp-qr-kody-carove-kody-z-obrazku/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/csharp-laes-qr-koder-stregkoder-billede/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/csharp-qr-codes-barcodes-aus-bild-lesen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/csharp-leer-codigos-qr-y-de-barras-imagen/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/csharp-lire-qr-codes-codes-barres-image/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/csharp-lesa-qr-koda-strikamerki-mynd/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/csharp-leggere-qr-code-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/csharp-qr-bruksniniai-kodai-is-nuotraukos/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/csharp-qr-kod-vonalkod-beolvasasa-keprol/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/csharp-qr-codes-barcodes-uit-afbeelding/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/csharp-les-qr-koder-strekkoder-bilde/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/csharp-odczyt-kodow-qr-kreskowych-obraz/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/csharp-ler-qr-code-codigo-de-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/csharp-ler-qr-codes-codigos-de-barras-imagem/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/csharp-coduri-qr-coduri-de-bare-imagine/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/csharp-qr-kody-ciarove-kody-z-obrazka/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/csharp-branje-qr-kod-crtnih-kod-slika/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/csharp-citanje-qr-kodova-bar-kodova-slika/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/csharp-lue-qr-koodit-viivakoodit-kuvasta/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/csharp-las-qr-koder-streckkoder-bild/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/csharp-doc-ma-qr-ma-vach-tu-anh/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/csharp-gorselden-qr-kod-barkod-okuma/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/csharp-anagnosi-qr-code-barcode-eikona/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/csharp-chetene-qr-kod-barkod-ot-snimka/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/csharp-chtenie-qr-kodov-shtrikhkodov-foto/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/csharp-chytannia-qr-kodiv-shtrykhkodiv-foto/" hreflang="uk" lang="uk" aria-current="true">Українська</a></li>
+<li><a href="/he/videos/csharp-read-qr-codes-barcodes-image/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/csharp-read-qr-codes-barcodes-image/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/csharp-read-qr-codes-barcodes-image/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/csharp-read-qr-codes-barcodes-image/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/csharp-read-qr-codes-barcodes-image/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/csharp-read-qr-codes-barcodes-image/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/csharp-read-qr-codes-barcodes-image/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/csharp-read-qr-codes-barcodes-image/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/csharp-read-qr-codes-barcodes-image/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>Як зчитати QR-код і штрихкод із зображення на C# (безплатна бібліотека .NET, без інтернету)</h1>
+<p class="lead">Передайте сканеру байти фото й отримайте текст і формат кожного QR-коду та штрихкоду на ньому. Це робить QR Code &amp; Barcode Scanner, безплатна бібліотека для C# і .NET.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1" title="C#: читання QR-кодів і штрихкодів із фото" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">Плеєр належить YouTube. Ваш браузер з’єднується з YouTube, щойно відкривається ця сторінка. Також можна <a href="https://www.youtube.com/watch?v=lNQG8PjaLhM">переглянути відео на YouTube</a>.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">Відео рядок за рядком</h2>
+<p>Виберіть рядок, і відео почнеться з нього. У ньому є музика, але немає голосу. Слова на екрані англійською, субтитри українською.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>«See sharp»: кожна картинка стає чіткою, і в кожній є #.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=4&amp;autoplay=1" target="film"><span class="film-time">0:04</span> <span>Пиріг, небо, лижі, стрічка, бамбук: той самий знак.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=6&amp;autoplay=1" target="film"><span class="film-time">0:06</span> <span>C# англійською звучить як «see sharp», тобто «бачити чітко».</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=9&amp;autoplay=1" target="film"><span class="film-time">0:09</span> <span>Один рядок додає пакет, один рядок сканує фото.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=12&amp;autoplay=1" target="film"><span class="film-time">0:12</span> <span>Знак # переходить на етикетку й обрамлює QR-код.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=14&amp;autoplay=1" target="film"><span class="film-time">0:14</span> <span>З’являється текст: Tuning fork C#4, 277 Hz.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=15&amp;autoplay=1" target="film"><span class="film-time">0:15</span> <span>Потім штрихкод під ним: FORK-0427.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>Дев’ять інструментів на полиці, дев’ять кодів з одного фото.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=20&amp;autoplay=1" target="film"><span class="film-time">0:20</span> <span>Відскановані рахунки: у кожному коді є сума. Разом 5 301,08.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=23&amp;autoplay=1" target="film"><span class="film-time">0:23</span> <span>Квитки на вході: 7 заходять, 2 вже всередині.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>Фото наліпки, надіслане на вебсторінку: TRUMPET 0912, готово в п’ятницю.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=30&amp;autoplay=1" target="film"><span class="film-time">0:30</span> <span>Надто розмито? Звіт так і каже: Found дорівнює False.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=uk&amp;cc_lang_pref=uk&amp;cc_load_policy=1&amp;start=32&amp;autoplay=1" target="film"><span class="film-time">0:32</span> <span>QR Code &amp; Barcode Scanner. Для C# і .NET.</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">Крок за кроком</h2>
+<ol class="guide-steps">
+<li>Додайте пакет NuGet у проєкт, для .NET 8 або новішої версії: <a href="https://www.nuget.org/packages/QRCodeAI.QRCodeBarcodeScanner" hreflang="en">dotnet add package QRCodeAI.QRCodeBarcodeScanner</a></li>
+<li>Відскануйте фото: var report = Scanner.Scan(File.ReadAllBytes("label.jpg"));</li>
+<li>Пройдіть по report.Detections: Text містить текст коду, Symbology містить його формат.</li>
+<li>На фото немає коду або воно надто розмите? report.Found дорівнює false, і виняток не виникає.</li>
+</ol>
+<div>
+<p>З .NET 10 SDK програма з відео займає один файл: dotnet run scan.cs</p>
+<p>На одному фото може бути кілька кодів: у відео одне фото полиці дає дев’ять, у чотирьох форматах (QR, Code 128, Data Matrix і Aztec). Сканер читає 20 форматів.</p>
+<ul>
+<li><a href="https://qrcode-ai.com/uk-UA/%D1%81%D0%BA%D0%B0%D0%BD%D0%B5%D1%80-qr-%D0%BA%D0%BE%D0%B4%D1%96%D0%B2/sdk/dotnet">Покроковий посібник</a></li>
+</ul>
+<p>Сканер працює всередині вашої власної програми, на Windows, Linux і macOS. Без завантаження на сервер, без ключа API, без акаунта. Безплатно, з відкритим кодом.</p>
+<p><a class="guide-action" href="https://www.nuget.org/packages/QRCodeAI.QRCodeBarcodeScanner" hreflang="en">Установити безплатно</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">Інші відео</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-php-small.webp" width="720" height="405" loading="lazy" alt="Літери PHP стоять на піаніно з червоними й білими клавішами, поруч фото столика в кафе з QR-кодом.">
+<h3><a href="/uk/video/php-chytannia-qr-kodiv-shtrykhkodiv-foto/">PHP: читання QR-кодів і штрихкодів із фото</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-rust-small.webp" width="720" height="405" loading="lazy" alt="Крапля вишневого соку розлітається по QR-коду з маленьких кольорових кубиків, на деяких літери. Ліворуч слова Scan codes in Rust.">
+<h3><a href="/uk/video/rust-chytannia-qr-kodiv-shtrykhkodiv-foto/">Rust: читання QR-кодів і штрихкодів із фото</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-nodered-small.webp" width="720" height="405" loading="lazy" alt="Плитки QR-коду на картонній коробці перевертаються й стають сяйними жовтими літерами CLAY BOX. Ліворуч слова Red, Red і Read, останнє зелене.">
+<h3><a href="/uk/video/node-red-chytannia-qr-kodiv-shtrykhkodiv/">Node-RED: читання QR-кодів і штрихкодів</a></h3>
+<p class="film-time">0:37</p>
+</li>
+</ul>
+<p class="films-all"><a href="/uk/video/">Усі відео</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">Читання та створення кодів</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/uk-UA/%D1%81%D0%BA%D0%B0%D0%BD%D0%B5%D1%80-qr-%D0%BA%D0%BE%D0%B4%D1%96%D0%B2">QR-сканер онлайн</a></li>
+<li><a href="https://qrcode-ai.com/uk-UA/%D1%81%D0%BA%D0%B0%D0%BD%D0%B5%D1%80-%D1%88%D1%82%D1%80%D0%B8%D1%85%D0%BA%D0%BE%D0%B4%D1%96%D0%B2">Сканер штрихкодів онлайн</a></li>
+<li><a href="https://qrcode-ai.com/uk-UA/%D1%81%D0%BA%D0%B0%D0%BD%D0%B5%D1%80-qr-%D0%BA%D0%BE%D0%B4%D1%96%D0%B2/app">Застосунок для сканування QR-кодів</a></li>
+<li><a href="https://qrcode-ai.com/uk-UA/%D1%81%D0%BA%D0%B0%D0%BD%D0%B5%D1%80-%D1%88%D1%82%D1%80%D0%B8%D1%85%D0%BA%D0%BE%D0%B4%D1%96%D0%B2/app">Застосунок для сканування штрихкодів</a></li>
+<li><a href="https://qrcode-ai.com/uk-UA/%D1%81%D1%82%D0%B2%D0%BE%D1%80%D0%B8%D1%82%D0%B8-qr-%D0%BA%D0%BE%D0%B4">Генератор QR-кодів</a></li>
+<li><a href="https://qrcode-ai.com/uk-UA/%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80-%D1%88%D1%82%D1%80%D0%B8%D1%85%D0%BA%D0%BE%D0%B4%D1%96%D0%B2">Генератор штрихкодів</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">Посібники</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/uk-UA/%D1%81%D0%BA%D0%B0%D0%BD%D0%B5%D1%80-qr-%D0%BA%D0%BE%D0%B4%D1%96%D0%B2/integrations">Сканер QR-кодів для вашого сайту та ваших програм</a></li>
+<li><a href="https://qrcode-ai.com/uk-UA/%D1%81%D0%BA%D0%B0%D0%BD%D0%B5%D1%80-%D1%88%D1%82%D1%80%D0%B8%D1%85%D0%BA%D0%BE%D0%B4%D1%96%D0%B2/integrations">Сканер штрихкодів для вашого сайту та ваших програм</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">Музичні інструменти, рахунки, квитки й етикетки в цьому відео є зображеннями, створеними для показу, коди намалювали ми. Програми та їхній вивід отримано в справжніх запусках версії 0.15.0 з .NET 10 SDK на Linux. Музику написано для цього відео: записані ноти з VSCO 2 Community Edition і VCSL (Versilian Studios, CC0) та згенерована партія ударних. Пакет не пов’язаний з Microsoft чи .NET Foundation і не схвалений ними.</p>
+</main>
+<footer>
+<p>Сканер QR-кодів і штрихкодів має відкритий код. Він лежить у <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.uk.md">репозиторії на GitHub</a>, а цей сайт створено з папки <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>Юридичні тексти доступні лише англійською: <a href="/terms/" hreflang="en">Ліцензії</a> · <a href="/privacy/" hreflang="en">Конфіденційність</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/uk-UA">qrcode-ai.com</a>. Плеєр на цій сторінці належить YouTube і запускає власні скрипти.</p>
+</footer>
+</body>
+</html>

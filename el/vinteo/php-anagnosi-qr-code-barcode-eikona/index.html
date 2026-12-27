@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>PHP: ανάγνωση QR code και barcode από εικόνα · QR Code AI</title>
+<meta name="description" content="Διαβάστε τα QR code και τα barcode σε μια φωτογραφία, σε ένα αρχείο που έστειλε ένας επισκέπτης ή σε έναν ολόκληρο φάκελο, με λίγες γραμμές PHP. Με υπότιτλους.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/el/vinteo/php-anagnosi-qr-code-barcode-eikona/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/php-lees-qr-kodes-strepieskodes-prent/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/php-baca-qr-code-barcode-gambar/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/php-baca-kod-qr-kod-bar-imej/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/php-llegir-codis-qr-barres-imatge/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/php-qr-kody-carove-kody-z-obrazku/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/php-laes-qr-koder-stregkoder-billede/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/php-qr-codes-barcodes-aus-bild-lesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/php-leer-codigos-qr-y-de-barras-imagen/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/php-lire-qr-codes-codes-barres-image/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/php-lesa-qr-koda-strikamerki-mynd/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/php-leggere-qr-code-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/php-qr-bruksniniai-kodai-is-nuotraukos/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/php-qr-kod-vonalkod-beolvasasa-keprol/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/php-qr-codes-barcodes-uit-afbeelding/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/php-les-qr-koder-strekkoder-bilde/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/php-odczyt-kodow-qr-kreskowych-obraz/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/php-ler-qr-code-codigo-de-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/php-ler-qr-codes-codigos-de-barras-imagem/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/php-coduri-qr-coduri-de-bare-imagine/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/php-qr-kody-ciarove-kody-z-obrazka/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/php-branje-qr-kod-crtnih-kod-slika/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/php-citanje-qr-kodova-bar-kodova-slika/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/php-lue-qr-koodit-viivakoodit-kuvasta/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/php-las-qr-koder-streckkoder-bild/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/php-doc-ma-qr-ma-vach-tu-anh/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/php-gorselden-qr-kod-barkod-okuma/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/php-anagnosi-qr-code-barcode-eikona/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/php-chetene-qr-kod-barkod-ot-snimka/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/php-chtenie-qr-kodov-shtrikhkodov-foto/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/php-chytannia-qr-kodiv-shtrykhkodiv-foto/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/php-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/php-read-qr-codes-barcodes-image/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="el_GR">
+<meta property="og:title" content="PHP: ανάγνωση QR code και barcode από εικόνα">
+<meta property="og:description" content="Διαβάστε τα QR code και τα barcode σε μια φωτογραφία, σε ένα αρχείο που έστειλε ένας επισκέπτης ή σε έναν ολόκληρο φάκελο, με λίγες γραμμές PHP. Με υπότιτλους.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/el/vinteo/php-anagnosi-qr-code-barcode-eikona/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-php.jpg">
+<meta property="og:image:alt" content="Τα γράμματα PHP στέκονται πάνω σε ένα πιάνο με κόκκινα και λευκά πλήκτρα, δίπλα στη φωτογραφία ενός τραπεζιού καφέ με QR code.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PHP: ανάγνωση QR code και barcode από εικόνα">
+<meta name="twitter:description" content="Διαβάστε τα QR code και τα barcode σε μια φωτογραφία, σε ένα αρχείο που έστειλε ένας επισκέπτης ή σε έναν ολόκληρο φάκελο, με λίγες γραμμές PHP. Με υπότιτλους.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-php.jpg">
+<meta name="twitter:image:alt" content="Τα γράμματα PHP στέκονται πάνω σε ένα πιάνο με κόκκινα και λευκά πλήκτρα, δίπλα στη φωτογραφία ενός τραπεζιού καφέ με QR code.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/el/#website", "url": "https://qrcode-ai-com.github.io/el/", "name": "Σαρωτής QR code και barcode", "inLanguage": "el", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/el/vinteo/php-anagnosi-qr-code-barcode-eikona/#page", "url": "https://qrcode-ai-com.github.io/el/vinteo/php-anagnosi-qr-code-barcode-eikona/", "name": "PHP: ανάγνωση QR code και barcode από εικόνα", "description": "Διαβάστε τα QR code και τα barcode σε μια φωτογραφία, σε ένα αρχείο που έστειλε ένας επισκέπτης ή σε έναν ολόκληρο φάκελο, με λίγες γραμμές PHP. Με υπότιτλους.", "inLanguage": "el", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/el/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/el/vinteo/php-anagnosi-qr-code-barcode-eikona/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/el/vinteo/php-anagnosi-qr-code-barcode-eikona/#film", "name": "PHP: ανάγνωση QR code και barcode από εικόνα", "description": "Διαβάστε τα QR code και τα barcode σε μια φωτογραφία, σε ένα αρχείο που έστειλε ένας επισκέπτης ή σε έναν ολόκληρο φάκελο, με λίγες γραμμές PHP. Με υπότιτλους.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-php.jpg"], "uploadDate": "2026-12-27T08:13:42Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/taqx5gRnKs8", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Σαρωτής QR code και barcode", "item": "https://qrcode-ai-com.github.io/el/"}, {"@type": "ListItem", "position": 2, "name": "Σαρωτής QR code και barcode: τα βίντεο", "item": "https://qrcode-ai-com.github.io/el/vinteo/"}, {"@type": "ListItem", "position": 3, "name": "PHP: ανάγνωση QR code και barcode από εικόνα", "item": "https://qrcode-ai-com.github.io/el/vinteo/php-anagnosi-qr-code-barcode-eikona/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">Μετάβαση στο περιεχόμενο</a>
+<header>
+<p class="brand"><a href="/el/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>Σαρωτής QR code και barcode</span></a></p>
+<nav class="site" aria-label="Ιστότοπος">
+<ul>
+<li><a href="/el/">Αρχική</a></li>
+<li><a href="/el/egkatastasi-qr-code-scanner/">Εγκατάσταση</a></li>
+<li><a href="/el/skanarisma-qr-code-canva/">Οδηγός για το Canva</a></li>
+<li><a href="/el/skanarisma-qr-code-apo-eikona/">Βοήθεια</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/el/">Demo</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Γλώσσα">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Γλώσσα: </span>Ελληνικά</summary>
+<ul>
+<li><a href="/videos/php-read-qr-codes-barcodes-image/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/php-lees-qr-kodes-strepieskodes-prent/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/php-baca-qr-code-barcode-gambar/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/php-baca-kod-qr-kod-bar-imej/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/php-llegir-codis-qr-barres-imatge/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/php-qr-kody-carove-kody-z-obrazku/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/php-laes-qr-koder-stregkoder-billede/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/php-qr-codes-barcodes-aus-bild-lesen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/php-leer-codigos-qr-y-de-barras-imagen/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/php-lire-qr-codes-codes-barres-image/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/php-lesa-qr-koda-strikamerki-mynd/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/php-leggere-qr-code-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/php-qr-bruksniniai-kodai-is-nuotraukos/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/php-qr-kod-vonalkod-beolvasasa-keprol/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/php-qr-codes-barcodes-uit-afbeelding/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/php-les-qr-koder-strekkoder-bilde/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/php-odczyt-kodow-qr-kreskowych-obraz/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/php-ler-qr-code-codigo-de-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/php-ler-qr-codes-codigos-de-barras-imagem/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/php-coduri-qr-coduri-de-bare-imagine/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/php-qr-kody-ciarove-kody-z-obrazka/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/php-branje-qr-kod-crtnih-kod-slika/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/php-citanje-qr-kodova-bar-kodova-slika/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/php-lue-qr-koodit-viivakoodit-kuvasta/" hreflang="fi" lang="fi">Suomi</a></li>
+<li><a href="/sv/videor/php-las-qr-koder-streckkoder-bild/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/php-doc-ma-qr-ma-vach-tu-anh/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/php-gorselden-qr-kod-barkod-okuma/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/php-anagnosi-qr-code-barcode-eikona/" hreflang="el" lang="el" aria-current="true">Ελληνικά</a></li>
+<li><a href="/bg/video/php-chetene-qr-kod-barkod-ot-snimka/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/php-chtenie-qr-kodov-shtrikhkodov-foto/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/php-chytannia-qr-kodiv-shtrykhkodiv-foto/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/php-read-qr-codes-barcodes-image/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/php-read-qr-codes-barcodes-image/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/php-read-qr-codes-barcodes-image/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/php-read-qr-codes-barcodes-image/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/php-read-qr-codes-barcodes-image/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/php-read-qr-codes-barcodes-image/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/php-read-qr-codes-barcodes-image/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/php-read-qr-codes-barcodes-image/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/php-read-qr-codes-barcodes-image/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>Διαβάστε QR code ή barcode από μια εικόνα σε PHP (δωρεάν πακέτο Composer)</h1>
+<p class="lead">Διαβάστε τα QR code και τα barcode σε μια φωτογραφία, σε ένα αρχείο που έστειλε ένας επισκέπτης ή σε έναν ολόκληρο φάκελο, με λίγες γραμμές PHP. Το QR Code &amp; Barcode Scanner είναι δωρεάν πακέτο στο Packagist.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1" title="PHP: ανάγνωση QR code και barcode από εικόνα" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">Το πρόγραμμα αναπαραγωγής είναι του YouTube. Μόλις ανοίξει αυτή η σελίδα, το πρόγραμμα περιήγησής σας συνδέεται με το YouTube. Μπορείτε επίσης να <a href="https://www.youtube.com/watch?v=taqx5gRnKs8">δείτε το βίντεο στο YouTube</a>.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">Το βίντεο γραμμή προς γραμμή</h2>
+<p>Επιλέξτε μια γραμμή για να ξεκινήσει το βίντεο από εκεί. Έχει μουσική και καμία φωνή. Οι λέξεις στην οθόνη είναι στα αγγλικά, με ελληνικούς υπότιτλους.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>Επτά γράμματα σε ένα πιάνο: από το A έως το G.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=2&amp;autoplay=1" target="film"><span class="film-time">0:02</span> <span>EGG. BEE. CAB.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=4&amp;autoplay=1" target="film"><span class="film-time">0:04</span> <span>CAGE. CABBAGE. Οι λέξεις παίζουν μόνες τους.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=6&amp;autoplay=1" target="film"><span class="film-time">0:06</span> <span>Κι αυτό;</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=7&amp;autoplay=1" target="film"><span class="film-time">0:07</span> <span>Αυτό το QR code λέει CAFE.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=9&amp;autoplay=1" target="film"><span class="film-time">0:09</span> <span>Εγκαταστήστε το πακέτο με το Composer και μετά το qrscan, το πρόγραμμα που χρησιμοποιεί.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=13&amp;autoplay=1" target="film"><span class="film-time">0:13</span> <span>Λίγες γραμμές PHP διαβάζουν τη φωτογραφία.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=18&amp;autoplay=1" target="film"><span class="film-time">0:18</span> <span>Η απάντηση: CAFE.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=20&amp;autoplay=1" target="film"><span class="film-time">0:20</span> <span>Μια φωτογραφία σε φόρμα: η σελίδα απαντά BADGE.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=22&amp;autoplay=1" target="film"><span class="film-time">0:22</span> <span>Ένας φάκελος με ετικέτες: πέντε φωτογραφίες, πέντε μορφές, πέντε λέξεις.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>Δύο αφίσες, δύο βαθμοί: το 0 είναι κακό, το 75 καλό.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=29&amp;autoplay=1" target="film"><span class="film-time">0:29</span> <span>Κάθε νύχτα το cron διαβάζει τη νέα φωτογραφία: BAGGAGE.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=31&amp;autoplay=1" target="film"><span class="film-time">0:31</span> <span>Καμία εικόνα δεν φεύγει από τον διακομιστή σας.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/taqx5gRnKs8?hl=el&amp;cc_lang_pref=el&amp;cc_load_policy=1&amp;start=33&amp;autoplay=1" target="film"><span class="film-time">0:33</span> <span>QR Code &amp; Barcode Scanner για PHP. Δωρεάν και ανοιχτού κώδικα.</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">Βήμα προς βήμα</h2>
+<ol class="guide-steps">
+<li>Εγκαταστήστε το πακέτο: <a href="https://packagist.org/packages/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">composer require qrcode-ai-com/qrcode-barcode-scanner</a> (PHP 8.2 ή νεότερη).</li>
+<li>Εγκαταστήστε το qrscan, το πρόγραμμα που χρησιμοποιεί το πακέτο και εγκαθίσταται ξεχωριστά: brew install qrcode-ai-com/tap/qrscan</li>
+<li>Στον κώδικά σας, δημιουργήστε έναν Scanner, δώστε του τη διαδρομή μιας εικόνας και διαβάστε το κείμενο και τη μορφή κάθε κωδικού.</li>
+</ol>
+<div>
+<p>Διαβάζει 20 μορφές, μεταξύ των οποίων QR Code, Data Matrix, PDF417, Aztec, Code 128 και EAN-13. Η βαθμολογία εκτιμά πόσο καλά θα σαρωθεί ένα QR code, από 0 έως 100.</p>
+<ul>
+<li><a href="https://qrcode-ai.com/el-GR/%CF%83%CE%B1%CF%81%CF%89%CF%84%CE%AE%CF%82-qr-code/sdk/php">Οδηγός PHP, με τους άλλους τρόπους εγκατάστασης του qrscan</a></li>
+</ul>
+<p>Το qrscan τρέχει στον δικό σας διακομιστή και καμία εικόνα δεν φεύγει από αυτόν. Η PHP χρειάζεται το proc_open, που ορισμένες κοινόχρηστες φιλοξενίες απενεργοποιούν. Δωρεάν και ανοιχτού κώδικα.</p>
+<p><a class="guide-action" href="https://packagist.org/packages/qrcode-ai-com/qrcode-barcode-scanner" hreflang="en">Δωρεάν εγκατάσταση</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">Κι άλλα βίντεο</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-dotnet-small.webp" width="720" height="405" loading="lazy" alt="Τέσσερις πράσινες ράβδοι σχηματίζουν το σύμβολο # γύρω από το QR code μιας ετικέτας, πάνω από ένα barcode. Αριστερά οι λέξεις See sharp.">
+<h3><a href="/el/vinteo/csharp-anagnosi-qr-code-barcode-eikona/">C#: ανάγνωση QR code και barcode από εικόνα</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-rust-small.webp" width="720" height="405" loading="lazy" alt="Μια σταγόνα χυμός κεράσι πιτσιλά ένα QR code από μικρά χρωματιστά τουβλάκια, μερικά με γράμματα. Αριστερά οι λέξεις Scan codes in Rust.">
+<h3><a href="/el/vinteo/rust-anagnosi-qr-code-barcode-eikona/">Rust: ανάγνωση QR code και barcode από εικόνα</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-nodered-small.webp" width="720" height="405" loading="lazy" alt="Τα πλακίδια ενός QR code σε χαρτόκουτο γυρίζουν και γίνονται φωτεινά κίτρινα γράμματα, CLAY BOX. Αριστερά οι λέξεις Red, Red και Read, η τελευταία πράσινη.">
+<h3><a href="/el/vinteo/node-red-anagnosi-qr-code-barcode/">Node-RED: ανάγνωση QR code και barcode σε flow</a></h3>
+<p class="film-time">0:37</p>
+</li>
+</ul>
+<p class="films-all"><a href="/el/vinteo/">Όλα τα βίντεο</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">Ανάγνωση και δημιουργία κωδικών</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/el-GR/%CF%83%CE%B1%CF%81%CF%89%CF%84%CE%AE%CF%82-qr-code">Online QR code scanner</a></li>
+<li><a href="https://qrcode-ai.com/el-GR/%CF%83%CE%B1%CF%81%CF%89%CF%84%CE%AE%CF%82-barcode">Online barcode scanner</a></li>
+<li><a href="https://qrcode-ai.com/el-GR/%CF%83%CE%B1%CF%81%CF%89%CF%84%CE%AE%CF%82-qr-code/app">Εφαρμογή για σκανάρισμα QR code</a></li>
+<li><a href="https://qrcode-ai.com/el-GR/%CF%83%CE%B1%CF%81%CF%89%CF%84%CE%AE%CF%82-barcode/app">Εφαρμογή για σκανάρισμα barcode</a></li>
+<li><a href="https://qrcode-ai.com/el-GR/%CE%B4%CE%B7%CE%BC%CE%B9%CE%BF%CF%85%CF%81%CE%B3%CE%AF%CE%B1-qr-code">Δημιουργία QR code</a></li>
+<li><a href="https://qrcode-ai.com/el-GR/%CE%B4%CE%B7%CE%BC%CE%B9%CE%BF%CF%85%CF%81%CE%B3%CE%AF%CE%B1-barcode">Δημιουργία barcode</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">Οδηγοί</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/el-GR/%CF%83%CE%B1%CF%81%CF%89%CF%84%CE%AE%CF%82-qr-code/integrations">QR code scanner για τον ιστότοπο και τα εργαλεία σας</a></li>
+<li><a href="https://qrcode-ai.com/el-GR/%CF%83%CE%B1%CF%81%CF%89%CF%84%CE%AE%CF%82-barcode/integrations">Barcode scanner για τον ιστότοπο και τα εργαλεία σας</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">Το καφέ, η κονκάρδα, οι ετικέτες και οι αφίσες της ταινίας είναι δείγματα για την επίδειξη. Οι απαντήσεις προέρχονται από πραγματικές εκτελέσεις της έκδοσης 0.15.0. Το πακέτο δεν συνδέεται με το έργο PHP ή το Composer ούτε έχει την έγκρισή τους.</p>
+</main>
+<footer>
+<p>Το λογισμικό Σαρωτής QR code και barcode είναι ανοιχτού κώδικα. Ο κώδικας βρίσκεται στο <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.el.md">αποθετήριο στο GitHub</a> και αυτός ο ιστότοπος φτιάχνεται από τον φάκελο <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>Τα νομικά κείμενα υπάρχουν μόνο στα αγγλικά: <a href="/terms/" hreflang="en">Άδειες χρήσης</a> · <a href="/privacy/" hreflang="en">Απόρρητο</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/el-GR">qrcode-ai.com</a>. Το πρόγραμμα αναπαραγωγής αυτής της σελίδας είναι του YouTube και εκτελεί δικά του σενάρια.</p>
+</footer>
+</body>
+</html>

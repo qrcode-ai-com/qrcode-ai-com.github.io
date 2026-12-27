@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>C#: lue QR-koodit ja viivakoodit kuvasta · QR Code AI</title>
+<meta name="description" content="QR Code &amp; Barcode Scanner on ilmainen kirjasto C#:lle ja .NETille. Skanneri toimii oman ohjelmasi sisällä Windowsissa, Linuxissa ja macOS:ssä.">
+<link rel="icon" href="/assets/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="canonical" href="https://qrcode-ai-com.github.io/fi/videot/csharp-lue-qr-koodit-viivakoodit-kuvasta/">
+<link rel="alternate" hreflang="en" href="https://qrcode-ai-com.github.io/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="af" href="https://qrcode-ai-com.github.io/af/videos/csharp-lees-qr-kodes-strepieskodes/">
+<link rel="alternate" hreflang="id" href="https://qrcode-ai-com.github.io/id/video/csharp-baca-qr-code-barcode-gambar/">
+<link rel="alternate" hreflang="ms" href="https://qrcode-ai-com.github.io/ms/video/csharp-baca-kod-qr-kod-bar-imej/">
+<link rel="alternate" hreflang="ca" href="https://qrcode-ai-com.github.io/ca/videos/csharp-llegir-codis-qr-barres-imatge/">
+<link rel="alternate" hreflang="cs" href="https://qrcode-ai-com.github.io/cs/videa/csharp-qr-kody-carove-kody-z-obrazku/">
+<link rel="alternate" hreflang="da" href="https://qrcode-ai-com.github.io/da/videoer/csharp-laes-qr-koder-stregkoder-billede/">
+<link rel="alternate" hreflang="de" href="https://qrcode-ai-com.github.io/de/videos/csharp-qr-codes-barcodes-aus-bild-lesen/">
+<link rel="alternate" hreflang="es" href="https://qrcode-ai-com.github.io/es/videos/csharp-leer-codigos-qr-y-de-barras-imagen/">
+<link rel="alternate" hreflang="fr" href="https://qrcode-ai-com.github.io/fr/videos/csharp-lire-qr-codes-codes-barres-image/">
+<link rel="alternate" hreflang="is" href="https://qrcode-ai-com.github.io/is/myndbond/csharp-lesa-qr-koda-strikamerki-mynd/">
+<link rel="alternate" hreflang="it" href="https://qrcode-ai-com.github.io/it/video/csharp-leggere-qr-code-codici-a-barre/">
+<link rel="alternate" hreflang="lt" href="https://qrcode-ai-com.github.io/lt/vaizdo-irasai/csharp-qr-bruksniniai-kodai-is-nuotraukos/">
+<link rel="alternate" hreflang="hu" href="https://qrcode-ai-com.github.io/hu/videok/csharp-qr-kod-vonalkod-beolvasasa-keprol/">
+<link rel="alternate" hreflang="nl" href="https://qrcode-ai-com.github.io/nl/videos/csharp-qr-codes-barcodes-uit-afbeelding/">
+<link rel="alternate" hreflang="nb" href="https://qrcode-ai-com.github.io/nb/videoer/csharp-les-qr-koder-strekkoder-bilde/">
+<link rel="alternate" hreflang="pl" href="https://qrcode-ai-com.github.io/pl/filmy/csharp-odczyt-kodow-qr-kreskowych-obraz/">
+<link rel="alternate" hreflang="pt-BR" href="https://qrcode-ai-com.github.io/pt-br/videos/csharp-ler-qr-code-codigo-de-barras/">
+<link rel="alternate" hreflang="pt-PT" href="https://qrcode-ai-com.github.io/pt-pt/videos/csharp-ler-qr-codes-codigos-de-barras-imagem/">
+<link rel="alternate" hreflang="ro" href="https://qrcode-ai-com.github.io/ro/videoclipuri/csharp-coduri-qr-coduri-de-bare-imagine/">
+<link rel="alternate" hreflang="sk" href="https://qrcode-ai-com.github.io/sk/videa/csharp-qr-kody-ciarove-kody-z-obrazka/">
+<link rel="alternate" hreflang="sl" href="https://qrcode-ai-com.github.io/sl/videoposnetki/csharp-branje-qr-kod-crtnih-kod-slika/">
+<link rel="alternate" hreflang="sr" href="https://qrcode-ai-com.github.io/sr/video/csharp-citanje-qr-kodova-bar-kodova-slika/">
+<link rel="alternate" hreflang="fi" href="https://qrcode-ai-com.github.io/fi/videot/csharp-lue-qr-koodit-viivakoodit-kuvasta/">
+<link rel="alternate" hreflang="sv" href="https://qrcode-ai-com.github.io/sv/videor/csharp-las-qr-koder-streckkoder-bild/">
+<link rel="alternate" hreflang="vi" href="https://qrcode-ai-com.github.io/vi/video/csharp-doc-ma-qr-ma-vach-tu-anh/">
+<link rel="alternate" hreflang="tr" href="https://qrcode-ai-com.github.io/tr/videolar/csharp-gorselden-qr-kod-barkod-okuma/">
+<link rel="alternate" hreflang="el" href="https://qrcode-ai-com.github.io/el/vinteo/csharp-anagnosi-qr-code-barcode-eikona/">
+<link rel="alternate" hreflang="bg" href="https://qrcode-ai-com.github.io/bg/video/csharp-chetene-qr-kod-barkod-ot-snimka/">
+<link rel="alternate" hreflang="ru" href="https://qrcode-ai-com.github.io/ru/video/csharp-chtenie-qr-kodov-shtrikhkodov-foto/">
+<link rel="alternate" hreflang="uk" href="https://qrcode-ai-com.github.io/uk/video/csharp-chytannia-qr-kodiv-shtrykhkodiv-foto/">
+<link rel="alternate" hreflang="he" href="https://qrcode-ai-com.github.io/he/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ar" href="https://qrcode-ai-com.github.io/ar/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="hi" href="https://qrcode-ai-com.github.io/hi/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ta" href="https://qrcode-ai-com.github.io/ta/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="th" href="https://qrcode-ai-com.github.io/th/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ko" href="https://qrcode-ai-com.github.io/ko/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="ja" href="https://qrcode-ai-com.github.io/ja/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-CN" href="https://qrcode-ai-com.github.io/zh-cn/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="zh-TW" href="https://qrcode-ai-com.github.io/zh-tw/videos/csharp-read-qr-codes-barcodes-image/">
+<link rel="alternate" hreflang="x-default" href="https://qrcode-ai-com.github.io/videos/csharp-read-qr-codes-barcodes-image/">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="QR Code AI">
+<meta property="og:locale" content="fi_FI">
+<meta property="og:title" content="C#: lue QR-koodit ja viivakoodit kuvasta">
+<meta property="og:description" content="QR Code &amp; Barcode Scanner on ilmainen kirjasto C#:lle ja .NETille. Skanneri toimii oman ohjelmasi sisällä Windowsissa, Linuxissa ja macOS:ssä.">
+<meta property="og:url" content="https://qrcode-ai-com.github.io/fi/videot/csharp-lue-qr-koodit-viivakoodit-kuvasta/">
+<meta property="og:image" content="https://qrcode-ai-com.github.io/assets/film-dotnet.jpg">
+<meta property="og:image:alt" content="Neljä vihreää tankoa muodostaa merkin # etiketin QR-koodin ympärille, viivakoodin yläpuolelle. Vasemmalla sanat See sharp.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="C#: lue QR-koodit ja viivakoodit kuvasta">
+<meta name="twitter:description" content="QR Code &amp; Barcode Scanner on ilmainen kirjasto C#:lle ja .NETille. Skanneri toimii oman ohjelmasi sisällä Windowsissa, Linuxissa ja macOS:ssä.">
+<meta name="twitter:image" content="https://qrcode-ai-com.github.io/assets/film-dotnet.jpg">
+<meta name="twitter:image:alt" content="Neljä vihreää tankoa muodostaa merkin # etiketin QR-koodin ympärille, viivakoodin yläpuolelle. Vasemmalla sanat See sharp.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://qrcode-ai.com/#organization", "name": "QR Code AI", "url": "https://qrcode-ai.com/", "logo": "https://qrcode-ai-com.github.io/assets/apple-touch-icon.png", "sameAs": ["https://github.com/qrcode-ai-com"]}, {"@type": "WebSite", "@id": "https://qrcode-ai-com.github.io/fi/#website", "url": "https://qrcode-ai-com.github.io/fi/", "name": "QR- ja viivakoodinlukija", "inLanguage": "fi", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "WebPage", "@id": "https://qrcode-ai-com.github.io/fi/videot/csharp-lue-qr-koodit-viivakoodit-kuvasta/#page", "url": "https://qrcode-ai-com.github.io/fi/videot/csharp-lue-qr-koodit-viivakoodit-kuvasta/", "name": "C#: lue QR-koodit ja viivakoodit kuvasta", "description": "QR Code & Barcode Scanner on ilmainen kirjasto C#:lle ja .NETille. Skanneri toimii oman ohjelmasi sisällä Windowsissa, Linuxissa ja macOS:ssä.", "inLanguage": "fi", "isPartOf": {"@id": "https://qrcode-ai-com.github.io/fi/#website"}, "mainEntity": {"@id": "https://qrcode-ai-com.github.io/fi/videot/csharp-lue-qr-koodit-viivakoodit-kuvasta/#film"}}, {"@type": "VideoObject", "@id": "https://qrcode-ai-com.github.io/fi/videot/csharp-lue-qr-koodit-viivakoodit-kuvasta/#film", "name": "C#: lue QR-koodit ja viivakoodit kuvasta", "description": "QR Code & Barcode Scanner on ilmainen kirjasto C#:lle ja .NETille. Skanneri toimii oman ohjelmasi sisällä Windowsissa, Linuxissa ja macOS:ssä.", "thumbnailUrl": ["https://qrcode-ai-com.github.io/assets/film-dotnet.jpg"], "uploadDate": "2026-12-27T07:27:35Z", "duration": "PT37S", "embedUrl": "https://www.youtube-nocookie.com/embed/lNQG8PjaLhM", "inLanguage": "en", "publisher": {"@id": "https://qrcode-ai.com/#organization"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "QR- ja viivakoodinlukija", "item": "https://qrcode-ai-com.github.io/fi/"}, {"@type": "ListItem", "position": 2, "name": "QR-koodin- ja viivakoodinlukijan videot", "item": "https://qrcode-ai-com.github.io/fi/videot/"}, {"@type": "ListItem", "position": 3, "name": "C#: lue QR-koodit ja viivakoodit kuvasta", "item": "https://qrcode-ai-com.github.io/fi/videot/csharp-lue-qr-koodit-viivakoodit-kuvasta/"}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="guide film-page">
+<a class="skip" href="#main">Siirry sisältöön</a>
+<header>
+<p class="brand"><a href="/fi/"><img src="/assets/icon-96.png" alt="" width="96" height="96"> <span>QR- ja viivakoodinlukija</span></a></p>
+<nav class="site" aria-label="Sivusto">
+<ul>
+<li><a href="/fi/">Etusivu</a></li>
+<li><a href="/fi/asenna-viivakoodinlukija/">Asennus</a></li>
+<li><a href="/fi/skannaa-qr-koodi-canva/">Canva-opas</a></li>
+<li><a href="/fi/skannaa-qr-koodi-kuvasta/">Ohjeet</a></li>
+<li><a class="demo" href="https://qrcode-ai-com.github.io/qrcode-barcode-scanner-rust/fi/">Demo</a></li>
+</ul>
+</nav>
+<nav class="languages" aria-label="Kieli">
+<details>
+<summary><span class="sign" aria-hidden="true">文A</span> <span class="said">Kieli: </span>Suomi</summary>
+<ul>
+<li><a href="/videos/csharp-read-qr-codes-barcodes-image/" hreflang="en" lang="en">English</a></li>
+<li><a href="/af/videos/csharp-lees-qr-kodes-strepieskodes/" hreflang="af" lang="af">Afrikaans</a></li>
+<li><a href="/id/video/csharp-baca-qr-code-barcode-gambar/" hreflang="id" lang="id">Bahasa Indonesia</a></li>
+<li><a href="/ms/video/csharp-baca-kod-qr-kod-bar-imej/" hreflang="ms" lang="ms">Bahasa Melayu</a></li>
+<li><a href="/ca/videos/csharp-llegir-codis-qr-barres-imatge/" hreflang="ca" lang="ca">Català</a></li>
+<li><a href="/cs/videa/csharp-qr-kody-carove-kody-z-obrazku/" hreflang="cs" lang="cs">Čeština</a></li>
+<li><a href="/da/videoer/csharp-laes-qr-koder-stregkoder-billede/" hreflang="da" lang="da">Dansk</a></li>
+<li><a href="/de/videos/csharp-qr-codes-barcodes-aus-bild-lesen/" hreflang="de" lang="de">Deutsch</a></li>
+<li><a href="/es/videos/csharp-leer-codigos-qr-y-de-barras-imagen/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/es-mx/" hreflang="es-MX" lang="es-MX">Español (México)</a></li>
+<li><a href="/fr/videos/csharp-lire-qr-codes-codes-barres-image/" hreflang="fr" lang="fr">Français</a></li>
+<li><a href="/fr-ca/" hreflang="fr-CA" lang="fr-CA">Français (Canada)</a></li>
+<li><a href="/is/myndbond/csharp-lesa-qr-koda-strikamerki-mynd/" hreflang="is" lang="is">Íslenska</a></li>
+<li><a href="/it/video/csharp-leggere-qr-code-codici-a-barre/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/lt/vaizdo-irasai/csharp-qr-bruksniniai-kodai-is-nuotraukos/" hreflang="lt" lang="lt">Lietuvių</a></li>
+<li><a href="/hu/videok/csharp-qr-kod-vonalkod-beolvasasa-keprol/" hreflang="hu" lang="hu">Magyar</a></li>
+<li><a href="/nl/videos/csharp-qr-codes-barcodes-uit-afbeelding/" hreflang="nl" lang="nl">Nederlands</a></li>
+<li><a href="/nb/videoer/csharp-les-qr-koder-strekkoder-bilde/" hreflang="nb" lang="nb">Norsk bokmål</a></li>
+<li><a href="/pl/filmy/csharp-odczyt-kodow-qr-kreskowych-obraz/" hreflang="pl" lang="pl">Polski</a></li>
+<li><a href="/pt-br/videos/csharp-ler-qr-code-codigo-de-barras/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+<li><a href="/pt-pt/videos/csharp-ler-qr-codes-codigos-de-barras-imagem/" hreflang="pt-PT" lang="pt-PT">Português (Portugal)</a></li>
+<li><a href="/ro/videoclipuri/csharp-coduri-qr-coduri-de-bare-imagine/" hreflang="ro" lang="ro">Română</a></li>
+<li><a href="/sk/videa/csharp-qr-kody-ciarove-kody-z-obrazka/" hreflang="sk" lang="sk">Slovenčina</a></li>
+<li><a href="/sl/videoposnetki/csharp-branje-qr-kod-crtnih-kod-slika/" hreflang="sl" lang="sl">Slovenščina</a></li>
+<li><a href="/sr/video/csharp-citanje-qr-kodova-bar-kodova-slika/" hreflang="sr" lang="sr">Srpski</a></li>
+<li><a href="/fi/videot/csharp-lue-qr-koodit-viivakoodit-kuvasta/" hreflang="fi" lang="fi" aria-current="true">Suomi</a></li>
+<li><a href="/sv/videor/csharp-las-qr-koder-streckkoder-bild/" hreflang="sv" lang="sv">Svenska</a></li>
+<li><a href="/vi/video/csharp-doc-ma-qr-ma-vach-tu-anh/" hreflang="vi" lang="vi">Tiếng Việt</a></li>
+<li><a href="/tr/videolar/csharp-gorselden-qr-kod-barkod-okuma/" hreflang="tr" lang="tr">Türkçe</a></li>
+<li><a href="/el/vinteo/csharp-anagnosi-qr-code-barcode-eikona/" hreflang="el" lang="el">Ελληνικά</a></li>
+<li><a href="/bg/video/csharp-chetene-qr-kod-barkod-ot-snimka/" hreflang="bg" lang="bg">Български</a></li>
+<li><a href="/ru/video/csharp-chtenie-qr-kodov-shtrikhkodov-foto/" hreflang="ru" lang="ru">Русский</a></li>
+<li><a href="/uk/video/csharp-chytannia-qr-kodiv-shtrykhkodiv-foto/" hreflang="uk" lang="uk">Українська</a></li>
+<li><a href="/he/videos/csharp-read-qr-codes-barcodes-image/" hreflang="he" lang="he">עברית</a></li>
+<li><a href="/ar/videos/csharp-read-qr-codes-barcodes-image/" hreflang="ar" lang="ar">العربية</a></li>
+<li><a href="/hi/videos/csharp-read-qr-codes-barcodes-image/" hreflang="hi" lang="hi">हिन्दी</a></li>
+<li><a href="/ta/videos/csharp-read-qr-codes-barcodes-image/" hreflang="ta" lang="ta">தமிழ்</a></li>
+<li><a href="/th/videos/csharp-read-qr-codes-barcodes-image/" hreflang="th" lang="th">ไทย</a></li>
+<li><a href="/ko/videos/csharp-read-qr-codes-barcodes-image/" hreflang="ko" lang="ko">한국어</a></li>
+<li><a href="/ja/videos/csharp-read-qr-codes-barcodes-image/" hreflang="ja" lang="ja">日本語</a></li>
+<li><a href="/zh-cn/videos/csharp-read-qr-codes-barcodes-image/" hreflang="zh-CN" lang="zh-CN">简体中文</a></li>
+<li><a href="/zh-tw/videos/csharp-read-qr-codes-barcodes-image/" hreflang="zh-TW" lang="zh-TW">繁體中文</a></li>
+<li><a href="/zh-hk/" hreflang="zh-HK" lang="zh-HK">繁體中文（香港）</a></li>
+</ul>
+</details>
+</nav>
+</header>
+<main id="main">
+<h1>Lue QR-koodit ja viivakoodit kuvasta C#:lla (ilmainen .NET-kirjasto, toimii ilman verkkoa)</h1>
+<p class="lead">Anna skannerille kuvan tavut, niin saat kuvan jokaisen QR-koodin ja viivakoodin tekstin ja muodon. QR Code &amp; Barcode Scanner on ilmainen kirjasto C#:lle ja .NETille.</p>
+<div class="film-stage">
+<div class="film-player">
+<iframe class="player" name="film" src="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=fi&amp;cc_lang_pref=fi&amp;cc_load_policy=1" title="C#: lue QR-koodit ja viivakoodit kuvasta" width="1280" height="720" allow="autoplay; encrypted-media; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<p class="film-note">Soitin on YouTuben. Selaimesi ottaa yhteyden YouTubeen, kun tämä sivu avautuu. Voit myös <a href="https://www.youtube.com/watch?v=lNQG8PjaLhM">katsoa videon YouTubessa</a>.</p>
+</div>
+<section class="guide-results" aria-labelledby="lines">
+<h2 id="lines">Video rivi riviltä</h2>
+<p>Valitse rivi, niin video alkaa siitä. Videossa on musiikkia mutta ei puhetta. Ruudun sanat ovat englanniksi, ja tekstitys on suomeksi.</p>
+<ol class="film-lines">
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=fi&amp;cc_lang_pref=fi&amp;cc_load_policy=1&amp;start=0&amp;autoplay=1" target="film"><span class="film-time">0:00</span> <span>”See sharp”: jokainen kuva tarkentuu, ja jokaisessa on #.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=fi&amp;cc_lang_pref=fi&amp;cc_load_policy=1&amp;start=4&amp;autoplay=1" target="film"><span class="film-time">0:04</span> <span>Piirakka, taivas, sukset, nauha, bambu: sama merkki.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=fi&amp;cc_lang_pref=fi&amp;cc_load_policy=1&amp;start=6&amp;autoplay=1" target="film"><span class="film-time">0:06</span> <span>C# lausutaan englanniksi ”see sharp”: ”näe tarkasti”.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=fi&amp;cc_lang_pref=fi&amp;cc_load_policy=1&amp;start=9&amp;autoplay=1" target="film"><span class="film-time">0:09</span> <span>Yksi rivi lisää paketin, yksi rivi skannaa kuvan.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=fi&amp;cc_lang_pref=fi&amp;cc_load_policy=1&amp;start=12&amp;autoplay=1" target="film"><span class="film-time">0:12</span> <span>Merkki # siirtyy etikettiin ja kehystää QR-koodin.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=fi&amp;cc_lang_pref=fi&amp;cc_load_policy=1&amp;start=14&amp;autoplay=1" target="film"><span class="film-time">0:14</span> <span>Teksti tulee esiin: Tuning fork C#4, 277 Hz.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=fi&amp;cc_lang_pref=fi&amp;cc_load_policy=1&amp;start=15&amp;autoplay=1" target="film"><span class="film-time">0:15</span> <span>Sitten viivakoodi sen alla: FORK-0427.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=fi&amp;cc_lang_pref=fi&amp;cc_load_policy=1&amp;start=17&amp;autoplay=1" target="film"><span class="film-time">0:17</span> <span>Yhdeksän soitinta hyllyllä, yhdeksän koodia yhdestä kuvasta.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=fi&amp;cc_lang_pref=fi&amp;cc_load_policy=1&amp;start=20&amp;autoplay=1" target="film"><span class="film-time">0:20</span> <span>Skannatut laskut: joka koodissa on summa. Yhteensä 5 301,08.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=fi&amp;cc_lang_pref=fi&amp;cc_load_policy=1&amp;start=23&amp;autoplay=1" target="film"><span class="film-time">0:23</span> <span>Liput ovella: 7 pääsee sisään, 2 on jo sisällä.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=fi&amp;cc_lang_pref=fi&amp;cc_load_policy=1&amp;start=27&amp;autoplay=1" target="film"><span class="film-time">0:27</span> <span>Kuva tarrasta lähetetään verkkosivulle: TRUMPET 0912, valmis perjantaina.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=fi&amp;cc_lang_pref=fi&amp;cc_load_policy=1&amp;start=30&amp;autoplay=1" target="film"><span class="film-time">0:30</span> <span>Liian epätarkka? Raportti kertoo sen: Found on False.</span></a></li>
+<li><a href="https://www.youtube-nocookie.com/embed/lNQG8PjaLhM?hl=fi&amp;cc_lang_pref=fi&amp;cc_load_policy=1&amp;start=32&amp;autoplay=1" target="film"><span class="film-time">0:32</span> <span>QR Code &amp; Barcode Scanner. C#:lle ja .NETille.</span></a></li>
+</ol>
+</section>
+</div>
+<section class="film-steps" aria-labelledby="steps">
+<h2 id="steps">Vaihe vaiheelta</h2>
+<ol class="guide-steps">
+<li>Lisää NuGet-paketti projektiisi (.NET 8 tai uudempi): <a href="https://www.nuget.org/packages/QRCodeAI.QRCodeBarcodeScanner" hreflang="en">dotnet add package QRCodeAI.QRCodeBarcodeScanner</a></li>
+<li>Skannaa kuva: var report = Scanner.Scan(File.ReadAllBytes("label.jpg"));</li>
+<li>Käy läpi report.Detections: Text on koodin teksti, Symbology on sen muoto.</li>
+<li>Eikö kuvassa ole koodia, tai onko kuva liian epätarkka? report.Found on false, eikä poikkeusta heitetä.</li>
+</ol>
+<div>
+<p>Kun käytössä on .NET 10 SDK, videon ohjelma on yksi ainoa tiedosto: dotnet run scan.cs</p>
+<p>Yhdessä kuvassa voi olla monta koodia: videossa yksi kuva hyllystä antaa yhdeksän koodia neljässä muodossa (QR, Code 128, Data Matrix ja Aztec). Skanneri lukee 20 muotoa.</p>
+<ul>
+<li><a href="https://qrcode-ai.com/fi-FI/qr-koodinlukija/sdk/dotnet">Vaiheittainen opas</a></li>
+</ul>
+<p>Skanneri toimii oman ohjelmasi sisällä Windowsissa, Linuxissa ja macOS:ssä. Mitään ei lähetetä palvelimelle, eikä API-avainta tai tiliä tarvita. Ilmainen ja avointa lähdekoodia.</p>
+<p><a class="guide-action" href="https://www.nuget.org/packages/QRCodeAI.QRCodeBarcodeScanner" hreflang="en">Asenna ilmaiseksi</a></p>
+</div>
+</section>
+<section class="film-more" aria-labelledby="more">
+<h2 id="more">Lisää videoita</h2>
+<ul class="cards">
+<li class="card film-card">
+<img src="/assets/film-php-small.webp" width="720" height="405" loading="lazy" alt="Kirjaimet PHP seisovat pianon päällä, jossa on punaisia ja valkoisia koskettimia, vieressä kuva kahvilan pöydästä ja QR-koodista.">
+<h3><a href="/fi/videot/php-lue-qr-koodit-viivakoodit-kuvasta/">PHP: lue QR-koodit ja viivakoodit kuvasta</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-rust-small.webp" width="720" height="405" loading="lazy" alt="Pisara kirsikkamehua roiskuu QR-koodille, joka on tehty pienistä värikkäistä palikoista, osassa on kirjain. Vasemmalla sanat Scan codes in Rust.">
+<h3><a href="/fi/videot/rust-lue-qr-koodit-viivakoodit-kuvasta/">Rust: lue QR-koodit ja viivakoodit kuvasta</a></h3>
+<p class="film-time">0:37</p>
+</li>
+<li class="card film-card">
+<img src="/assets/film-nodered-small.webp" width="720" height="405" loading="lazy" alt="Pahvilaatikon QR-koodin laatat kääntyvät hehkuviksi keltaisiksi kirjaimiksi, CLAY BOX. Vasemmalla sanat Red, Red ja Read, viimeinen vihreänä.">
+<h3><a href="/fi/videot/node-red-lue-qr-koodit-viivakoodit/">Node-RED: lue QR-koodit ja viivakoodit kuvasta</a></h3>
+<p class="film-time">0:37</p>
+</li>
+</ul>
+<p class="films-all"><a href="/fi/videot/">Kaikki videot</a></p>
+</section>
+<div class="film-links">
+<section aria-labelledby="codes">
+<h2 id="codes">Lue ja luo koodeja</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/fi-FI/qr-koodinlukija">QR-koodinlukija verkossa</a></li>
+<li><a href="https://qrcode-ai.com/fi-FI/viivakoodinlukija">Viivakoodinlukija verkossa</a></li>
+<li><a href="https://qrcode-ai.com/fi-FI/qr-koodinlukija/app">QR-koodinlukija puhelimeen</a></li>
+<li><a href="https://qrcode-ai.com/fi-FI/viivakoodinlukija/app">Viivakoodinlukija puhelimeen</a></li>
+<li><a href="https://qrcode-ai.com/fi-FI/qr-koodi-generaattori">Luo QR-koodi</a></li>
+<li><a href="https://qrcode-ai.com/fi-FI/viivakoodigeneraattori">Luo viivakoodi</a></li>
+</ul>
+</section>
+<section aria-labelledby="guides">
+<h2 id="guides">Oppaat</h2>
+<ul>
+<li><a href="https://qrcode-ai.com/fi-FI/qr-koodinlukija/integrations">QR-koodinlukija sivustollesi ja työkaluihisi</a></li>
+<li><a href="https://qrcode-ai.com/fi-FI/viivakoodinlukija/integrations">Viivakoodinlukija sivustollesi ja työkaluihisi</a></li>
+</ul>
+</section>
+</div>
+<p class="film-note">Tämän videon soittimet, laskut, liput ja etiketit ovat esittelyä varten tehtyjä kuvia, ja koodit olemme piirtäneet itse. Ohjelmat ja niiden tulosteet ovat version 0.15.0 oikeista ajoista, joissa oli käytössä .NET 10 SDK ja Linux. Musiikki on sävelletty tätä videota varten, ja siinä soivat äänitetyt sävelet kokoelmista VSCO 2 Community Edition ja VCSL (Versilian Studios, CC0) sekä generoitu rumpuraita. Tällä paketilla ei ole yhteyttä Microsoftiin tai .NET Foundationiin, eivätkä ne ole hyväksyneet sitä.</p>
+</main>
+<footer>
+<p>QR- ja viivakoodinlukija on avointa lähdekoodia. Koodi on <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/blob/main/docs/readme/README.fi.md">GitHub-varastossa</a>, ja tämä sivusto rakennetaan kansiosta <a href="https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/distribution/publisher" hreflang="en">distribution/publisher</a>.</p>
+<p>Oikeudelliset tekstit ovat vain englanniksi: <a href="/terms/" hreflang="en">Lisenssit</a> · <a href="/privacy/" hreflang="en">Tietosuoja</a></p>
+<p>QR Code AI: <a href="https://qrcode-ai.com/fi-FI">qrcode-ai.com</a>. Tämän sivun soitin on YouTuben, ja se suorittaa omia skriptejään.</p>
+</footer>
+</body>
+</html>
