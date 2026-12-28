@@ -1,0 +1,131 @@
+{
+  "name": "@qrcode-ai-com/qrcode-barcode-scanner-wasm",
+  "type": "module",
+  "collaborators": [
+    "Thibaut MÉLEN <contact@qrcode-ai.com>",
+    "SuperNovae <contact@supernovae.studio>"
+  ],
+  "description": "QR code scanner and barcode reader for the browser, in JavaScript, from an image or the camera: QR Code, Data Matrix, PDF417, EAN, UPC, Code 128 and more. WebAssembly, on the device, with TypeScript types.",
+  "version": "0.16.0",
+  "license": "MIT AND Apache-2.0 AND ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust"
+  },
+  "files": [
+    "qrcode-barcode-scanner.js",
+    "qrcode-barcode-scanner.d.ts",
+    "qrcode-barcode-scanner_bg.wasm",
+    "build-info.json",
+    "auto.js",
+    "auto.d.ts",
+    "scan.js",
+    "scan.d.ts",
+    "node.js",
+    "node.d.ts",
+    "camera.js",
+    "camera.d.ts",
+    "camera-overlay.js",
+    "camera-overlay.d.ts",
+    "destination.js",
+    "destination.d.ts",
+    "destination-node.js",
+    "destination-node.d.ts",
+    "examples/headless.html",
+    "examples/headless.js",
+    "examples/camera.html",
+    "examples/camera.js",
+    "examples/scanner.worker.js",
+    "examples/ssr.mjs",
+    "examples/README.md",
+    "report-types.d.ts",
+    "LICENSE",
+    "LICENSE-APACHE-2.0",
+    "NOTICE",
+    "THIRD-PARTY.md"
+  ],
+  "main": "qrcode-barcode-scanner.js",
+  "types": "qrcode-barcode-scanner.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ],
+  "homepage": "https://qrcode-ai.com/en-US/qr-code-scanner/sdk/javascript",
+  "keywords": [
+    "qrcode",
+    "qr-code",
+    "barcode",
+    "qr-scanner",
+    "qrcode-scanner",
+    "qr-code-scanner",
+    "barcode-scanner",
+    "qrcode-reader",
+    "qr-code-reader",
+    "barcode-reader",
+    "scanner",
+    "decoder",
+    "camera",
+    "webcam",
+    "browser",
+    "javascript",
+    "wasm",
+    "webassembly",
+    "datamatrix",
+    "data-matrix",
+    "aztec",
+    "pdf417",
+    "ean",
+    "upc",
+    "code128",
+    "gs1",
+    "gs1-digital-link"
+  ],
+  "exports": {
+    ".": {
+      "types": "./qrcode-barcode-scanner.d.ts",
+      "import": "./qrcode-barcode-scanner.js",
+      "default": "./qrcode-barcode-scanner.js"
+    },
+    "./auto": {
+      "types": "./auto.d.ts",
+      "import": "./auto.js",
+      "default": "./auto.js"
+    },
+    "./scan": {
+      "types": "./scan.d.ts",
+      "import": "./scan.js",
+      "default": "./scan.js"
+    },
+    "./node": {
+      "types": "./node.d.ts",
+      "node": "./node.js"
+    },
+    "./node.js": null,
+    "./camera": {
+      "types": "./camera.d.ts",
+      "import": "./camera.js",
+      "default": "./camera.js"
+    },
+    "./camera-overlay": {
+      "types": "./camera-overlay.d.ts",
+      "import": "./camera-overlay.js",
+      "default": "./camera-overlay.js"
+    },
+    "./destination": {
+      "types": "./destination.d.ts",
+      "import": "./destination.js",
+      "default": "./destination.js"
+    },
+    "./destination-node": {
+      "types": "./destination-node.d.ts",
+      "node": "./destination-node.js"
+    },
+    "./destination-node.js": null,
+    "./report-types": {
+      "types": "./report-types.d.ts"
+    },
+    "./qrcode-barcode-scanner_bg.wasm": "./qrcode-barcode-scanner_bg.wasm",
+    "./build-info.json": "./build-info.json",
+    "./package.json": "./package.json",
+    "./*": "./*"
+  }
+}

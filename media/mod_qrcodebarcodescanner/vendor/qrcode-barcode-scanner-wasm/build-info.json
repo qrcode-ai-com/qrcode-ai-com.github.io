@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "package": "@qrcode-ai-com/qrcode-barcode-scanner-wasm",
+  "version": "0.16.0",
+  "source_revision": "5ea7888781268ca5be238836ed05b2b9926d6161",
+  "compiled_inputs_modified_from_revision": false,
+  "inputs": {
+    "sha256": "91c3c0f7a81ba7d7befe52c0fcc05795ec2c0cf8fc6ecb74d924865dd9784a8a",
+    "files": 94,
+    "roots": [
+      "Cargo.toml",
+      "Cargo.lock",
+      "crates/qrcode-ai-gs1/Cargo.toml",
+      "crates/qrcode-ai-gs1/src",
+      "crates/qrcode-ai-scanner/Cargo.toml",
+      "crates/qrcode-ai-scanner/src",
+      "crates/qrcode-ai-scanner-wasm/Cargo.toml",
+      "crates/qrcode-ai-scanner-wasm/src",
+      "scripts/build-wasm.sh"
+    ]
+  },
+  "toolchain": {
+    "rustc": "rustc 1.99.1 (58cf8f9c3 2026-10-13)\nbinary: rustc\ncommit-hash: 58cf8f9c35b355199727627d07ae34a4e2846d67\ncommit-date: 2026-10-13\nhost: x86_64-unknown-linux-gnu\nrelease: 1.99.1\nLLVM version: 23.1.1",
+    "cargo": "cargo 1.99.1 (5f94df478 2026-08-27)",
+    "wasm_pack": "wasm-pack 0.15.1",
+    "wasm_bindgen": "0.2.130",
+    "wasm_opt": "wasm-opt version 134"
+  },
+  "settings": {
+    "target": "wasm32-unknown-unknown",
+    "profile": "release",
+    "rustflags": "-C target-feature=-simd128,-relaxed-simd",
+    "wasm_opt": "-O3 --mvp-features --enable-mutable-globals --enable-nontrapping-float-to-int --enable-bulk-memory --enable-sign-ext --enable-reference-types --enable-multivalue --disable-simd"
+  },
+  "wasm": {
+    "path": "qrcode-barcode-scanner_bg.wasm",
+    "bytes": 2690713,
+    "sha256": "f210687f005d8240f82f1064db82ab375effd4f8b6d0a587ea07c0dae42b0df7",
+    "features": [
+      "bulk-memory",
+      "multivalue",
+      "nontrapping-fptoint",
+      "reference-types",
+      "sign-ext"
+    ]
+  }
+}

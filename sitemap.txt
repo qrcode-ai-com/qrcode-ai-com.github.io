@@ -256,6 +256,7 @@ https://qrcode-ai-com.github.io/pt-pt/ler-qr-code-no-proprio-telemovel/
 https://qrcode-ai-com.github.io/fr-ca/scanner-code-qr-image/
 https://qrcode-ai-com.github.io/fr-ca/code-qr-ne-fonctionne-pas/
 https://qrcode-ai-com.github.io/fr-ca/scanner-code-qr-sur-une-photo/
+https://qrcode-ai-com.github.io/joomla-demo/
 https://qrcode-ai-com.github.io/terms/
 https://qrcode-ai-com.github.io/privacy/
 https://qrcode-ai-com.github.io/videos/scan-qr-code-from-image-firefox/
